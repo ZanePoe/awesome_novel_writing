@@ -1,0 +1,69 @@
+{
+  "reviewed_at": "2026-12-01",
+  "adopted_rule": "2026-11-28 unified tier/watch rule (24 tier / 20 watch / 0 [Archived] on 44 baseline entries)",
+  "baseline_44_counts": {
+    "tier": 24,
+    "watch": 20,
+    "archived": 0
+  },
+  "merged_8_counts": {
+    "tier": 6,
+    "watch": 2,
+    "archived": 0
+  },
+  "total_52_counts": {
+    "tier": 30,
+    "watch": 22,
+    "archived": 0
+  },
+  "merged_8_classifications": [
+    {
+      "repo": "saga-soft/novelWriter",
+      "tier_status": "watch",
+      "license": "GPL-3.0",
+      "archived": false
+    },
+    {
+      "repo": "zenstory-ai/oh-story-dsh",
+      "tier_status": "tier",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "repo": "LifelongLazyLearner/qu-ai-wei",
+      "tier_status": "tier",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "repo": "Ckokoski/Fibb",
+      "tier_status": "tier",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "repo": "story-apps/starc",
+      "tier_status": "watch",
+      "license": "GPL-3.0",
+      "archived": false
+    },
+    {
+      "repo": "jtydhr88/screenwriting-skills",
+      "tier_status": "tier",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "repo": "GLFzr/QianBi-Novel",
+      "tier_status": "tier",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "repo": "epoko77-ai/im-not-ai",
+      "tier_status": "tier",
+      "license": "MIT",
+      "archived": false
+    }
+  ]
+}

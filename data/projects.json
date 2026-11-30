@@ -1128,5 +1128,220 @@
       "source": "https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/LICENSE",
       "note": "仓库根 LICENSE 为 MIT；评测数据、ASD-STE100 规范文本与第三方素材依各自来源条款核验。"
     }
+  },
+  {
+    "repo": "saga-soft/novelWriter",
+    "name": "novelWriter",
+    "category": "workspace",
+    "form": "桌面应用（Markdown 式纯文本）",
+    "scope": "core",
+    "description": "使用类 Markdown 与轻量元数据语法编写长篇小说、分片文档与交叉引用的本地纯文本编辑器。",
+    "boundary": "纯本地无 AI 生成能力，定位是结构化稿件组织与导出，不与云端大模型写作工作台直接对齐。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 9,
+        "url": "https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/README.md#L9"
+      }
+    ],
+    "evidence_commit": "c9b05bec171a27ceae175360af88b52125cfb4df",
+    "license_review": {
+      "status": "verified",
+      "label": "GPL-3.0",
+      "source": "https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/LICENSE.md",
+      "note": "仓库根 LICENSE.md 为 GPL-3.0，与 GitHub SPDX 识别一致；桌面安装包及第三方依赖许可另计。"
+    }
+  },
+  {
+    "repo": "zenstory-ai/oh-story-dsh",
+    "name": "Oh Story DSH",
+    "category": "skills",
+    "form": "可视化创作插件（DeepSeek Harness）",
+    "scope": "core",
+    "description": "面向 DeepSeek Harness 的故事创作插件，集成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台。",
+    "boundary": "依赖 DeepSeek Harness 宿主环境与外部模型 Key 才能执行，非独立离线的端到端整书生成器。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 8,
+        "url": "https://github.com/zenstory-ai/oh-story-dsh/blob/149467b5e469a7ffb4bdea7c45d27d189fef9e35/README.md#L8"
+      }
+    ],
+    "evidence_commit": "149467b5e469a7ffb4bdea7c45d27d189fef9e35",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/zenstory-ai/oh-story-dsh/blob/149467b5e469a7ffb4bdea7c45d27d189fef9e35/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致；所调用模型与素材条款另计。"
+    }
+  },
+  {
+    "repo": "LifelongLazyLearner/qu-ai-wei",
+    "name": "去 AI 味 qu-ai-wei",
+    "category": "revision",
+    "form": "简体中文改写 Skill",
+    "scope": "core",
+    "description": "清理简体中文长文与段落中机械套路、翻译腔和过度工整表达，在保留事实与声口前提下自然改写。",
+    "boundary": "聚焦简体中文语言润色与 AI 痕迹清理，不负责长篇大纲规划、伏笔连续性追踪或剧情生成。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 10,
+        "url": "https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/README.md#L10"
+      }
+    ],
+    "evidence_commit": "4ed6953883aa928997d1772dbf05a7ef5f6ecec4",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致。"
+    }
+  },
+  {
+    "repo": "Ckokoski/Fibb",
+    "name": "Fibb",
+    "category": "automation",
+    "form": "本地优先自主写作 Agent",
+    "scope": "core",
+    "description": "面向作者的本地优先自主写作代理，用自有模型 Key 串起调研、大纲、撰稿、修订、排版到宣发筹备。",
+    "boundary": "README 明确标注处于 BETA 积极重构期（voice 与部分连接器分阶段落地），接口与稳定性仍在演进。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 3,
+        "url": "https://github.com/Ckokoski/Fibb/blob/02effe46dd3b6115b2645d64bb62025719633da1/README.md#L3"
+      },
+      {
+        "path": "README.md",
+        "line": 14,
+        "url": "https://github.com/Ckokoski/Fibb/blob/02effe46dd3b6115b2645d64bb62025719633da1/README.md#L14"
+      }
+    ],
+    "evidence_commit": "02effe46dd3b6115b2645d64bb62025719633da1",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/Ckokoski/Fibb/blob/02effe46dd3b6115b2645d64bb62025719633da1/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致；外部模型与 API 条款另计。"
+    }
+  },
+  {
+    "repo": "story-apps/starc",
+    "name": "Story Architect (starc)",
+    "category": "screenplay",
+    "form": "跨平台桌面编剧与故事软件",
+    "scope": "core",
+    "description": "KIT Scenarist 原班团队用 C++/Qt 开发的专业故事与编剧软件，支持剧本、小说、卡片大纲、Fountain 与 Final Draft 互导。",
+    "boundary": "传统专业编剧与多体裁文档工作台，不含内置大模型自动写剧本管线；处于活跃演进期。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 9,
+        "url": "https://github.com/story-apps/starc/blob/1caa60f03b2f907ceaf3a9772b9f1596151eae10/README.md#L9"
+      }
+    ],
+    "evidence_commit": "1caa60f03b2f907ceaf3a9772b9f1596151eae10",
+    "license_review": {
+      "status": "verified",
+      "label": "GPL-3.0",
+      "source": "https://github.com/story-apps/starc/blob/1caa60f03b2f907ceaf3a9772b9f1596151eae10/LICENSE",
+      "note": "仓库根 LICENSE 为 GPL-3.0，与 GitHub SPDX 一致；官方分发包或附加商业服务条款另计。"
+    }
+  },
+  {
+    "repo": "jtydhr88/screenwriting-skills",
+    "name": "screenwriting-skills",
+    "category": "screenplay",
+    "form": "编剧与戏剧构作 Agent Skills 集",
+    "scope": "core",
+    "description": "遵循 agentskills.io 标准的 27 项编剧、电视剧写作与戏剧构作技能集，支持 Claude Code 与 Codex。",
+    "boundary": "提供方法论与结构化技能指令，需依托宿主 Agent 与外配大模型运行，本身不含视频/分镜渲染器。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 5,
+        "url": "https://github.com/jtydhr88/screenwriting-skills/blob/81110874ee98d4415f86efb8310e06b0e778e2d9/README.md#L5"
+      }
+    ],
+    "evidence_commit": "81110874ee98d4415f86efb8310e06b0e778e2d9",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/jtydhr88/screenwriting-skills/blob/81110874ee98d4415f86efb8310e06b0e778e2d9/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致。"
+    }
+  },
+  {
+    "repo": "GLFzr/QianBi-Novel",
+    "name": "千笔一文 QianBi-Novel",
+    "category": "skills",
+    "form": "门控共写流水线工作台（桌面端）",
+    "scope": "core",
+    "description": "BYOK 本地网文共写工作台，以条目化世界书、正则确定性复检门控与三层审校约束长篇设定一致性。",
+    "boundary": "README 注明为公测中简体中文单语产品，主要面向 Windows 桌面环境且需自备模型 Key，暂无英文界面。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 12,
+        "url": "https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/README.md#L12"
+      },
+      {
+        "path": "README.md",
+        "line": 15,
+        "url": "https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/README.md#L15"
+      }
+    ],
+    "evidence_commit": "ff9b4f0363e91fbb2121c93c22c1b845a4300ba3",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致；所接模型 API 与外部书稿合规另计。"
+    }
+  },
+  {
+    "repo": "epoko77-ai/im-not-ai",
+    "name": "Humanize KR (im-not-ai)",
+    "category": "revision",
+    "form": "韩文去 AI 味 CLI Skill",
+    "scope": "adjacent",
+    "description": "在不改动事实与数字前提下，按 10 大类 85 个子模式检测并改写韩文文本中翻译腔与机械排比的去 AI 味技能。",
+    "boundary": "专攻韩语文本润色（属非中文/英文写作邻接参考），不用于长篇中文或英文小说连载生成。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 9,
+        "url": "https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/README.md#L9"
+      },
+      {
+        "path": "README.md",
+        "line": 11,
+        "url": "https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/README.md#L11"
+      }
+    ],
+    "evidence_commit": "e9793d75a584169108906ee5f7332b27898efef4",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致；词汇替换实测数字源于作者自评说明。"
+    }
   }
 ]
