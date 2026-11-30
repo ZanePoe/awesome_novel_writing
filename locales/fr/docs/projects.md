@@ -9,7 +9,7 @@ Organise la production d'un roman entier autour de l'univers, des personnages, d
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Atelier desktop / auto-hébergé.
 - Périmètre d'application : Anciennement AI Novel Writing Assistant ; la licence demande de vérifier en parallèle le noyau et les composants commerciaux.
-- État de maintenance : Commits sur les 90 derniers jours ; 519 commits sur 30 jours, 927 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 519 commits sur 30 jours, 905 commits sur 90 jours.
 - Licence : [AGPL-3.0 + conditions commerciales supplémentaires](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/LICENSE) ; Conditions de licence supplémentaires. La LICENSE liste l'AGPL et une autorisation commerciale distincte pour l'usage en service ; consigné dans les termes de l'auteur, sans réduire cela à un AGPL sans conditions.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/README.md#L7).
 
@@ -29,7 +29,7 @@ Outil narratif local-first couvrant l'écriture de romans, l'adaptation de réci
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Atelier de création.
 - Périmètre d'application : Inclut aussi scénarios, bandes dessinées et mondes interactifs ; il ne faut pas traiter toutes les fonctions comme des capacités d'écriture de prose.
-- État de maintenance : Commits sur les 90 derniers jours ; 1729 commits sur 30 jours, 3710 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 1756 commits sur 30 jours, 3737 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/yuanbw2025/storyforge/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/yuanbw2025/storyforge/blob/349051b8596a6795219dc37a7a1224b54ee94716/README.md#L15).
 
@@ -39,7 +39,7 @@ Organise l'écriture long format avec éditeur, fichiers de projet et outils ext
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : IDE de création / version d'aperçu.
 - Périmètre d'application : La v2 est en cours de refonte ; un studio d'écriture IA de ce type figure sur la roadmap et n'est pas déclaré livré au titre des fonctions des anciennes versions.
-- État de maintenance : Commits sur les 90 derniers jours ; 6070 commits sur 30 jours, 9373 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 5932 commits sur 30 jours, 9355 commits sur 90 jours.
 - Licence : [AGPL-3.0](https://api.github.com/repos/notnotype/neuro-book/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/notnotype/neuro-book/blob/16cfeb9d589761ee823ab6e87bebeec58ba7abf1/README.md#L26).
 
@@ -49,7 +49,7 @@ Réunit romans, histoires interactives, bases documentaires et outils d'agents d
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Plateforme de création.
 - Périmètre d'application : Couvre aussi le jeu de rôle ; les fonctions d'expérience de jeu ne valent pas une capacité de génération automatique de romans longs.
-- État de maintenance : Commits sur les 90 derniers jours ; 36 commits sur 30 jours, 336 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 41 commits sur 30 jours, 337 commits sur 90 jours.
 - Licence : [Apache-2.0](https://api.github.com/repos/alfredxw/denova/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/alfredxw/denova/blob/94562b4e918da50487f609fa27522f339eba9bec/README.md#L58).
 
@@ -59,7 +59,7 @@ Atelier de création desktop reliant longs romans, adaptation de scénarios, sto
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Atelier de création desktop local-first.
 - Périmètre d'application : La branche par défaut est unstable ; le projet est BYOK — un stockage local des textes ne signifie pas que les données ne sortent pas lors de l'appel de modèles distants de texte, d'image, d'audio ou de vidéo.
-- État de maintenance : Commits sur les 90 derniers jours ; 239 commits sur 30 jours, 278 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 234 commits sur 30 jours, 278 commits sur 90 jours.
 - Licence : [AGPL-3.0 + exigence d'attribution Section 7](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/NOTICES) ; Conditions de licence supplémentaires. Les interfaces modifiées doivent conserver « Based on Reveric by looplj. » et le lien vers le projet d'origine ; une voie de licence commerciale est prévue et les matériaux tiers gardent leurs propres licences.
 - Vérification fonctionnelle : 2026-11-06 ; [Source 1](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/README.md#L76) · [Source 2](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/README.md#L91).
 
@@ -69,7 +69,7 @@ Système d'écriture combinant décisions d'écriture par agent, mémoire struct
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Application de bureau.
 - Périmètre d'application : Nécessite la configuration d'un modèle ; la « prise de décision en temps réel » est une description de conception du projet, pas une qualité mesurée.
-- État de maintenance : Commits sur les 90 derniers jours ; 77 commits sur 30 jours, 412 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 63 commits sur 30 jours, 412 commits sur 90 jours.
 - Licence : [AGPL-3.0](https://api.github.com/repos/sigpanic/goink/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/sigpanic/goink/blob/c6a221c3b9a2b1c14db3ecc5028844b9c4e4449e/README.md#L6).
 
@@ -79,7 +79,7 @@ Co-création long format appuyée sur la bible, les personnages et des workflows
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Application multiplateforme.
 - Périmètre d'application : La position officielle écarte explicitement le scénario d'un roman entier obtenu automatiquement à partir d'un seul prompt.
-- État de maintenance : Commits sur les 90 derniers jours ; 20 commits sur 30 jours, 106 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 22 commits sur 30 jours, 108 commits sur 90 jours.
 - Licence : [Apache-2.0](https://api.github.com/repos/syrizelink/OpenFic/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/syrizelink/OpenFic/blob/efcfd94ce12f795fac597f9265fd817aa4afeb29/README.md#L15).
 
@@ -89,7 +89,7 @@ Co-création long format appuyée sur la bible, les personnages et des workflows
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Application de bureau.
 - Périmètre d'application : L'écriture de base fonctionne hors ligne ; les appels à l'IA et les fonctions en ligne relèvent de conditions d'exécution distinctes.
-- État de maintenance : Commits sur les 90 derniers jours ; 4 commits sur 30 jours, 33 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 4 commits sur 30 jours, 25 commits sur 90 jours.
 - Licence : [AGPL-3.0](https://api.github.com/repos/yilujian/easy-writing/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/yilujian/easy-writing/blob/75b5b1f3704fa9ff8df42557b9bf7ec348b9135c/README.md#L3).
 
@@ -119,7 +119,7 @@ Combine plan, premier jet, réécriture et relecture avec une base documentaire 
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : IDE de bureau.
 - Périmètre d'application : Un stockage local ne signifie pas que le manuscrit ne sortira pas lors de l'appel d'un modèle distant.
-- État de maintenance : Commits sur les 90 derniers jours ; 0 commits sur 30 jours, 21 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 0 commits sur 30 jours, 20 commits sur 90 jours.
 - Licence : [GPL-3.0](https://api.github.com/repos/heider-x/vela/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/heider-x/vela/blob/4ab34640d33d9bb560c313fac8788a83aba18884/README.md#L22).
 
@@ -139,7 +139,7 @@ Organise la création au long cours autour de brouillons de chapitres, d'exécut
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Application de bureau.
 - Périmètre d'application : L'édition classique, le texte par IA et les capacités d'image dépendent de configurations différentes.
-- État de maintenance : Commits sur les 90 derniers jours ; 0 commits sur 30 jours, 1 commits sur 90 jours.
+- État de maintenance : Aucun commit depuis 91–365 jours ; 0 commits sur 30 jours, 0 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/xiaoshengxianjun/51mazi/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/xiaoshengxianjun/51mazi/blob/5a5f9d002cad1435e130de8bd1826d3cf46da592/README.md#L1).
 
@@ -173,6 +173,16 @@ Atelier de roman couvrant univers, personnages, intrigue, chapitres, relecture e
 - Licence : [À vérifier](https://api.github.com/repos/MXD706/agnes/license) ; Licence à vérifier. Aucune identification explicite de licence ouverte ; le manque de vérification est consigné.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/MXD706/agnes/blob/f328b918f2b75e40bb3d04d0ed3ec80ba989a0c1/README.md#L7).
 
+## [InkOS](https://github.com/Narcooo/inkos)
+
+Système d'agents de création pour la planification narrative, l'écriture, la relecture et la révision.
+
+- Catégorie : Agents d'écriture automatisés et moteurs de création ; forme : Agent de création / atelier.
+- Périmètre d'application : Romans, scénarios, contenu interactif et traduction sont dans le périmètre ; le modèle choisi et la relecture humaine influencent toujours les résultats.
+- État de maintenance : Commits sur les 90 derniers jours ; 5 commits sur 30 jours, 102 commits sur 90 jours.
+- Licence : [AGPL-3.0](https://api.github.com/repos/Narcooo/inkos/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
+- Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/Narcooo/inkos/blob/53adac4e974b54dafda975edc4edd07cad364c18/README.md#L6).
+
 ## [Openwrite](https://github.com/LiPu-jpg/Openwrite)
 
 Organisation de la création de romans, du traitement du style et de la modération de contenu par workflows IA.
@@ -182,16 +192,6 @@ Organisation de la création de romans, du traitement du style et de la modérat
 - État de maintenance : Commits sur les 90 derniers jours ; 48 commits sur 30 jours, 217 commits sur 90 jours.
 - Licence : [Apache-2.0](https://api.github.com/repos/LiPu-jpg/Openwrite/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/LiPu-jpg/Openwrite/blob/a8b9e782a9d27c50edbea1e9beb36b8d45d47f5b/README.md#L10).
-
-## [InkOS](https://github.com/Narcooo/inkos)
-
-Système d'agents de création pour la planification narrative, l'écriture, la relecture et la révision.
-
-- Catégorie : Agents d'écriture automatisés et moteurs de création ; forme : Agent de création / atelier.
-- Périmètre d'application : Romans, scénarios, contenu interactif et traduction sont dans le périmètre ; le modèle choisi et la relecture humaine influencent toujours les résultats.
-- État de maintenance : Commits sur les 90 derniers jours ; 0 commits sur 30 jours, 17 commits sur 90 jours.
-- Licence : [AGPL-3.0](https://api.github.com/repos/Narcooo/inkos/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
-- Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/Narcooo/inkos/blob/53adac4e974b54dafda975edc4edd07cad364c18/README.md#L6).
 
 ## [novel-harness / Storyteller](https://github.com/Dankular/Storyteller)
 
@@ -239,7 +239,7 @@ Workflows de Skills couvrant l'étude du roman web, l'analyse de textes, l'écri
 
 - Catégorie : Skills et cadres méthodologiques pour le long format ; forme : Pack de Skills pour agent.
 - Périmètre d'application : S'exécute dans un agent existant ; ne pas confondre collecte de documentation et efficacité de génération de texte.
-- État de maintenance : Commits sur les 90 derniers jours ; 71 commits sur 30 jours, 157 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 62 commits sur 30 jours, 157 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/zenstory-ai/oh-story-claudecode/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/zenstory-ai/oh-story-claudecode/blob/0b5cf2a7a37d605706f6406b66526f6d6d714141/README.md#L8).
 
@@ -309,9 +309,19 @@ Diagnostique et réécrit le style IA template, avec des modes détection seule 
 
 - Catégorie : Révision stylistique, détemplatisation et contrôle qualité ; forme : Agent Skill / outil de vérification.
 - Périmètre d'application : Révision d'écriture générale ; réduire les formulations type ne prouve pas l'identité de l'auteur du texte.
-- État de maintenance : Commits sur les 90 derniers jours ; 82 commits sur 30 jours, 537 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 110 commits sur 30 jours, 565 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/conorbronsdon/avoid-ai-writing/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/conorbronsdon/avoid-ai-writing/blob/ccc8fc486c3a1dd6cc00be6258a6db3b12e801d3/README.md#L5).
+
+## [Sepia](https://github.com/Nanako0129/sepia)
+
+Répare d'abord la structure narrative du roman, puis les phrases ; les règles s'appliquent selon le genre et le contexte.
+
+- Catégorie : Révision stylistique, détemplatisation et contrôle qualité ; forme : Agent Skill.
+- Périmètre d'application : Sépare la révision romanesque du mode articles professionnelles ; « dé-IA » n'est pas présenté comme une garantie de contournement des détecteurs.
+- État de maintenance : Commits sur les 90 derniers jours ; 62 commits sur 30 jours, 345 commits sur 90 jours.
+- Licence : [MIT](https://api.github.com/repos/Nanako0129/sepia/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
+- Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.md#L7) · [Source 2](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.zh-CN.md#L7).
 
 ## [Humanizer](https://github.com/blader/humanizer)
 
@@ -322,16 +332,6 @@ Contrôle et réécrit le texte à partir des traits d'écriture IA courants.
 - État de maintenance : Commits sur les 90 derniers jours ; 24 commits sur 30 jours, 70 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/blader/humanizer/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/blader/humanizer/blob/0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0/README.md#L8).
-
-## [Sepia](https://github.com/Nanako0129/sepia)
-
-Répare d'abord la structure narrative du roman, puis les phrases ; les règles s'appliquent selon le genre et le contexte.
-
-- Catégorie : Révision stylistique, détemplatisation et contrôle qualité ; forme : Agent Skill.
-- Périmètre d'application : Sépare la révision romanesque du mode articles professionnelles ; « dé-IA » n'est pas présenté comme une garantie de contournement des détecteurs.
-- État de maintenance : Commits sur les 90 derniers jours ; 59 commits sur 30 jours, 347 commits sur 90 jours.
-- Licence : [MIT](https://api.github.com/repos/Nanako0129/sepia/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
-- Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.md#L7) · [Source 2](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.zh-CN.md#L7).
 
 ## [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish)
 
@@ -389,7 +389,7 @@ Flux créatif autour du développement d'histoires, du scénario, des assets et 
 
 - Catégorie : Scénarios, adaptation en mini-drames et explications de films ; forme : Pack de Skills mini-drames.
 - Périmètre d'application : N'est conservé que pour sa part liée à l'adaptation de romans ; les coûts de génération vidéo ne sont pas inclus dans l'outil textuel lui-même.
-- État de maintenance : Commits sur les 90 derniers jours ; 53 commits sur 30 jours, 186 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 45 commits sur 30 jours, 181 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/zenstory-ai/drama-skills/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/zenstory-ai/drama-skills/blob/c8f90a79032da8dd3deeec2da3abd2b063939fe5/README.md#L5).
 
