@@ -860,23 +860,43 @@
     "category": "screenplay",
     "form": "短剧制作技能包",
     "scope": "adjacent",
-    "description": "从小说改编大纲、人物和剧本延伸到场面调度与分镜交付。",
-    "boundary": "主方向是小说改编和短剧制作；图像、视频生成有额外工具依赖。",
+    "description": "七个短剧制作技能：novel-outline 改编大纲、novel-characters 人物圣经、novel-art 场景与道具设定、novel-script 剧本、novel-staging 开场调度、novel-storyboard 分镜，外加独立可用的 character-refs 角色参考图生成。",
+    "boundary": "交付到可拍摄的文本与设定包为止，不生成视频；只有 character-refs 需要图像模型（自有 ComfyUI 的 Qwen Image、codex 本地图或 OpenAI 密钥），其余技能只要 Node≥18 与当前会话额度、无需 API key；技能中文优先，novel-characters 对英文原著也产出中文人物档案，报告默认中文界面需 --lang en；novel-staging 的 staging.json 尚未被分镜自动导入，要人工把开场调度句复制进首个 segment；分镜 segment 单次生成 ≤15 秒、cut 2–5 秒；一页汇总器只覆盖 outline/characters/art/script/storyboard 五份报告，不含 staging 与 character-refs；安装脚本以 symlink 装入 Claude Code 与 Codex；README 顶部含赞助商 APIMart 导流链接与作者付费产品 Reelbench Studio、赛博班底小程序。",
     "seed": true,
-    "reviewed_at": "2026-11-05",
+    "reviewed_at": "2026-12-02",
     "evidence": [
       {
         "path": "README.md",
-        "line": 5,
-        "url": "https://github.com/eternityspring/shuohao-skills/blob/5612d2a0bd5f19d978c3ee19d1e42840335e3b4b/README.md#L5"
+        "line": 48,
+        "url": "https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L48"
+      },
+      {
+        "path": "README.md",
+        "line": 98,
+        "url": "https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L98"
+      },
+      {
+        "path": "README.md",
+        "line": 186,
+        "url": "https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L186"
+      },
+      {
+        "path": "README.md",
+        "line": 188,
+        "url": "https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L188"
+      },
+      {
+        "path": "README.md",
+        "line": 190,
+        "url": "https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L190"
       }
     ],
-    "evidence_commit": "5612d2a0bd5f19d978c3ee19d1e42840335e3b4b",
+    "evidence_commit": "8af10e0ea1a550e4575666884f4deef780bf38ff",
     "license_review": {
       "status": "verified",
       "label": "Apache-2.0",
-      "source": "https://api.github.com/repos/eternityspring/shuohao-skills/license",
-      "note": "GitHub SPDX 识别；附属模型、数据和素材许可另计。"
+      "source": "https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/LICENSE",
+      "note": "仓库根 LICENSE 为 Apache-2.0；示例语料、报告素材与 character-refs 调用的第三方图像模型权重按各自条款核验。"
     }
   },
   {

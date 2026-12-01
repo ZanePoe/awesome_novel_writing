@@ -244,11 +244,11 @@
     "license_note": "Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias."
   },
   "eternityspring/shuohao-skills": {
-    "description": "Lleva desde la adaptación de la novela —escaleta, personajes, libreto— hasta la planificación de escenas y la entrega de guiones gráficos.",
+    "description": "Siete skills de producción de drama corto: planes de adaptación (novel-outline), biblia de personajes (novel-characters), biblia de decorados y utilería (novel-art), libretos (novel-script), blocking de apertura (novel-staging) y guiones gráficos (novel-storyboard), además de character-refs, independiente, que genera de verdad las imágenes de referencia de los personajes.",
     "form": "Paquete de skills de producción de drama corto",
-    "boundary": "La línea principal es adaptar novelas y producir drama corto; la generación de imagen y vídeo añade dependencias de otras herramientas.",
+    "boundary": "Los entregables se detienen en texto y paquetes de ajustes listos para rodar; nada renderiza vídeo. Solo character-refs necesita un modelo de imagen (tu propio ComfyUI con Qwen Image, la generación de imágenes local de codex o una clave de OpenAI); las demás requieren Node 18+ y la cuota de tu sesión actual, sin clave de API. Las skills priorizan el chino: novel-characters produce perfiles en chino incluso a partir de una novela en inglés y los informes traen interfaz china salvo que pases --lang en. El guion gráfico aún no importa staging.json, así que las frases de blocking de apertura hay que copiarlas a mano en el primer segmento; los segmentos tope de 15 segundos por generación, con cortes de 2 a 5 segundos. El ensamblador de una página solo cubre los informes de outline, characters, art, script y storyboard, no el de staging ni la galería de character-refs. install.sh instala las skills en Claude Code y Codex mediante symlink. La cabecera del README incluye un enlace de patrocinio a APIMart y los productos de pago del autor, Reelbench Studio y un miniprograma de WeChat.",
     "license_label": "Apache-2.0",
-    "license_note": "Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias."
+    "license_note": "La LICENSE raíz es Apache-2.0; los corpus de ejemplo, los medios de los informes y los modelos de imagen de terceros que usa character-refs se rigen por sus propias condiciones."
   },
   "NarratorAI-Studio/narrator-ai-cli-skill": {
     "description": "Guía a un agente para usar la CLI y producir vídeos de comentario audiovisual.",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-01T09:08:43+00:00",
+  "as_of": "2026-12-01T17:16:23+00:00",
   "window_days": [
     30,
     90
@@ -9,31 +9,31 @@
     "EthanYoQ/Pagekin": {
       "canonical_repo": "EthanYoQ/Pagekin",
       "url": "https://github.com/EthanYoQ/Pagekin",
-      "stars": 3006,
-      "forks": 368,
+      "stars": 3013,
+      "forks": 369,
       "archived": false,
       "disabled": false,
       "license_spdx": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "default_branch": "master",
-      "head_sha": "804e9706791913ea52910c2ffe5429412c18fce0",
-      "last_commit_at": "2026-11-30T19:08:56Z",
-      "commits_30d": 3021,
-      "commits_90d": 5547,
-      "pushed_at": "2026-11-30T19:09:02Z",
-      "updated_at": "2026-12-01T08:48:21Z",
+      "head_sha": "293c41f6a4b637e1f005829db6eedcf1eab6e515",
+      "last_commit_at": "2026-12-01T16:28:11Z",
+      "commits_30d": 3092,
+      "commits_90d": 5617,
+      "pushed_at": "2026-12-01T17:02:06Z",
+      "updated_at": "2026-12-01T14:55:29Z",
       "latest_release": {
         "tagName": "v1.5.3",
         "publishedAt": "2026-11-22T19:47:21Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "ExplosiveCoderflome/AI-Novel-Writing-Assistant": {
       "canonical_repo": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
       "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant",
-      "stars": 3591,
+      "stars": 3595,
       "forks": 676,
       "archived": false,
       "disabled": false,
@@ -43,21 +43,21 @@
       "head_sha": "7351a985c3e49d19f52e1a1e539083d03536a2ba",
       "last_commit_at": "2026-12-01T06:01:39Z",
       "commits_30d": 515,
-      "commits_90d": 905,
-      "pushed_at": "2026-12-01T06:01:40Z",
-      "updated_at": "2026-12-01T08:55:32Z",
+      "commits_90d": 895,
+      "pushed_at": "2026-12-01T12:49:30Z",
+      "updated_at": "2026-12-01T17:15:37Z",
       "latest_release": {
         "tagName": "v0.8.13",
         "publishedAt": "2026-11-28T04:06:45Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "alfredxw/denova": {
       "canonical_repo": "alfredxw/denova",
       "url": "https://github.com/alfredxw/denova",
-      "stars": 1070,
+      "stars": 1071,
       "forks": 161,
       "archived": false,
       "disabled": false,
@@ -67,21 +67,21 @@
       "head_sha": "83719e37423070b304939f96cd217a56999003c0",
       "last_commit_at": "2026-11-30T08:28:46Z",
       "commits_30d": 41,
-      "commits_90d": 332,
+      "commits_90d": 328,
       "pushed_at": "2026-11-30T08:29:04Z",
-      "updated_at": "2026-12-01T08:59:05Z",
+      "updated_at": "2026-12-01T09:19:27Z",
       "latest_release": {
         "tagName": "v0.8.0",
         "publishedAt": "2026-11-18T13:41:13Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "yilujian/easy-writing": {
       "canonical_repo": "yilujian/easy-writing",
       "url": "https://github.com/yilujian/easy-writing",
-      "stars": 990,
+      "stars": 995,
       "forks": 180,
       "archived": false,
       "disabled": false,
@@ -93,20 +93,20 @@
       "commits_30d": 2,
       "commits_90d": 22,
       "pushed_at": "2026-11-03T13:21:30Z",
-      "updated_at": "2026-12-01T07:37:30Z",
+      "updated_at": "2026-12-01T15:30:36Z",
       "latest_release": {
         "tagName": "v2.1.1",
         "publishedAt": "2026-11-03T13:34:26Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "YILING0013/AI_NovelGenerator": {
       "canonical_repo": "YILING0013/AI_NovelGenerator",
       "url": "https://github.com/YILING0013/AI_NovelGenerator",
-      "stars": 6575,
-      "forks": 1139,
+      "stars": 6578,
+      "forks": 1140,
       "archived": false,
       "disabled": false,
       "license_spdx": "AGPL-3.0",
@@ -117,9 +117,9 @@
       "commits_30d": 1,
       "commits_90d": 5,
       "pushed_at": "2026-11-05T07:39:13Z",
-      "updated_at": "2026-12-01T07:32:15Z",
+      "updated_at": "2026-12-01T15:59:00Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "syrizelink/OpenFic": {
@@ -143,55 +143,55 @@
         "publishedAt": "2026-11-27T07:06:52Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "yuanbw2025/storyforge": {
       "canonical_repo": "yuanbw2025/storyforge",
       "url": "https://github.com/yuanbw2025/storyforge",
-      "stars": 1060,
+      "stars": 1062,
       "forks": 177,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "main",
-      "head_sha": "26a176c915255a6c786074ff08dd474d9b7c2793",
-      "last_commit_at": "2026-12-01T07:26:04Z",
-      "commits_30d": 1781,
-      "commits_90d": 3760,
-      "pushed_at": "2026-12-01T07:26:04Z",
-      "updated_at": "2026-12-01T07:17:04Z",
+      "head_sha": "c925398dbe05cd7bcff406696490c65ad76d85d9",
+      "last_commit_at": "2026-12-01T17:05:05Z",
+      "commits_30d": 1799,
+      "commits_90d": 3779,
+      "pushed_at": "2026-12-01T17:05:06Z",
+      "updated_at": "2026-12-01T12:29:07Z",
       "latest_release": {
         "tagName": "v4.0.11",
         "publishedAt": "2026-11-30T19:48:48Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "notnotype/neuro-book": {
       "canonical_repo": "notnotype/neuro-book",
       "url": "https://github.com/notnotype/neuro-book",
-      "stars": 815,
+      "stars": 818,
       "forks": 80,
       "archived": false,
       "disabled": false,
       "license_spdx": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "default_branch": "master",
-      "head_sha": "092fe1812dca1566cfb7ed522f2a02f4380012e6",
-      "last_commit_at": "2026-11-27T18:43:03Z",
-      "commits_30d": 5843,
-      "commits_90d": 9326,
-      "pushed_at": "2026-11-27T18:43:10Z",
-      "updated_at": "2026-12-01T03:15:40Z",
+      "head_sha": "918f6ce5997bcb366edbe35280ad0440e3061975",
+      "last_commit_at": "2026-12-01T14:56:12Z",
+      "commits_30d": 6547,
+      "commits_90d": 10072,
+      "pushed_at": "2026-12-01T14:59:48Z",
+      "updated_at": "2026-12-01T13:14:37Z",
       "latest_release": {
         "tagName": "v0.18.0",
         "publishedAt": "2026-11-27T19:26:35Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "heider-x/vela": {
@@ -215,13 +215,13 @@
         "publishedAt": "2026-04-21T09:49:12Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "sigpanic/goink": {
       "canonical_repo": "sigpanic/goink",
       "url": "https://github.com/sigpanic/goink",
-      "stars": 556,
+      "stars": 558,
       "forks": 93,
       "archived": false,
       "disabled": false,
@@ -230,16 +230,16 @@
       "default_branch": "master",
       "head_sha": "22a5eefd18bfee58e0df2576bfc297c461e9ae06",
       "last_commit_at": "2026-11-19T13:39:43Z",
-      "commits_30d": 60,
+      "commits_30d": 41,
       "commits_90d": 407,
       "pushed_at": "2026-11-28T09:54:31Z",
-      "updated_at": "2026-11-30T11:07:20Z",
+      "updated_at": "2026-12-01T13:01:23Z",
       "latest_release": {
         "tagName": "v1.9.0",
         "publishedAt": "2026-11-19T13:02:20Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "xiaoshengxianjun/51mazi": {
@@ -263,7 +263,7 @@
         "publishedAt": "2026-08-24T15:55:43Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "iLearn-Lab/NovelClaw": {
@@ -283,7 +283,7 @@
       "pushed_at": "2026-10-12T09:37:45Z",
       "updated_at": "2026-11-30T06:37:09Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "FlickeringLamp/ai-novelist": {
@@ -307,7 +307,7 @@
         "publishedAt": "2026-02-25T18:05:02Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "bbaz123/novel-studio": {
@@ -323,7 +323,7 @@
       "head_sha": "cac8f068c91070bb4d595d04cf428ef729c889e7",
       "last_commit_at": "2026-11-23T03:52:55Z",
       "commits_30d": 5,
-      "commits_90d": 194,
+      "commits_90d": 189,
       "pushed_at": "2026-11-23T03:53:49Z",
       "updated_at": "2026-11-26T04:16:56Z",
       "latest_release": {
@@ -331,7 +331,7 @@
         "publishedAt": "2026-10-25T12:19:34Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "giapnguyen74/xnovelist": {
@@ -351,7 +351,7 @@
       "pushed_at": "2026-06-08T14:28:22Z",
       "updated_at": "2026-11-23T10:08:57Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "MXD706/agnes": {
@@ -375,13 +375,13 @@
         "publishedAt": "2026-05-27T03:41:20Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Narcooo/inkos": {
       "canonical_repo": "Narcooo/inkos",
       "url": "https://github.com/Narcooo/inkos",
-      "stars": 11537,
+      "stars": 11541,
       "forks": 2067,
       "archived": false,
       "disabled": false,
@@ -393,13 +393,13 @@
       "commits_30d": 5,
       "commits_90d": 102,
       "pushed_at": "2026-11-30T03:28:27Z",
-      "updated_at": "2026-12-01T07:42:49Z",
+      "updated_at": "2026-12-01T17:03:55Z",
       "latest_release": {
         "tagName": "v1.8.0",
         "publishedAt": "2026-08-17T04:15:34Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Doriandarko/kimi-writer": {
@@ -419,7 +419,7 @@
       "pushed_at": "2026-01-29T16:24:05Z",
       "updated_at": "2026-11-20T23:58:39Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "AxolDad/novelist": {
@@ -439,7 +439,7 @@
       "pushed_at": "2026-01-06T17:23:00Z",
       "updated_at": "2026-01-22T00:19:41Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Dankular/Storyteller": {
@@ -459,13 +459,13 @@
       "pushed_at": "2026-10-26T22:57:16Z",
       "updated_at": "2026-09-12T14:44:54Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "LiPu-jpg/Openwrite": {
       "canonical_repo": "LiPu-jpg/Openwrite",
       "url": "https://github.com/LiPu-jpg/Openwrite",
-      "stars": 1044,
+      "stars": 1047,
       "forks": 141,
       "archived": false,
       "disabled": false,
@@ -477,19 +477,19 @@
       "commits_30d": 48,
       "commits_90d": 217,
       "pushed_at": "2026-11-28T06:06:34Z",
-      "updated_at": "2026-12-01T08:20:30Z",
+      "updated_at": "2026-12-01T14:57:10Z",
       "latest_release": {
         "tagName": "v0.2.40",
         "publishedAt": "2026-11-19T03:42:51Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "PenglongHuang/chinese-novelist-skill": {
       "canonical_repo": "PenglongHuang/chinese-novelist-skill",
       "url": "https://github.com/PenglongHuang/chinese-novelist-skill",
-      "stars": 5876,
+      "stars": 5905,
       "forks": 815,
       "archived": false,
       "disabled": false,
@@ -498,23 +498,23 @@
       "default_branch": "master",
       "head_sha": "3357582d95de9614aace7e16bc732e0ce822bb6a",
       "last_commit_at": "2026-11-25T16:16:39Z",
-      "commits_30d": 33,
+      "commits_30d": 31,
       "commits_90d": 57,
       "pushed_at": "2026-11-25T16:16:40Z",
-      "updated_at": "2026-12-01T09:06:34Z",
+      "updated_at": "2026-12-01T16:56:32Z",
       "latest_release": {
         "tagName": "v2.4.0",
         "publishedAt": "2026-11-24T15:21:47Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "zenstory-ai/oh-story-claudecode": {
       "canonical_repo": "zenstory-ai/oh-story-claudecode",
       "url": "https://github.com/zenstory-ai/oh-story-claudecode",
-      "stars": 9044,
-      "forks": 1286,
+      "stars": 9057,
+      "forks": 1287,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -522,22 +522,22 @@
       "default_branch": "main",
       "head_sha": "7f2eb1c11d61bc23c2ded5d2ee6ebf00dccb2cdf",
       "last_commit_at": "2026-11-29T03:25:37Z",
-      "commits_30d": 61,
+      "commits_30d": 60,
       "commits_90d": 157,
       "pushed_at": "2026-11-29T03:25:37Z",
-      "updated_at": "2026-12-01T08:54:13Z",
+      "updated_at": "2026-12-01T14:57:01Z",
       "latest_release": {
         "tagName": "v0.13.0",
         "publishedAt": "2026-11-28T13:55:46Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "lingfengQAQ/webnovel-writer": {
       "canonical_repo": "lingfengQAQ/webnovel-writer",
       "url": "https://github.com/lingfengQAQ/webnovel-writer",
-      "stars": 8113,
+      "stars": 8116,
       "forks": 1304,
       "archived": false,
       "disabled": false,
@@ -549,19 +549,19 @@
       "commits_30d": 3,
       "commits_90d": 17,
       "pushed_at": "2026-11-19T13:44:13Z",
-      "updated_at": "2026-12-01T06:42:19Z",
+      "updated_at": "2026-12-01T13:25:56Z",
       "latest_release": {
         "tagName": "scriptor-v8.4.2",
         "publishedAt": "2026-11-19T06:34:19Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "LAY-lgtm/novel-writing-framework": {
       "canonical_repo": "LAY-lgtm/novel-writing-framework",
       "url": "https://github.com/LAY-lgtm/novel-writing-framework",
-      "stars": 282,
+      "stars": 283,
       "forks": 29,
       "archived": false,
       "disabled": false,
@@ -573,9 +573,9 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-05-31T14:05:04Z",
-      "updated_at": "2026-11-30T12:29:26Z",
+      "updated_at": "2026-12-01T14:49:20Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "usagifufu/FuFu-Novel-Writing": {
@@ -595,7 +595,7 @@
       "pushed_at": "2026-10-19T09:42:25Z",
       "updated_at": "2026-10-26T13:56:36Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "lujih/webnovel-writer-opencode": {
@@ -610,7 +610,7 @@
       "default_branch": "master",
       "head_sha": "1ef906275cf9d72fa200e21e068a59e515866553",
       "last_commit_at": "2026-11-28T16:14:17Z",
-      "commits_30d": 43,
+      "commits_30d": 23,
       "commits_90d": 213,
       "pushed_at": "2026-11-28T16:14:18Z",
       "updated_at": "2026-11-27T08:05:03Z",
@@ -619,7 +619,7 @@
         "publishedAt": "2026-11-28T16:14:17Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "jiaw-Zh/long-novel-writer": {
@@ -639,14 +639,14 @@
       "pushed_at": "2026-06-18T02:35:29Z",
       "updated_at": "2026-11-29T16:40:39Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "conorbronsdon/avoid-ai-writing": {
       "canonical_repo": "conorbronsdon/avoid-ai-writing",
       "url": "https://github.com/conorbronsdon/avoid-ai-writing",
-      "stars": 6453,
-      "forks": 553,
+      "stars": 6468,
+      "forks": 555,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -654,22 +654,22 @@
       "default_branch": "main",
       "head_sha": "b9aba8d1134dc85d37656293fb43e426365f6716",
       "last_commit_at": "2026-12-01T08:53:46Z",
-      "commits_30d": 120,
+      "commits_30d": 118,
       "commits_90d": 576,
       "pushed_at": "2026-12-01T08:53:47Z",
-      "updated_at": "2026-12-01T09:03:51Z",
+      "updated_at": "2026-12-01T16:45:31Z",
       "latest_release": {
         "tagName": "v3.41.0",
         "publishedAt": "2026-11-29T17:02:29Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Nanako0129/sepia": {
       "canonical_repo": "Nanako0129/sepia",
       "url": "https://github.com/Nanako0129/sepia",
-      "stars": 3997,
+      "stars": 4000,
       "forks": 249,
       "archived": false,
       "disabled": false,
@@ -679,15 +679,15 @@
       "head_sha": "2768ddc16dddc3ace1ea2f98b1682f6a464a9906",
       "last_commit_at": "2026-11-29T13:55:56Z",
       "commits_30d": 41,
-      "commits_90d": 314,
+      "commits_90d": 306,
       "pushed_at": "2026-11-29T14:08:21Z",
-      "updated_at": "2026-12-01T05:32:39Z",
+      "updated_at": "2026-12-01T14:19:51Z",
       "latest_release": {
         "tagName": "v0.13.0",
         "publishedAt": "2026-11-03T05:54:00Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Yuriloll/qifeng-writing": {
@@ -707,14 +707,14 @@
       "pushed_at": "2026-08-31T06:41:59Z",
       "updated_at": "2026-11-03T19:22:04Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "op7418/Humanizer-zh": {
       "canonical_repo": "op7418/Humanizer-zh",
       "url": "https://github.com/op7418/Humanizer-zh",
-      "stars": 24137,
-      "forks": 1477,
+      "stars": 24156,
+      "forks": 1478,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -725,16 +725,16 @@
       "commits_30d": 0,
       "commits_90d": 1,
       "pushed_at": "2026-09-23T02:24:28Z",
-      "updated_at": "2026-12-01T09:06:51Z",
+      "updated_at": "2026-12-01T16:29:54Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "blader/humanizer": {
       "canonical_repo": "blader/humanizer",
       "url": "https://github.com/blader/humanizer",
-      "stars": 75605,
-      "forks": 5943,
+      "stars": 75794,
+      "forks": 5962,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -745,13 +745,13 @@
       "commits_30d": 24,
       "commits_90d": 70,
       "pushed_at": "2026-11-19T18:53:14Z",
-      "updated_at": "2026-12-01T08:58:39Z",
+      "updated_at": "2026-12-01T17:13:31Z",
       "latest_release": {
         "tagName": "v4.0.0",
         "publishedAt": "2026-11-10T01:35:15Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "notnotype/llmlint": {
@@ -771,14 +771,14 @@
       "pushed_at": "2026-08-15T08:28:59Z",
       "updated_at": "2026-11-06T10:21:26Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "eternityspring/shuohao-skills": {
       "canonical_repo": "eternityspring/shuohao-skills",
       "url": "https://github.com/eternityspring/shuohao-skills",
-      "stars": 7379,
-      "forks": 1049,
+      "stars": 7398,
+      "forks": 1050,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -789,15 +789,15 @@
       "commits_30d": 1,
       "commits_90d": 54,
       "pushed_at": "2026-11-09T14:58:55Z",
-      "updated_at": "2026-12-01T08:59:47Z",
+      "updated_at": "2026-12-01T16:54:15Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "NarratorAI-Studio/narrator-ai-cli-skill": {
       "canonical_repo": "NarratorAI-Studio/narrator-ai-cli-skill",
       "url": "https://github.com/NarratorAI-Studio/narrator-ai-cli-skill",
-      "stars": 3367,
+      "stars": 3370,
       "forks": 446,
       "archived": false,
       "disabled": false,
@@ -809,13 +809,13 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-07-05T14:10:21Z",
-      "updated_at": "2026-11-30T16:40:55Z",
+      "updated_at": "2026-12-01T12:09:13Z",
       "latest_release": {
         "tagName": "v1.0.0",
         "publishedAt": "2026-04-02T02:33:13Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "VanGong1999/juben": {
@@ -835,31 +835,31 @@
       "pushed_at": "2026-11-22T06:39:41Z",
       "updated_at": "2026-12-01T03:48:09Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "zenstory-ai/drama-skills": {
       "canonical_repo": "zenstory-ai/drama-skills",
       "url": "https://github.com/zenstory-ai/drama-skills",
-      "stars": 5275,
-      "forks": 873,
+      "stars": 5287,
+      "forks": 874,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "main",
-      "head_sha": "1e7fab3d2afabdf9357d2b0b023d315111d750f8",
-      "last_commit_at": "2026-12-01T07:45:26Z",
-      "commits_30d": 51,
-      "commits_90d": 185,
-      "pushed_at": "2026-12-01T07:45:30Z",
-      "updated_at": "2026-12-01T08:52:32Z",
+      "head_sha": "028d8698c5ce18d66dba4d6e975fa82fb294869e",
+      "last_commit_at": "2026-12-01T10:14:15Z",
+      "commits_30d": 53,
+      "commits_90d": 187,
+      "pushed_at": "2026-12-01T10:17:22Z",
+      "updated_at": "2026-12-01T16:38:58Z",
       "latest_release": {
-        "tagName": "v0.13.0",
-        "publishedAt": "2026-11-22T07:28:49Z",
+        "tagName": "v0.14.0",
+        "publishedAt": "2026-12-01T10:18:07Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Hao0321/ai-short-drama": {
@@ -883,7 +883,7 @@
         "publishedAt": "2026-08-13T09:24:59Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "EQ-bench/longform-writing-bench": {
@@ -903,7 +903,7 @@
       "pushed_at": "2025-10-26T00:55:31Z",
       "updated_at": "2026-11-28T21:12:35Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "MaoXiaoYuZ/Long-Novel-GPT": {
@@ -923,38 +923,38 @@
       "pushed_at": "2025-11-05T03:19:26Z",
       "updated_at": "2026-11-29T23:44:02Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "looplj/reveric": {
       "canonical_repo": "looplj/reveric",
       "url": "https://github.com/looplj/reveric",
-      "stars": 1101,
+      "stars": 1103,
       "forks": 262,
       "archived": false,
       "disabled": false,
       "license_spdx": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "default_branch": "unstable",
-      "head_sha": "07f5ebc698a286de1e2c5c235cfe761170ecf900",
-      "last_commit_at": "2026-11-27T18:18:52Z",
+      "head_sha": "c665d47ef425f3931a6eb68d5fd7a7912b3b82eb",
+      "last_commit_at": "2026-12-01T15:34:24Z",
       "commits_30d": 219,
-      "commits_90d": 278,
-      "pushed_at": "2026-11-27T18:19:02Z",
-      "updated_at": "2026-12-01T08:56:37Z",
+      "commits_90d": 283,
+      "pushed_at": "2026-12-01T15:34:34Z",
+      "updated_at": "2026-12-01T16:31:37Z",
       "latest_release": {
-        "tagName": "v0.10.7",
-        "publishedAt": "2026-11-27T18:19:04Z",
+        "tagName": "v0.10.8",
+        "publishedAt": "2026-12-01T15:34:39Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Dodaios/ste80-humanizer": {
       "canonical_repo": "Dodaios/ste80-humanizer",
       "url": "https://github.com/Dodaios/ste80-humanizer",
-      "stars": 1191,
-      "forks": 85,
+      "stars": 1195,
+      "forks": 86,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -965,16 +965,16 @@
       "commits_30d": 14,
       "commits_90d": 14,
       "pushed_at": "2026-11-24T17:04:48Z",
-      "updated_at": "2026-12-01T07:13:56Z",
+      "updated_at": "2026-12-01T15:46:42Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "AminBlg/SimpleEnglish": {
       "canonical_repo": "AminBlg/SimpleEnglish",
       "url": "https://github.com/AminBlg/SimpleEnglish",
-      "stars": 4703,
-      "forks": 214,
+      "stars": 4738,
+      "forks": 215,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -983,21 +983,21 @@
       "head_sha": "300432a9e4c473229a7049ab61b8ca2522d9214c",
       "last_commit_at": "2026-11-10T17:18:13Z",
       "commits_30d": 2,
-      "commits_90d": 28,
+      "commits_90d": 26,
       "pushed_at": "2026-11-29T16:32:36Z",
-      "updated_at": "2026-12-01T08:47:36Z",
+      "updated_at": "2026-12-01T17:08:00Z",
       "latest_release": {
         "tagName": "v2.1.2",
         "publishedAt": "2026-11-10T17:18:24Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "saga-soft/novelWriter": {
       "canonical_repo": "saga-soft/novelWriter",
       "url": "https://github.com/saga-soft/novelWriter",
-      "stars": 3260,
+      "stars": 3262,
       "forks": 231,
       "archived": false,
       "disabled": false,
@@ -1006,22 +1006,22 @@
       "default_branch": "main",
       "head_sha": "3d83a08c1d89b9f8d2361dc342e15789ab563233",
       "last_commit_at": "2026-11-30T17:45:03Z",
-      "commits_30d": 163,
+      "commits_30d": 144,
       "commits_90d": 566,
       "pushed_at": "2026-11-30T17:45:07Z",
-      "updated_at": "2026-11-30T11:17:15Z",
+      "updated_at": "2026-12-01T14:50:53Z",
       "latest_release": {
         "tagName": "v26.3",
         "publishedAt": "2026-11-30T17:15:05Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "zenstory-ai/oh-story-dsh": {
       "canonical_repo": "zenstory-ai/oh-story-dsh",
       "url": "https://github.com/zenstory-ai/oh-story-dsh",
-      "stars": 862,
+      "stars": 863,
       "forks": 123,
       "archived": false,
       "disabled": false,
@@ -1031,21 +1031,21 @@
       "head_sha": "149467b5e469a7ffb4bdea7c45d27d189fef9e35",
       "last_commit_at": "2026-11-28T16:45:00Z",
       "commits_30d": 19,
-      "commits_90d": 63,
+      "commits_90d": 61,
       "pushed_at": "2026-11-28T16:45:02Z",
-      "updated_at": "2026-12-01T06:57:17Z",
+      "updated_at": "2026-12-01T11:48:54Z",
       "latest_release": {
         "tagName": "v0.1.29",
         "publishedAt": "2026-11-28T16:24:32Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "LifelongLazyLearner/qu-ai-wei": {
       "canonical_repo": "LifelongLazyLearner/qu-ai-wei",
       "url": "https://github.com/LifelongLazyLearner/qu-ai-wei",
-      "stars": 801,
+      "stars": 803,
       "forks": 56,
       "archived": false,
       "disabled": false,
@@ -1057,13 +1057,13 @@
       "commits_30d": 12,
       "commits_90d": 14,
       "pushed_at": "2026-11-30T09:19:21Z",
-      "updated_at": "2026-12-01T07:57:31Z",
+      "updated_at": "2026-12-01T15:49:25Z",
       "latest_release": {
         "tagName": "v0.9.1",
         "publishedAt": "2026-09-10T05:26:29Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Ckokoski/Fibb": {
@@ -1087,14 +1087,14 @@
         "publishedAt": "2026-10-27T11:03:04Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "story-apps/starc": {
       "canonical_repo": "story-apps/starc",
       "url": "https://github.com/story-apps/starc",
       "stars": 439,
-      "forks": 75,
+      "forks": 76,
       "archived": false,
       "disabled": false,
       "license_spdx": "GPL-3.0",
@@ -1102,23 +1102,23 @@
       "default_branch": "master",
       "head_sha": "1caa60f03b2f907ceaf3a9772b9f1596151eae10",
       "last_commit_at": "2026-11-26T14:42:14Z",
-      "commits_30d": 49,
+      "commits_30d": 48,
       "commits_90d": 132,
-      "pushed_at": "2026-11-29T19:14:28Z",
+      "pushed_at": "2026-12-01T14:18:05Z",
       "updated_at": "2026-11-30T15:03:03Z",
       "latest_release": {
         "tagName": "v0.8.4",
         "publishedAt": "2026-10-27T03:36:22Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "jtydhr88/screenwriting-skills": {
       "canonical_repo": "jtydhr88/screenwriting-skills",
       "url": "https://github.com/jtydhr88/screenwriting-skills",
-      "stars": 2229,
-      "forks": 234,
+      "stars": 2233,
+      "forks": 235,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -1129,9 +1129,9 @@
       "commits_30d": 6,
       "commits_90d": 31,
       "pushed_at": "2026-11-24T10:49:52Z",
-      "updated_at": "2026-12-01T05:33:26Z",
+      "updated_at": "2026-12-01T16:37:19Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "GLFzr/QianBi-Novel": {
@@ -1155,14 +1155,14 @@
         "publishedAt": "2026-11-23T15:41:45Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "epoko77-ai/im-not-ai": {
       "canonical_repo": "epoko77-ai/im-not-ai",
       "url": "https://github.com/epoko77-ai/im-not-ai",
-      "stars": 6866,
-      "forks": 761,
+      "stars": 6872,
+      "forks": 763,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -1173,13 +1173,13 @@
       "commits_30d": 37,
       "commits_90d": 109,
       "pushed_at": "2026-11-23T14:47:55Z",
-      "updated_at": "2026-12-01T08:49:33Z",
+      "updated_at": "2026-12-01T14:50:58Z",
       "latest_release": {
         "tagName": "v2.4.8",
         "publishedAt": "2026-11-23T14:48:07Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "oscar-wang-xin/xin-skills": {
@@ -1203,7 +1203,7 @@
         "publishedAt": "2026-11-27T12:09:56Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "cminn10/ai-novel-workspace": {
@@ -1223,7 +1223,7 @@
       "pushed_at": "2026-02-25T13:08:21Z",
       "updated_at": "2026-10-27T10:18:12Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "liangjfblue/writer-dna": {
@@ -1243,7 +1243,7 @@
       "pushed_at": "2026-04-13T13:09:34Z",
       "updated_at": "2026-11-29T17:01:25Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "snowmays/style-alchemy": {
@@ -1267,7 +1267,7 @@
         "publishedAt": "2026-05-15T05:19:52Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "shannhk/writing-voice-skill": {
@@ -1287,7 +1287,7 @@
       "pushed_at": "2026-11-20T12:18:24Z",
       "updated_at": "2026-11-20T12:18:25Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "atifmanzoorali/style-extract-skill": {
@@ -1307,7 +1307,7 @@
       "pushed_at": "2026-05-13T04:35:44Z",
       "updated_at": "2026-05-13T04:35:48Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     },
     "xin-yi33/-novel-writer-skill": {
@@ -1327,7 +1327,7 @@
       "pushed_at": "2026-09-18T04:00:46Z",
       "updated_at": "2026-10-05T00:38:12Z",
       "latest_release": null,
-      "collected_at": "2026-12-01T09:08:43+00:00",
+      "collected_at": "2026-12-01T17:16:23+00:00",
       "source": "https://api.github.com/graphql"
     }
   }

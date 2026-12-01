@@ -244,11 +244,11 @@
     "license_note": "Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses."
   },
   "eternityspring/shuohao-skills": {
-    "description": "Extends from novel-adapted outlines, characters and screenplays to scene direction and storyboard delivery.",
+    "description": "Seven short-drama production skills: novel-outline adaptation plans, novel-characters bibles, novel-art scene and prop bibles, novel-script screenplays, novel-staging opening blocking and novel-storyboard shot lists, plus standalone character-refs, which actually generates character reference images.",
     "form": "Short-drama production skill pack",
-    "boundary": "The main direction is novel adaptation and short-drama production; image and video generation add extra tool dependencies.",
+    "boundary": "Deliverables stop at shoot-ready text and setting packs; nothing renders video. Only character-refs needs an image model (your own ComfyUI with Qwen Image, codex local image generation or an OpenAI key); the other skills need Node 18+ and your current session quota, with no API key. The skills are Chinese-first: novel-characters writes Chinese profiles even from an English source novel, and reports default to a Chinese UI unless you pass --lang en. The storyboard does not import staging.json yet, so opening blocking sentences must be copied into the first segment by hand; segments are capped at 15 seconds per generation with 2-5 second cuts. The one-page assembler covers only the outline, characters, art, screenplay and storyboard reports, not the staging report or the character-refs gallery. install.sh links the skills into Claude Code and Codex by symlink. The top of the README carries an APIMart sponsor link and the author's paid products, Reelbench Studio and a WeChat mini program.",
     "license_label": "Apache-2.0",
-    "license_note": "Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses."
+    "license_note": "Repo root LICENSE is Apache-2.0; example corpora, report media and the third-party image models character-refs calls follow their own terms."
   },
   "NarratorAI-Studio/narrator-ai-cli-skill": {
     "description": "Guides an agent to drive a CLI for film-narration production.",

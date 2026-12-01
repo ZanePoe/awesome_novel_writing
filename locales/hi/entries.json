@@ -244,11 +244,11 @@
     "license_note": "GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।"
   },
   "eternityspring/shuohao-skills": {
-    "description": "उपन्यास-रूपांतरण रूपरेखा, पात्र और पटकथा से सीन-स्टेजिंग और स्टोरीबोर्ड डिलीवरी तक पहुँचता है।",
+    "description": "शॉर्ट ड्रामा निर्माण की सात skills: novel-outline रूपांतरण रूपरेखा, novel-characters पात्र-बाइबल, novel-art दृश्य व प्रॉप बाइबल, novel-script पटकथा, novel-staging opening blocking और novel-storyboard स्टोरीबोर्ड; साथ में स्वतंत्र character-refs, जो वाकई पात्र reference images बनाता है।",
     "form": "शॉर्ट ड्रामा निर्माण स्किल पैक",
-    "boundary": "मुख्य दिशा उपन्यास-रूपांतरण और शॉर्ट ड्रामा निर्माण; इमेज/वीडियो जनरेशन में अतिरिक्त टूल-निर्भरता है।",
+    "boundary": "डिलीवरेबल शूट-रेडी टेक्स्ट और सेटिंग पैक तक सीमित; कुछ भी वीडियो रेंडर नहीं करता। केवल character-refs को image model चाहिए (अपना ComfyUI Qwen Image के साथ, codex का लोकल इमेज जनरेशन, या OpenAI key); बाकी skills के लिए Node 18+ और वर्तमान session quota काफ़ी है, API key नहीं चाहिए। skills चीनी-प्रथम हैं: novel-characters अंग्रेज़ी स्रोत उपन्यास से भी चीनी प्रोफ़ाइल बनाता है, और reports का UI डिफ़ॉल्ट चीनी है — --lang en देने पर अंग्रेज़ी। storyboard अभी staging.json आयात नहीं करता, इसलिए opening blocking वाक्य पहले segment में हाथ से कॉपी करने हों; segment प्रति जनरेशन ≤15 सेकंड, cuts 2–5 सेकंड। one-page assembler केवल outline, characters, art, script और storyboard reports को जोड़ता है, staging report व character-refs gallery को नहीं। install.sh skills को Claude Code व Codex में symlink से लगाता है। README के शीर्ष पर प्रायोजक APIMart का लिंक और लेखक के सशुल्क उत्पाद Reelbench Studio व उनका WeChat mini program दिया है।",
     "license_label": "Apache-2.0",
-    "license_note": "GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।"
+    "license_note": "जड़ LICENSE Apache-2.0 है; उदाहरण corpus, report मीडिया और character-refs जो थर्ड-पार्टी image models उपयोग करता है, अपनी-अपनी शर्तों पर हैं।"
   },
   "NarratorAI-Studio/narrator-ai-cli-skill": {
     "description": "Agent को फ़िल्मी व्याख्या-निर्माण के लिए CLI कॉल करना निर्देशित करता है।",
