@@ -19,7 +19,7 @@
 
 - 分类：小说创作软件与工作台；形态：桌面应用（Markdown 式纯文本）。
 - 适用边界：纯本地无 AI 生成能力，定位是结构化稿件组织与导出，不与云端大模型写作工作台直接对齐。
-- 维护状态：近90天有提交；30 天提交 144 次，90 天提交 566 次。
+- 维护状态：近90天有提交；30 天提交 143 次，90 天提交 566 次。
 - 许可：[GPL-3.0](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/LICENSE.md)；开放许可证已核验。仓库根 LICENSE.md 为 GPL-3.0，与 GitHub SPDX 识别一致；桌面安装包及第三方依赖许可另计。
 - 功能核验：2026-12-01；[来源 1](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/README.md#L9)。
 
@@ -29,7 +29,7 @@
 
 - 分类：小说创作软件与工作台；形态：桌面应用。
 - 适用边界：原名 AI Novel Writer；模型需另配，桌面主产品与 DSH 开发预览插件分开看。
-- 维护状态：近90天有提交；30 天提交 3092 次，90 天提交 5617 次。
+- 维护状态：近90天有提交；30 天提交 3115 次，90 天提交 5640 次。
 - 许可：[GPL-3.0](https://api.github.com/repos/EthanYoQ/Pagekin/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/EthanYoQ/Pagekin/blob/2bf8b5aac5fc3bc679a13843af221424941b93b5/README.md#L17)。
 
@@ -39,7 +39,7 @@
 
 - 分类：小说创作软件与工作台；形态：创作工作台。
 - 适用边界：兼含剧本、漫画和互动世界，不能把全部功能都当作正文写作能力。
-- 维护状态：近90天有提交；30 天提交 1799 次，90 天提交 3779 次。
+- 维护状态：近90天有提交；30 天提交 1804 次，90 天提交 3784 次。
 - 许可：[MIT](https://api.github.com/repos/yuanbw2025/storyforge/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/yuanbw2025/storyforge/blob/349051b8596a6795219dc37a7a1224b54ee94716/README.md#L15)。
 

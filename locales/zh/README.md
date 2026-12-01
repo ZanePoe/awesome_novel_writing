@@ -28,7 +28,7 @@ flowchart LR
 
 ## 当前收录
 
-**59 个项目，覆盖全部 14 个去重后的参考项目。** 功能核验：2026-12-02；指标快照：`2026-12-01T17:16:23+00:00`（UTC）。
+**59 个项目，覆盖全部 14 个去重后的参考项目。** 功能核验：2026-12-02；指标快照：`2026-12-01T17:59:51+00:00`（UTC）。
 
 每类先按维护状态分层，再综合 star（40%）、90 天提交活动（35%）和最近默认分支提交（25%）排序。归档项目后置。**维护分不代表小说质量、文学水平或一键成书成功率。**
 
@@ -52,15 +52,15 @@ flowchart LR
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Biz Novel Studio](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) ★ · 许可注意 | 围绕世界、角色、逐章写作与检查组织整本小说生产。 | 桌面 / 自托管工作台 | 3,595 | 895 | 2026-12-01 | 88.3 | AGPL-3.0 + 商用附加说明 |
 | [novelWriter](https://github.com/saga-soft/novelWriter) | 使用类 Markdown 与轻量元数据语法编写长篇小说、分片文档与交叉引用的本地纯文本编辑器。 | 桌面应用（Markdown 式纯文本） | 3,262 | 566 | 2026-11-30 | 87.8 | GPL-3.0 |
-| [书童 Pagekin](https://github.com/EthanYoQ/Pagekin) ★ | 从设定、章节蓝图到正文、审稿与修订的长篇写作工作台。 | 桌面应用 | 3,013 | 5,617 | 2026-12-01 | 87.8 | GPL-3.0 |
-| [StoryForge 故事熔炉](https://github.com/yuanbw2025/storyforge) | 覆盖小说创作、故事改编与互动体验的本地优先叙事工具。 | 创作工作台 | 1,062 | 3,779 | 2026-12-01 | 84.2 | MIT |
+| [书童 Pagekin](https://github.com/EthanYoQ/Pagekin) ★ | 从设定、章节蓝图到正文、审稿与修订的长篇写作工作台。 | 桌面应用 | 3,013 | 5,640 | 2026-12-01 | 87.8 | GPL-3.0 |
+| [StoryForge 故事熔炉](https://github.com/yuanbw2025/storyforge) | 覆盖小说创作、故事改编与互动体验的本地优先叙事工具。 | 创作工作台 | 1,062 | 3,784 | 2026-12-01 | 84.2 | MIT |
 | [NeuroBook](https://github.com/notnotype/neuro-book) | 用编辑器、项目文件与可扩展工具组织长篇写作。 | 创作 IDE / 预览版 | 818 | 10,072 | 2026-12-01 | 83.3 | AGPL-3.0 |
 | [Denova](https://github.com/alfredxw/denova) ★ | 把小说、互动故事、资料库和 Agent 工具放进同一工作区。 | 创作平台 | 1,071 | 328 | 2026-11-30 | 81.5 | Apache-2.0 |
 | [Reveric 幻界](https://github.com/looplj/reveric) ★ · 许可注意 | 以智能体连接长篇小说、剧本改编、分镜、3D 导演台和剪辑流程的桌面创作工作台。 | 本地优先桌面创作工作台 | 1,103 | 283 | 2026-12-01 | 81.1 | AGPL-3.0 + Section 7 署名要求 |
 | [Goink](https://github.com/sigpanic/goink) | 结合 Agent 写作决策、结构化记忆和写后状态检查的写作系统。 | 桌面应用 | 558 | 407 | 2026-11-19 | 77.7 | AGPL-3.0 |
 | [OpenFic](https://github.com/syrizelink/OpenFic) | 用设定、角色和可定制 Prompt / Agent 工作流支持长篇共创。 | 跨平台应用 | 1,324 | 107 | 2026-11-30 | 76.0 | Apache-2.0 |
 | [Novel Studio](https://github.com/bbaz123/novel-studio) | 编辑器结合故事设定、角色状态、伏笔管理与连续性检查。 | 本地 Web 工作台 | 9 | 189 | 2026-11-23 | 60.3 | MIT |
-| [易创 easy-writing](https://github.com/yilujian/easy-writing) ★ | 本地章节编辑、码字统计、AI 辅助创作与作品管理。 | 桌面应用 | 995 | 22 | 2026-11-03 | 59.9 | AGPL-3.0 |
+| [易创 easy-writing](https://github.com/yilujian/easy-writing) ★ | 本地章节编辑、码字统计、AI 辅助创作与作品管理。 | 桌面应用 | 997 | 22 | 2026-11-03 | 59.9 | AGPL-3.0 |
 | [AI Novel Generator](https://github.com/YILING0013/AI_NovelGenerator) | 把人物、关系、故事计划和正文放在项目里，生成候选后由人审阅保存。 | 本地工作台 | 6,578 | 5 | 2026-11-05 | 59.3 | AGPL-3.0 |
 | [Vela](https://github.com/heider-x/vela) | 把大纲、起草、重写和审阅与本地 RAG 资料库结合。 | 桌面 IDE | 594 | 20 | 2026-10-19 | 54.8 | GPL-3.0 |
 | [NovelClaw](https://github.com/iLearn-Lab/NovelClaw) | 以章节草稿、可检查运行、审稿和可编辑记忆组织长期创作。 | 自托管工作台 | 375 | 3 | 2026-10-12 | 42.7 | MIT |
@@ -85,8 +85,8 @@ flowchart LR
 
 | 项目 | 用途 | 形态 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Oh Story](https://github.com/zenstory-ai/oh-story-claudecode) | 覆盖网文研究、拆文、长短篇写作与修订的技能工作流。 | Agent 技能包 | 9,057 | 157 | 2026-11-29 | 84.5 | MIT |
-| [chinese-novelist](https://github.com/PenglongHuang/chinese-novelist-skill) ★ | 通过问答、创作记忆和章节约束辅助中文小说创作。 | Agent Skill | 5,905 | 57 | 2026-11-25 | 76.4 | MIT |
+| [Oh Story](https://github.com/zenstory-ai/oh-story-claudecode) | 覆盖网文研究、拆文、长短篇写作与修订的技能工作流。 | Agent 技能包 | 9,058 | 157 | 2026-11-29 | 84.5 | MIT |
+| [chinese-novelist](https://github.com/PenglongHuang/chinese-novelist-skill) ★ | 通过问答、创作记忆和章节约束辅助中文小说创作。 | Agent Skill | 5,906 | 57 | 2026-11-25 | 76.4 | MIT |
 | [webnovel-writer-opencode](https://github.com/lujih/webnovel-writer-opencode) | 将长篇网文工作流适配到 OpenCode，并增加写作管理能力。 | OpenCode 移植 / 扩展 | 229 | 213 | 2026-11-28 | 73.3 | GPL-3.0 |
 | [千笔一文 QianBi-Novel](https://github.com/GLFzr/QianBi-Novel) | BYOK 本地网文共写工作台，以条目化世界书、正则确定性复检门控与三层审校约束长篇设定一致性。 | 门控共写流水线工作台（桌面端） | 52 | 507 | 2026-11-23 | 71.7 | MIT |
 | [Oh Story DSH](https://github.com/zenstory-ai/oh-story-dsh) | 面向 DeepSeek Harness 的故事创作插件，集成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台。 | 可视化创作插件（DeepSeek Harness） | 863 | 61 | 2026-11-28 | 70.9 | MIT |
@@ -111,13 +111,13 @@ flowchart LR
 
 | 项目 | 用途 | 形态 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) ★ | 诊断并改写模板化 AI 文风，提供仅检测和原地编辑等模式。 | Agent Skill / 检查工具 | 6,468 | 576 | 2026-12-01 | 90.4 | MIT |
+| [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) ★ | 诊断并改写模板化 AI 文风，提供仅检测和原地编辑等模式。 | Agent Skill / 检查工具 | 6,469 | 576 | 2026-12-01 | 90.4 | MIT |
 | [Sepia](https://github.com/Nanako0129/sepia) ★ | 先修复小说叙事结构，再处理词句；其他文体按场合采用规则。 | Agent Skill | 4,000 | 306 | 2026-11-29 | 85.5 | MIT |
-| [Humanizer](https://github.com/blader/humanizer) | 根据常见 AI 写作特征检查并改写文本。 | 英文润色 Skill | 75,794 | 70 | 2026-11-19 | 84.9 | MIT |
+| [Humanizer](https://github.com/blader/humanizer) | 根据常见 AI 写作特征检查并改写文本。 | 英文润色 Skill | 75,809 | 70 | 2026-11-19 | 84.9 | MIT |
 | [Humanize KR (im-not-ai)](https://github.com/epoko77-ai/im-not-ai) | 在不改动事实与数字前提下，按 10 大类 85 个子模式检测并改写韩文文本中翻译腔与机械排比的去 AI 味技能。 | 韩文去 AI 味 CLI Skill | 6,872 | 109 | 2026-11-23 | 80.0 | MIT |
-| [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) | 让 LLM 用 ASD-STE100 受控英语写文档与回复：短句、主动语态、一词一义，默认通俗、按需严格。 | 受控英语写作 Skill | 4,738 | 26 | 2026-11-10 | 67.8 | MIT |
+| [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) | 让 LLM 用 ASD-STE100 受控英语写文档与回复：短句、主动语态、一词一义，默认通俗、按需严格。 | 受控英语写作 Skill | 4,741 | 26 | 2026-11-10 | 67.8 | MIT |
 | [去 AI 味 qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) | 清理简体中文长文与段落中机械套路、翻译腔和过度工整表达，在保留事实与声口前提下自然改写。 | 简体中文改写 Skill | 803 | 14 | 2026-11-30 | 63.1 | MIT |
-| [STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer) | 两遍改写文本：先按 Wikipedia「AI 写作特征」清单清掉 26 个机器味套路，再按 ASD-STE100 受控英语重搭短句。 | 英文改写 Skill | 1,195 | 14 | 2026-11-24 | 63.0 | MIT |
+| [STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer) | 两遍改写文本：先按 Wikipedia「AI 写作特征」清单清掉 26 个机器味套路，再按 ASD-STE100 受控英语重搭短句。 | 英文改写 Skill | 1,199 | 14 | 2026-11-24 | 63.0 | MIT |
 | [Humanizer-zh](https://github.com/op7418/Humanizer-zh) | 以中文化规则识别和修订机械、空泛的 AI 表达模式。 | 中文润色 Skill | 24,156 | 1 | 2026-09-23 | 50.5 | MIT |
 | [qifeng-writing](https://github.com/Yuriloll/qifeng-writing) ★ | 诊断中文推文和文章的事实、结构、叙事与语言问题。 | 中文写作 Skill | 40 | 0 | 2026-08-31 | 21.9 | MIT |
 | [llmlint](https://github.com/notnotype/llmlint) | 用规则扫描写作痕迹，为修订提供可定位的问题。 | 文本规则检查器 | 13 | 0 | 2026-08-15 | 16.6 | AGPL-3.0 |
@@ -126,10 +126,10 @@ flowchart LR
 
 | 项目 | 用途 | 形态 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [drama-skills](https://github.com/zenstory-ai/drama-skills) | 围绕短剧故事开发、剧本、资产与分镜组织创作流程。 | 短剧技能包 | 5,287 | 187 | 2026-12-01 | 84.2 | MIT |
-| [shuohao-skills](https://github.com/eternityspring/shuohao-skills) ★ | 七个短剧制作技能：novel-outline 改编大纲、novel-characters 人物圣经、novel-art 场景与道具设定、novel-script 剧本、novel-staging 开场调度、novel-storyboard 分镜，外加独立可用的 character-refs 角色参考图生成。 | 短剧制作技能包 | 7,398 | 54 | 2026-11-09 | 73.1 | Apache-2.0 |
+| [drama-skills](https://github.com/zenstory-ai/drama-skills) | 围绕短剧故事开发、剧本、资产与分镜组织创作流程。 | 短剧技能包 | 5,288 | 187 | 2026-12-01 | 84.2 | MIT |
+| [shuohao-skills](https://github.com/eternityspring/shuohao-skills) ★ | 七个短剧制作技能：novel-outline 改编大纲、novel-characters 人物圣经、novel-art 场景与道具设定、novel-script 剧本、novel-staging 开场调度、novel-storyboard 分镜，外加独立可用的 character-refs 角色参考图生成。 | 短剧制作技能包 | 7,399 | 54 | 2026-11-09 | 73.1 | Apache-2.0 |
 | [Story Architect (starc)](https://github.com/story-apps/starc) | KIT Scenarist 原班团队用 C++/Qt 开发的专业故事与编剧软件，支持剧本、小说、卡片大纲、Fountain 与 Final Draft 互导。 | 跨平台桌面编剧与故事软件 | 439 | 132 | 2026-11-26 | 72.3 | GPL-3.0 |
-| [screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) | 遵循 agentskills.io 标准的 27 项编剧、电视剧写作与戏剧构作技能集，支持 Claude Code 与 Codex。 | 编剧与戏剧构作 Agent Skills 集 | 2,233 | 31 | 2026-11-24 | 69.4 | MIT |
+| [screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) | 遵循 agentskills.io 标准的 27 项编剧、电视剧写作与戏剧构作技能集，支持 Claude Code 与 Codex。 | 编剧与戏剧构作 Agent Skills 集 | 2,233 | 31 | 2026-11-24 | 69.3 | MIT |
 | [juben / ai-juben](https://github.com/VanGong1999/juben) ★ | 以专业 Agent 工作流辅助影视策划、剧本创作与评估。 | 剧本 Agent 平台 | 196 | 7 | 2026-11-22 | 52.6 | MIT |
 | [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) ★ | 指导 Agent 调用 CLI 完成影视解说制作。 | CLI 配套 Skill | 3,370 | 0 | 2026-07-05 | 33.0 | MIT |
 | [ai-short-drama](https://github.com/Hao0321/ai-short-drama) | 面向 AI 短剧的剧情设计与剧本创作技能。 | 编剧 Skill | 86 | 0 | 2026-08-13 | 22.9 | MIT |

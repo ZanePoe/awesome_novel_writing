@@ -19,7 +19,7 @@ Editor local en texto plano para novelas largas que combina sintaxis tipo Markdo
 
 - Categoría: Aplicaciones de escritura de novelas y entornos de creación; forma: App de escritorio (texto plano tipo Markdown).
 - Frontera de aplicación: Totalmente local y sin generación IA integrada; prioriza la organización estructurada y el control de versiones sobre la redacción con LLM.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 144 commits en 30 días, 566 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 143 commits en 30 días, 566 commits en 90 días.
 - Licencia: [GPL-3.0](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/LICENSE.md); Licencia abierta verificada. LICENSE.md raíz es GPL-3.0 según GitHub SPDX; los instaladores y dependencias de terceros siguen sus propios términos.
 - Verificación funcional: 2026-12-01; [Fuente 1](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/README.md#L9).
 
@@ -29,7 +29,7 @@ Entorno de creación para novela larga que va de la ambientación y el plan de c
 
 - Categoría: Aplicaciones de escritura de novelas y entornos de creación; forma: Aplicación de escritorio.
 - Frontera de aplicación: Nombre original: AI Novel Writer; el modelo se configura aparte; el producto principal de escritorio y el complemento de vista previa DSH se valoran por separado.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 3092 commits en 30 días, 5617 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 3115 commits en 30 días, 5640 commits en 90 días.
 - Licencia: [GPL-3.0](https://api.github.com/repos/EthanYoQ/Pagekin/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/EthanYoQ/Pagekin/blob/2bf8b5aac5fc3bc679a13843af221424941b93b5/README.md#L17).
 
@@ -39,7 +39,7 @@ Herramienta de narración local-first que abarca la creación de novelas, la ada
 
 - Categoría: Aplicaciones de escritura de novelas y entornos de creación; forma: Entorno de creación.
 - Frontera de aplicación: Incluye guion, cómic y mundos interactivos; no puede contarse todo ello como capacidad de escritura de prosa.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 1799 commits en 30 días, 3779 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 1804 commits en 30 días, 3784 commits en 90 días.
 - Licencia: [MIT](https://api.github.com/repos/yuanbw2025/storyforge/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/yuanbw2025/storyforge/blob/349051b8596a6795219dc37a7a1224b54ee94716/README.md#L15).
 
