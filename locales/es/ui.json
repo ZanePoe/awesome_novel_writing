@@ -6,6 +6,7 @@
     "workspace": "Aplicaciones de escritura de novelas y entornos de creación",
     "automation": "Agentes de escritura automática y motores de creación",
     "skills": "Skills y marcos de método para novela larga",
+    "style": "Extracción de estilo y modelado de voz",
     "revision": "Revisión de estilo, desplantillado y control de calidad",
     "screenplay": "Guiones, adaptación de drama corto y narración audiovisual",
     "evaluation": "Herramientas de evaluación de escritura creativa"
@@ -39,9 +40,30 @@
     "license": "Atención de licencia"
   },
   "headers": {
-    "categories": ["Categoría", "Cantidad", "Proyectos mejor posicionados"],
-    "detail": ["Proyecto", "Para qué sirve", "Forma", "Stars", "Commits 90 días", "Último commit UTC", "Puntuación de mantenimiento", "Licencia"],
-    "rankings": ["Proyecto", "Categoría", "Capa de mantenimiento", "Stars", "Commits 90 días", "Último commit UTC", "Puntuación de mantenimiento"]
+    "categories": [
+      "Categoría",
+      "Cantidad",
+      "Proyectos mejor posicionados"
+    ],
+    "detail": [
+      "Proyecto",
+      "Para qué sirve",
+      "Forma",
+      "Stars",
+      "Commits 90 días",
+      "Último commit UTC",
+      "Puntuación de mantenimiento",
+      "Licencia"
+    ],
+    "rankings": [
+      "Proyecto",
+      "Categoría",
+      "Capa de mantenimiento",
+      "Stars",
+      "Commits 90 días",
+      "Último commit UTC",
+      "Puntuación de mantenimiento"
+    ]
   },
   "sections": {
     "current": "Inclusiones actuales",

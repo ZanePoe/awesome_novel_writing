@@ -1343,5 +1343,180 @@
       "source": "https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/LICENSE",
       "note": "仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致；词汇替换实测数字源于作者自评说明。"
     }
+  },
+  {
+    "repo": "oscar-wang-xin/xin-skills",
+    "name": "xin-skills 小说文风锁定",
+    "category": "style",
+    "form": "Skill 技能集",
+    "scope": "core",
+    "description": "基于正文样本量化统计与十维写作风格规范萃取小说文风锁定 Skill，覆盖番茄、金庸、古龙与网络文学名家等 139 个风格包。",
+    "boundary": "聚焦文风句式与对话节奏锁定，只学文笔声口而不复制原著剧情；需配合宿主 Agent 使用。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 3,
+        "url": "https://github.com/oscar-wang-xin/xin-skills/blob/a24b7a742c21ff72761901031ff0275c511372b3/README.md#L3"
+      }
+    ],
+    "evidence_commit": "a24b7a742c21ff72761901031ff0275c511372b3",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://api.github.com/repos/oscar-wang-xin/xin-skills/license",
+      "note": "GitHub SPDX 识别；内置文风范例源自公开小说语料统计特征，不代授原著作品版权。"
+    }
+  },
+  {
+    "repo": "cminn10/ai-novel-workspace",
+    "name": "ai-novel-workspace",
+    "category": "style",
+    "form": "工作区与 Skill",
+    "scope": "core",
+    "description": "平台无关的 AI 小说工作区：从样本文本提炼 9 通用维与 7 中文专属维风格指南，配合四级规则继承树与防吃书验证防止长篇风格漂移。",
+    "boundary": "偏重规则文件与提示词约束组织，长篇一致性仍依赖宿主子代理与人工验收环节。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 5,
+        "url": "https://github.com/cminn10/ai-novel-workspace/blob/f42921fcefc221ee4e46ef4c014f556e277d259a/README.md#L5"
+      }
+    ],
+    "evidence_commit": "f42921fcefc221ee4e46ef4c014f556e277d259a",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://api.github.com/repos/cminn10/ai-novel-workspace/license",
+      "note": "GitHub SPDX 识别。"
+    }
+  },
+  {
+    "repo": "liangjfblue/writer-dna",
+    "name": "WriterDNA",
+    "category": "style",
+    "form": "Skill 蒸馏工具",
+    "scope": "adjacent",
+    "description": "从原始文章、聊天记录或参考作家语料中按「人格轨 + 技法轨」双轨蒸馏写作知识库，编译个人写作 Skill 并支持 L5 运行时纠错持久化。",
+    "boundary": "通用写作蒸馏（涵盖公众号/小说等，属相邻工具）；仓库未提供 LICENSE 文件。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 5,
+        "url": "https://github.com/liangjfblue/writer-dna/blob/746d3117dfdde675623ea0442e89f18450e6e1d6/README.md#L5"
+      }
+    ],
+    "evidence_commit": "746d3117dfdde675623ea0442e89f18450e6e1d6",
+    "license_review": {
+      "status": "unverified",
+      "label": "待核验",
+      "source": "https://api.github.com/repos/liangjfblue/writer-dna/license",
+      "note": "GitHub 许可端点未识别且仓库无根目录 LICENSE 文件，保留核验缺口。"
+    }
+  },
+  {
+    "repo": "snowmays/style-alchemy",
+    "name": "写作风格炼金术 Style Alchemy",
+    "category": "style",
+    "form": "Skill 技能包",
+    "scope": "adjacent",
+    "description": "归一化一批中长文样本并自动提炼五通用维与场景增量维度，输出深度分析报告、机器可读 style_profile.yaml 与一键生成的 write-as-<id> Skill。",
+    "boundary": "主要针对博客/公众号/散文等中长文风格提炼（属相邻参考），合规边界提示须注意在世真人姓名权与混淆风险。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 7,
+        "url": "https://github.com/snowmays/style-alchemy/blob/b17cfa6e23433ac0e44ca6d899ac9922aaa0b240/README.md#L7"
+      }
+    ],
+    "evidence_commit": "b17cfa6e23433ac0e44ca6d899ac9922aaa0b240",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://api.github.com/repos/snowmays/style-alchemy/license",
+      "note": "GitHub SPDX 识别。"
+    }
+  },
+  {
+    "repo": "shannhk/writing-voice-skill",
+    "name": "Writing Voice Skill",
+    "category": "style",
+    "form": "Skill 技能",
+    "scope": "adjacent",
+    "description": "通过 6 层认知考古方法论分析任意文本的声音 DNA（表层模式、心理架构、潜意识节奏、句法指纹等），生成结构化 JSON 与风格分析报告。",
+    "boundary": "通用文本声口剖析（属相邻工具）；仓库 README 末尾自标 MIT 但根目录无单独 LICENSE 文件，按口径记待核验。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 3,
+        "url": "https://github.com/shannhk/writing-voice-skill/blob/7addf84e7fcacb12a0a23f783cb53a3df158f546/README.md#L3"
+      }
+    ],
+    "evidence_commit": "7addf84e7fcacb12a0a23f783cb53a3df158f546",
+    "license_review": {
+      "status": "unverified",
+      "label": "待核验",
+      "source": "https://api.github.com/repos/shannhk/writing-voice-skill/license",
+      "note": "GitHub API 许可识别为空且缺少根目录 LICENSE 文件，仅 README 末行声明 MIT。"
+    }
+  },
+  {
+    "repo": "atifmanzoorali/style-extract-skill",
+    "name": "style-extract-skill",
+    "category": "style",
+    "form": "Skill 技能",
+    "scope": "adjacent",
+    "description": "针对缺少纯净样本的冷启动场景，通过 5 板块 15 个深度编辑访谈问题萃取作者真实声口，产出可执行语气准则与 Never Do This 禁用清单。",
+    "boundary": "通用英文写作访谈工具（0★、无样本直接提取路径，属相邻工具）；仓库未提供 LICENSE 文件。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 3,
+        "url": "https://github.com/atifmanzoorali/style-extract-skill/blob/ba74e9960ecb477495dcca42bb712673a24c0df8/README.md#L3"
+      }
+    ],
+    "evidence_commit": "ba74e9960ecb477495dcca42bb712673a24c0df8",
+    "license_review": {
+      "status": "unverified",
+      "label": "待核验",
+      "source": "https://api.github.com/repos/atifmanzoorali/style-extract-skill/license",
+      "note": "GitHub 许可端点未识别且仓库无 LICENSE 文件，保留核验缺口。"
+    }
+  },
+  {
+    "repo": "xin-yi33/-novel-writer-skill",
+    "name": "Novel Writer Skill 小说写作助手",
+    "category": "skills",
+    "form": "Skill 技能包",
+    "scope": "core",
+    "description": "覆盖细纲、长篇记忆、卡文助手与自动发布的网文创作 Skill，特色在于内置 J1–J8 八大维度中文小说写作质量指南（四段结构/潜台词对话/白描留白/节奏波浪）。",
+    "boundary": "规则驱动依赖宿主 Agent 与大模型表现；内含自动上传发布浏览器引导属于可选辅助功能。",
+    "seed": false,
+    "reviewed_at": "2026-12-01",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 5,
+        "url": "https://github.com/xin-yi33/-novel-writer-skill/blob/d01ba0d157740de1557dbbb084877cc0ab7f3341/README.md#L5"
+      }
+    ],
+    "evidence_commit": "d01ba0d157740de1557dbbb084877cc0ab7f3341",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://api.github.com/repos/xin-yi33/-novel-writer-skill/license",
+      "note": "GitHub SPDX 识别。"
+    }
   }
 ]

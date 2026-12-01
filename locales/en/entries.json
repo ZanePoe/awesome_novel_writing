@@ -371,5 +371,57 @@
     "boundary": "Dedicated to Korean prose polishing (included as an adjacent multi-language humanizer reference), not Chinese or English novel serialization.",
     "license_label": "MIT",
     "license_note": "Root LICENSE is MIT per GitHub SPDX; before/after reduction figures come from the author's own evaluation notes."
+  },
+  "oscar-wang-xin/xin-skills": {
+    "name": "xin-skills Novel Style Lock",
+    "description": "Extracts ten-dimensional style specifications and statistical prose baselines into runnable Agent Skills, bundling 139 style packs across Chinese web fiction and wuxia authors.",
+    "form": "Skill pack",
+    "boundary": "Focuses strictly on narrative voice, sentence rhythm and dialogue style without copying plotlines; runs inside a host Agent.",
+    "license_label": "MIT",
+    "license_note": "Identified via GitHub SPDX; bundled style analyses reflect statistical traits without conveying copyrights to source novels."
+  },
+  "cminn10/ai-novel-workspace": {
+    "description": "Platform-agnostic AI novel workspace that extracts style guides across 9 general and 7 Chinese-specific dimensions, pairing a 4-tier rule hierarchy with consistency verification.",
+    "form": "Workspace and Skill",
+    "boundary": "Relies on structured markdown rules and host sub-agents for verification rather than a compiled desktop binary.",
+    "license_label": "MIT",
+    "license_note": "Identified via GitHub SPDX."
+  },
+  "liangjfblue/writer-dna": {
+    "description": "Dual-track style distiller (persona track and craft track) that builds a traceable style wiki from samples and compiles a personal writing Skill with runtime feedback overrides.",
+    "form": "Skill distiller",
+    "boundary": "General-purpose style distiller spanning articles and fiction (adjacent scope); no root LICENSE file in repository.",
+    "license_label": "Unverified",
+    "license_note": "No open license identified at GitHub API or repository root; verification gap retained."
+  },
+  "snowmays/style-alchemy": {
+    "name": "Style Alchemy",
+    "description": "Normalizes writing samples and distills five universal dimensions plus channel increments into a readable report, machine-readable style_profile.yaml, and a generated write-as Skill.",
+    "form": "Skill package",
+    "boundary": "Targets general medium- and long-form prose such as essays and blogs (adjacent scope); includes explicit notice on personality-rights boundaries.",
+    "license_label": "MIT",
+    "license_note": "Identified via GitHub SPDX."
+  },
+  "shannhk/writing-voice-skill": {
+    "description": "Extracts writing-voice DNA via a 6-layer cognitive archaeology framework (surface patterns, psychological architecture, rhythms, syntax) into JSON profiles and markdown reports.",
+    "form": "Skill",
+    "boundary": "General voice analysis across any prose (adjacent scope); README declares MIT while repository root lacks a standalone LICENSE file.",
+    "license_label": "Unverified",
+    "license_note": "GitHub license endpoint returned null and no root LICENSE file exists; README text states MIT."
+  },
+  "atifmanzoorali/style-extract-skill": {
+    "description": "Sample-free writing-voice extractor using a 15-question, 5-block editorial interview to output behavioral tone rules, a writer portrait, and an explicit Never Do This ban list.",
+    "form": "Skill",
+    "boundary": "General English editorial-interview skill with no sample corpus needed (adjacent scope, 0 stars); no LICENSE file in repository.",
+    "license_label": "Unverified",
+    "license_note": "No open license identified via GitHub API or repository root; verification gap retained."
+  },
+  "xin-yi33/-novel-writer-skill": {
+    "name": "Novel Writer Skill",
+    "description": "Web-novel creation Skill spanning outlines, long-form memory, writer's-block helper and publishing flows, featuring an 8-dimension Chinese fiction craft and quality guide.",
+    "form": "Skill pack",
+    "boundary": "Quality and memory enforcement rely on host Agent compliance; optional platform-upload workflow uses MCP browser automation.",
+    "license_label": "MIT",
+    "license_note": "Identified via GitHub SPDX."
   }
 }

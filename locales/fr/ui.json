@@ -6,6 +6,7 @@
     "workspace": "Logiciels et ateliers d'écriture de romans",
     "automation": "Agents d'écriture automatisés et moteurs de création",
     "skills": "Skills et cadres méthodologiques pour le long format",
+    "style": "Extraction de style et modélisation de voix",
     "revision": "Révision stylistique, détemplatisation et contrôle qualité",
     "screenplay": "Scénarios, adaptation en mini-drames et explications de films",
     "evaluation": "Outils d'évaluation de l'écriture créative"
@@ -39,9 +40,30 @@
     "license": "Attention licence"
   },
   "headers": {
-    "categories": ["Catégorie", "Nombre", "Projets les mieux classés"],
-    "detail": ["Projet", "Usage", "Forme", "Étoiles", "Commits 90 j", "Dernier commit UTC", "Score de maintenance", "Licence"],
-    "rankings": ["Projet", "Catégorie", "Palier de maintenance", "Étoiles", "Commits 90 j", "Dernier commit UTC", "Score de maintenance"]
+    "categories": [
+      "Catégorie",
+      "Nombre",
+      "Projets les mieux classés"
+    ],
+    "detail": [
+      "Projet",
+      "Usage",
+      "Forme",
+      "Étoiles",
+      "Commits 90 j",
+      "Dernier commit UTC",
+      "Score de maintenance",
+      "Licence"
+    ],
+    "rankings": [
+      "Projet",
+      "Catégorie",
+      "Palier de maintenance",
+      "Étoiles",
+      "Commits 90 j",
+      "Dernier commit UTC",
+      "Score de maintenance"
+    ]
   },
   "sections": {
     "current": "Sélection actuelle",

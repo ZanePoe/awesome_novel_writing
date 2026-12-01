@@ -6,6 +6,7 @@
     "workspace": "Novel-writing software and workbenches",
     "automation": "Automated writing agents and creation engines",
     "skills": "Long-form creation skills and method frameworks",
+    "style": "Style extraction and voice modeling",
     "revision": "Style revision, de-templating and quality checks",
     "screenplay": "Screenplays, short-drama adaptation and film narration",
     "evaluation": "Creative writing evaluation tools"
@@ -39,9 +40,30 @@
     "license": "License caution"
   },
   "headers": {
-    "categories": ["Category", "Count", "Top-ranked projects"],
-    "detail": ["Project", "Purpose", "Form", "Stars", "90-day commits", "Last commit (UTC)", "Maintenance score", "License"],
-    "rankings": ["Project", "Category", "Maintenance tier", "Stars", "90-day commits", "Last commit (UTC)", "Maintenance score"]
+    "categories": [
+      "Category",
+      "Count",
+      "Top-ranked projects"
+    ],
+    "detail": [
+      "Project",
+      "Purpose",
+      "Form",
+      "Stars",
+      "90-day commits",
+      "Last commit (UTC)",
+      "Maintenance score",
+      "License"
+    ],
+    "rankings": [
+      "Project",
+      "Category",
+      "Maintenance tier",
+      "Stars",
+      "90-day commits",
+      "Last commit (UTC)",
+      "Maintenance score"
+    ]
   },
   "sections": {
     "current": "Current coverage",

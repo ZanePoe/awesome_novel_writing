@@ -371,5 +371,57 @@
     "boundary": "Especializada en pulir textos en coreano (incluida como referencia adyacente multilingüe), no en serialización narrativa en chino o inglés.",
     "license_label": "MIT",
     "license_note": "La LICENSE raíz es MIT según GitHub SPDX; las cifras de reducción proceden de notas de evaluación del propio autor."
+  },
+  "oscar-wang-xin/xin-skills": {
+    "name": "xin-skills Bloqueo de Estilo",
+    "description": "Extrae especificaciones estilísticas en diez dimensiones y métricas estadísticas de prosa hacia Skills ejecutables, con 139 paquetes de estilo literario.",
+    "form": "Paquete de Skills",
+    "boundary": "Se limita a fijar voz narrativa, ritmo y diálogo sin copiar tramas ni escenarios; requiere un agente anfitrión.",
+    "license_label": "MIT",
+    "license_note": "Identificada vía SPDX de GitHub; las guías reflejan rasgos estadísticos sin transferir derechos de obras originales."
+  },
+  "cminn10/ai-novel-workspace": {
+    "description": "Espacio de trabajo independiente para novela con IA que analiza estilos en 9 dimensiones generales y 7 propias del chino, junto con reglas en 4 niveles y verificación de coherencia.",
+    "form": "Espacio de trabajo y Skill",
+    "boundary": "Se basa en reglas estructuradas en Markdown y subagentes del anfitrión en lugar de un editor binario autónomo.",
+    "license_label": "MIT",
+    "license_note": "Identificada vía SPDX de GitHub."
+  },
+  "liangjfblue/writer-dna": {
+    "description": "Destilador de estilo de doble vía (personalidad y técnica) que crea una base de conocimiento trazable y compila una Skill de escritura con corrección en tiempo de ejecución.",
+    "form": "Destilador de Skill",
+    "boundary": "Abarca artículos generales además de ficción (ámbito adyacente); el repositorio no incluye archivo LICENSE.",
+    "license_label": "Sin verificar",
+    "license_note": "No se detectó licencia abierta en la API ni en la raíz del repositorio; se conserva la nota de revisión."
+  },
+  "snowmays/style-alchemy": {
+    "name": "Style Alchemy",
+    "description": "Normaliza muestras de texto y destila cinco dimensiones universales junto a variantes de canal en un informe, un style_profile.yaml y una Skill write-as generada.",
+    "form": "Paquete Skill",
+    "boundary": "Orientado a ensayos y blogs de formato medio-largo (ámbito adyacente); advierte sobre límites de derechos de imagen y marca.",
+    "license_label": "MIT",
+    "license_note": "Identificada vía SPDX de GitHub."
+  },
+  "shannhk/writing-voice-skill": {
+    "description": "Extrae el ADN de voz de escritura mediante 6 capas de análisis cognitivo (patrones superficiales, arquitectura psicológica, ritmo y sintaxis) en perfiles JSON e informes.",
+    "form": "Skill",
+    "boundary": "Análisis general de voz aplicable a cualquier prosa (ámbito adyacente); el README declara MIT pero falta el archivo LICENSE en raíz.",
+    "license_label": "Sin verificar",
+    "license_note": "La API de licencia devolvió vacío y falta archivo LICENSE raíz; el README menciona MIT."
+  },
+  "atifmanzoorali/style-extract-skill": {
+    "description": "Extractor de voz de escritura sin muestras que emplea una entrevista de 15 preguntas en 5 bloques para generar reglas de tono accionables y lista explícita de prohibiciones.",
+    "form": "Skill",
+    "boundary": "Skill general de entrevista editorial en inglés sin muestras previas (ámbito adyacente, 0 estrellas); sin archivo LICENSE.",
+    "license_label": "Sin verificar",
+    "license_note": "No se identificó licencia abierta en GitHub ni en la raíz del repositorio; se conserva la reserva."
+  },
+  "xin-yi33/-novel-writer-skill": {
+    "name": "Novel Writer Skill",
+    "description": "Skill de creación de novela web desde escaleta hasta publicación, con guía integrada de calidad narrativa china en 8 dimensiones (estructura en 4 actos, subtexto y ritmo).",
+    "form": "Paquete Skill",
+    "boundary": "La aplicación de calidad y memoria depende del cumplimiento del agente anfitrión; la carga a plataformas es opcional vía MCP.",
+    "license_label": "MIT",
+    "license_note": "Identificada vía SPDX de GitHub."
   }
 }
