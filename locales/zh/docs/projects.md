@@ -9,7 +9,7 @@
 
 - 分类：小说创作软件与工作台；形态：桌面 / 自托管工作台。
 - 适用边界：原名 AI Novel Writing Assistant；许可需同时核验核心与商业组件。
-- 维护状态：近90天有提交；30 天提交 605 次，90 天提交 986 次。
+- 维护状态：近90天有提交；30 天提交 608 次，90 天提交 997 次。
 - 许可：[AGPL-3.0 + 商用附加说明](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/LICENSE)；存在附加许可说明。LICENSE 同时列出 AGPL 与服务型商用另行授权说明；按作者原文记录，不将其简化为无附加条件的 AGPL。
 - 功能核验：2026-11-05；[来源 1](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/README.md#L7)。
 
@@ -19,7 +19,7 @@
 
 - 分类：小说创作软件与工作台；形态：桌面应用。
 - 适用边界：原名 AI Novel Writer；模型需另配，桌面主产品与 DSH 开发预览插件分开看。
-- 维护状态：近90天有提交；30 天提交 3493 次，90 天提交 6278 次。
+- 维护状态：近90天有提交；30 天提交 3409 次，90 天提交 6296 次。
 - 许可：[GPL-3.0](https://api.github.com/repos/EthanYoQ/Pagekin/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/EthanYoQ/Pagekin/blob/2bf8b5aac5fc3bc679a13843af221424941b93b5/README.md#L17)。
 
@@ -29,7 +29,7 @@
 
 - 分类：小说创作软件与工作台；形态：桌面应用（Markdown 式纯文本）。
 - 适用边界：纯本地无 AI 生成能力，定位是结构化稿件组织与导出，不与云端大模型写作工作台直接对齐。
-- 维护状态：近90天有提交；30 天提交 109 次，90 天提交 516 次。
+- 维护状态：近90天有提交；30 天提交 101 次，90 天提交 514 次。
 - 许可：[GPL-3.0](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/LICENSE.md)；开放许可证已核验。仓库根 LICENSE.md 为 GPL-3.0，与 GitHub SPDX 识别一致；桌面安装包及第三方依赖许可另计。
 - 功能核验：2026-12-01；[来源 1](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/README.md#L9)。
 
@@ -39,7 +39,7 @@
 
 - 分类：小说创作软件与工作台；形态：创作工作台。
 - 适用边界：兼含剧本、漫画和互动世界，不能把全部功能都当作正文写作能力。
-- 维护状态：近90天有提交；30 天提交 1843 次，90 天提交 3796 次。
+- 维护状态：近90天有提交；30 天提交 1848 次，90 天提交 3745 次。
 - 许可：[MIT](https://api.github.com/repos/yuanbw2025/storyforge/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/yuanbw2025/storyforge/blob/349051b8596a6795219dc37a7a1224b54ee94716/README.md#L15)。
 
@@ -49,19 +49,9 @@
 
 - 分类：小说创作软件与工作台；形态：创作 IDE / 预览版。
 - 适用边界：当前 v2 正在重建；AI 写作工作室等列在路线图，不按旧版功能宣称已完成。
-- 维护状态：近90天有提交；30 天提交 6438 次，90 天提交 10405 次。
+- 维护状态：近90天有提交；30 天提交 5967 次，90 天提交 10395 次。
 - 许可：[AGPL-3.0](https://api.github.com/repos/notnotype/neuro-book/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/notnotype/neuro-book/blob/16cfeb9d589761ee823ab6e87bebeec58ba7abf1/README.md#L26)。
-
-## [Reveric 幻界](https://github.com/looplj/reveric)
-
-以智能体连接长篇小说、剧本改编、分镜、3D 导演台和剪辑流程的桌面创作工作台。
-
-- 分类：小说创作软件与工作台；形态：本地优先桌面创作工作台。
-- 适用边界：默认分支为 unstable；项目采用 BYOK，文稿本地保存不代表调用远程文本、图像、音频或视频模型时数据不会外发。
-- 维护状态：近90天有提交；30 天提交 206 次，90 天提交 306 次。
-- 许可：[AGPL-3.0 + Section 7 署名要求](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/NOTICES)；存在附加许可说明。修改版界面需保留 Based on Reveric by looplj. 和原项目链接；另提供商业许可路径，第三方材料依各自许可。
-- 功能核验：2026-11-06；[来源 1](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/README.md#L76) · [来源 2](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/README.md#L91)。
 
 ## [Denova](https://github.com/alfredxw/denova)
 
@@ -69,9 +59,19 @@
 
 - 分类：小说创作软件与工作台；形态：创作平台。
 - 适用边界：兼含角色扮演；游戏体验功能不等同长篇小说自动生成能力。
-- 维护状态：近90天有提交；30 天提交 47 次，90 天提交 315 次。
+- 维护状态：近90天有提交；30 天提交 48 次，90 天提交 313 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/alfredxw/denova/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/alfredxw/denova/blob/94562b4e918da50487f609fa27522f339eba9bec/README.md#L58)。
+
+## [Reveric 幻界](https://github.com/looplj/reveric)
+
+以智能体连接长篇小说、剧本改编、分镜、3D 导演台和剪辑流程的桌面创作工作台。
+
+- 分类：小说创作软件与工作台；形态：本地优先桌面创作工作台。
+- 适用边界：默认分支为 unstable；项目采用 BYOK，文稿本地保存不代表调用远程文本、图像、音频或视频模型时数据不会外发。
+- 维护状态：近90天有提交；30 天提交 154 次，90 天提交 306 次。
+- 许可：[AGPL-3.0 + Section 7 署名要求](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/NOTICES)；存在附加许可说明。修改版界面需保留 Based on Reveric by looplj. 和原项目链接；另提供商业许可路径，第三方材料依各自许可。
+- 功能核验：2026-11-06；[来源 1](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/README.md#L76) · [来源 2](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/README.md#L91)。
 
 ## [Goink](https://github.com/sigpanic/goink)
 
@@ -79,7 +79,7 @@
 
 - 分类：小说创作软件与工作台；形态：桌面应用。
 - 适用边界：需要配置模型；“实时决策”是项目设计描述，尚未实测质量。
-- 维护状态：近90天有提交；30 天提交 33 次，90 天提交 392 次。
+- 维护状态：近90天有提交；30 天提交 28 次，90 天提交 392 次。
 - 许可：[AGPL-3.0](https://api.github.com/repos/sigpanic/goink/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/sigpanic/goink/blob/c6a221c3b9a2b1c14db3ecc5028844b9c4e4449e/README.md#L6)。
 
@@ -89,7 +89,7 @@
 
 - 分类：小说创作软件与工作台；形态：跨平台应用。
 - 适用边界：官方明确不面向一句提示自动得到整本小说的场景。
-- 维护状态：近90天有提交；30 天提交 23 次，90 天提交 104 次。
+- 维护状态：近90天有提交；30 天提交 23 次，90 天提交 100 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/syrizelink/OpenFic/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/syrizelink/OpenFic/blob/efcfd94ce12f795fac597f9265fd817aa4afeb29/README.md#L15)。
 
@@ -119,7 +119,7 @@
 
 - 分类：小说创作软件与工作台；形态：桌面应用。
 - 适用边界：基础写作可离线；AI 调用和联网功能的运行条件另计。
-- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 16 次。
+- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 15 次。
 - 许可：[AGPL-3.0](https://api.github.com/repos/yilujian/easy-writing/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/yilujian/easy-writing/blob/75b5b1f3704fa9ff8df42557b9bf7ec348b9135c/README.md#L3)。
 
@@ -129,7 +129,7 @@
 
 - 分类：小说创作软件与工作台；形态：桌面 IDE。
 - 适用边界：本地保存不意味着调用远程模型时稿件不会外发。
-- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 14 次。
+- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 12 次。
 - 许可：[GPL-3.0](https://api.github.com/repos/heider-x/vela/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/heider-x/vela/blob/4ab34640d33d9bb560c313fac8788a83aba18884/README.md#L22)。
 
@@ -259,7 +259,7 @@
 
 - 分类：长篇创作技能与方法框架；形态：Agent 技能包。
 - 适用边界：运行在已有 Agent 中；不把资料采集和文本生成效果混为一谈。
-- 维护状态：近90天有提交；30 天提交 58 次，90 天提交 166 次。
+- 维护状态：近90天有提交；30 天提交 53 次，90 天提交 160 次。
 - 许可：[MIT](https://api.github.com/repos/zenstory-ai/oh-story-claudecode/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/zenstory-ai/oh-story-claudecode/blob/0b5cf2a7a37d605706f6406b66526f6d6d714141/README.md#L8)。
 
@@ -279,7 +279,7 @@
 
 - 分类：长篇创作技能与方法框架；形态：OpenCode 移植 / 扩展。
 - 适用边界：是 webnovel-writer 的明确衍生实现；单独记录宿主差异，不当作无关系项目。
-- 维护状态：近90天有提交；30 天提交 63 次，90 天提交 253 次。
+- 维护状态：近90天有提交；30 天提交 66 次，90 天提交 256 次。
 - 许可：[GPL-3.0](https://api.github.com/repos/lujih/webnovel-writer-opencode/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/lujih/webnovel-writer-opencode/blob/d6b3b143500c3118bcec42e051825ed0c10dddc8/README.md#L1)。
 
@@ -289,7 +289,7 @@
 
 - 分类：长篇创作技能与方法框架；形态：可视化创作插件（DeepSeek Harness）。
 - 适用边界：依赖 DeepSeek Harness 宿主环境与外部模型 Key 才能执行，非独立离线的端到端整书生成器。
-- 维护状态：近90天有提交；30 天提交 18 次，90 天提交 57 次。
+- 维护状态：近90天有提交；30 天提交 17 次，90 天提交 56 次。
 - 许可：[MIT](https://github.com/zenstory-ai/oh-story-dsh/blob/149467b5e469a7ffb4bdea7c45d27d189fef9e35/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致；所调用模型与素材条款另计。
 - 功能核验：2026-12-01；[来源 1](https://github.com/zenstory-ai/oh-story-dsh/blob/149467b5e469a7ffb4bdea7c45d27d189fef9e35/README.md#L8)。
 
@@ -299,7 +299,7 @@ BYOK 本地网文共写工作台，以条目化世界书、正则确定性复检
 
 - 分类：长篇创作技能与方法框架；形态：门控共写流水线工作台（桌面端）。
 - 适用边界：README 注明为公测中简体中文单语产品，主要面向 Windows 桌面环境且需自备模型 Key，暂无英文界面。
-- 维护状态：近90天有提交；30 天提交 3 次，90 天提交 425 次。
+- 维护状态：近90天有提交；30 天提交 3 次，90 天提交 422 次。
 - 许可：[MIT](https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致；所接模型 API 与外部书稿合规另计。
 - 功能核验：2026-12-01；[来源 1](https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/README.md#L12) · [来源 2](https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/README.md#L15)。
 
@@ -419,7 +419,7 @@ BYOK 本地网文共写工作台，以条目化世界书、正则确定性复检
 
 - 分类：文风修订、去模板化与质量检查；形态：Agent Skill / 检查工具。
 - 适用边界：通用写作修订；降低模式化表达不代表证明文本作者身份。
-- 维护状态：近90天有提交；30 天提交 99 次，90 天提交 548 次。
+- 维护状态：近90天有提交；30 天提交 99 次，90 天提交 541 次。
 - 许可：[MIT](https://api.github.com/repos/conorbronsdon/avoid-ai-writing/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/conorbronsdon/avoid-ai-writing/blob/ccc8fc486c3a1dd6cc00be6258a6db3b12e801d3/README.md#L5)。
 
@@ -429,7 +429,7 @@ BYOK 本地网文共写工作台，以条目化世界书、正则确定性复检
 
 - 分类：文风修订、去模板化与质量检查；形态：Agent Skill。
 - 适用边界：小说修订与专业文章模式分开；不把去 AI 味视为检测器规避保证。
-- 维护状态：近90天有提交；30 天提交 6 次，90 天提交 253 次。
+- 维护状态：近90天有提交；30 天提交 23 次，90 天提交 270 次。
 - 许可：[MIT](https://api.github.com/repos/Nanako0129/sepia/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.md#L7) · [来源 2](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.zh-CN.md#L7)。
 
@@ -439,7 +439,7 @@ BYOK 本地网文共写工作台，以条目化世界书、正则确定性复检
 
 - 分类：文风修订、去模板化与质量检查；形态：韩文去 AI 味 CLI Skill。
 - 适用边界：专攻韩语文本润色（属非中文/英文写作邻接参考），不用于长篇中文或英文小说连载生成。
-- 维护状态：近90天有提交；30 天提交 90 次，90 天提交 167 次。
+- 维护状态：近90天有提交；30 天提交 90 次，90 天提交 163 次。
 - 许可：[MIT](https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致；词汇替换实测数字源于作者自评说明。
 - 功能核验：2026-12-01；[来源 1](https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/README.md#L9) · [来源 2](https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/README.md#L11)。
 
@@ -449,19 +449,19 @@ BYOK 本地网文共写工作台，以条目化世界书、正则确定性复检
 
 - 分类：文风修订、去模板化与质量检查；形态：英文润色 Skill。
 - 适用边界：主要是通用英文文风修订，不单独评估小说质量。
-- 维护状态：近90天有提交；30 天提交 23 次，90 天提交 68 次。
+- 维护状态：近90天有提交；30 天提交 23 次，90 天提交 55 次。
 - 许可：[MIT](https://api.github.com/repos/blader/humanizer/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/blader/humanizer/blob/0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0/README.md#L8)。
 
-## [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish)
+## [STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer)
 
-让 LLM 用 ASD-STE100 受控英语写文档与回复：短句、主动语态、一词一义，默认通俗、按需严格。
+两遍改写文本：先按 Wikipedia「AI 写作特征」清单清掉 26 个机器味套路，再按 ASD-STE100 受控英语重搭短句。
 
-- 分类：文风修订、去模板化与质量检查；形态：受控英语写作 Skill。
-- 适用边界：针对英文技术文本的可读性，不处理小说叙事、中文稿件或风格创意；README 的 −95% 缺陷等数字来自作者自建 evals，由 evals/check_numbers.py 在每次推送时于 CI 复算，仍不是第三方评测；用 skills CLI 安装只装 skill，不含 session hook 与 output style。
-- 维护状态：近90天有提交；30 天提交 2 次，90 天提交 13 次。
-- 许可：[MIT](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；评测数据、ASD-STE100 规范文本与第三方素材依各自来源条款核验。
-- 功能核验：2026-11-26；[来源 1](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L6) · [来源 2](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L34) · [来源 3](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L86)。
+- 分类：文风修订、去模板化与质量检查；形态：英文改写 Skill。
+- 适用边界：面向文档、说明、邮件、帖子等通用英文文本，不评估小说叙事质量；作者明写目标是可读性而不是规避 AI 检测；STE80 只是「80% 靠拢」ASD-STE100，完全严格会禁掉 may/should 等常见词，中文稿件效果需自行验证。
+- 维护状态：近90天有提交；30 天提交 14 次，90 天提交 14 次。
+- 许可：[MIT](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；规则清单引用的 Wikipedia 页面与其他第三方素材按各自条款核验。
+- 功能核验：2026-11-26；[来源 1](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L9) · [来源 2](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L12) · [来源 3](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L24)。
 
 ## [去 AI 味 qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei)
 
@@ -473,15 +473,15 @@ BYOK 本地网文共写工作台，以条目化世界书、正则确定性复检
 - 许可：[MIT](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致。
 - 功能核验：2026-12-01；[来源 1](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/README.md#L10)。
 
-## [STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer)
+## [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish)
 
-两遍改写文本：先按 Wikipedia「AI 写作特征」清单清掉 26 个机器味套路，再按 ASD-STE100 受控英语重搭短句。
+让 LLM 用 ASD-STE100 受控英语写文档与回复：短句、主动语态、一词一义，默认通俗、按需严格。
 
-- 分类：文风修订、去模板化与质量检查；形态：英文改写 Skill。
-- 适用边界：面向文档、说明、邮件、帖子等通用英文文本，不评估小说叙事质量；作者明写目标是可读性而不是规避 AI 检测；STE80 只是「80% 靠拢」ASD-STE100，完全严格会禁掉 may/should 等常见词，中文稿件效果需自行验证。
-- 维护状态：近90天有提交；30 天提交 14 次，90 天提交 14 次。
-- 许可：[MIT](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；规则清单引用的 Wikipedia 页面与其他第三方素材按各自条款核验。
-- 功能核验：2026-11-26；[来源 1](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L9) · [来源 2](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L12) · [来源 3](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L24)。
+- 分类：文风修订、去模板化与质量检查；形态：受控英语写作 Skill。
+- 适用边界：针对英文技术文本的可读性，不处理小说叙事、中文稿件或风格创意；README 的 −95% 缺陷等数字来自作者自建 evals，由 evals/check_numbers.py 在每次推送时于 CI 复算，仍不是第三方评测；用 skills CLI 安装只装 skill，不含 session hook 与 output style。
+- 维护状态：近90天有提交；30 天提交 2 次，90 天提交 9 次。
+- 许可：[MIT](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；评测数据、ASD-STE100 规范文本与第三方素材依各自来源条款核验。
+- 功能核验：2026-11-26；[来源 1](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L6) · [来源 2](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L34) · [来源 3](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L86)。
 
 ## [Humanizer-zh](https://github.com/op7418/Humanizer-zh)
 
@@ -519,7 +519,7 @@ BYOK 本地网文共写工作台，以条目化世界书、正则确定性复检
 
 - 分类：剧本、短剧改编与影视解说；形态：短剧技能包。
 - 适用边界：保留与小说改编相关部分；视频生成成本不包含在文本工具本身。
-- 维护状态：近90天有提交；30 天提交 40 次，90 天提交 185 次。
+- 维护状态：近90天有提交；30 天提交 37 次，90 天提交 184 次。
 - 许可：[MIT](https://api.github.com/repos/zenstory-ai/drama-skills/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/zenstory-ai/drama-skills/blob/c8f90a79032da8dd3deeec2da3abd2b063939fe5/README.md#L5)。
 
@@ -529,7 +529,7 @@ KIT Scenarist 原班团队用 C++/Qt 开发的专业故事与编剧软件，支�
 
 - 分类：剧本、短剧改编与影视解说；形态：跨平台桌面编剧与故事软件。
 - 适用边界：传统专业编剧与多体裁文档工作台，不含内置大模型自动写剧本管线；处于活跃演进期。
-- 维护状态：近90天有提交；30 天提交 36 次，90 天提交 129 次。
+- 维护状态：近90天有提交；30 天提交 44 次，90 天提交 138 次。
 - 许可：[GPL-3.0](https://github.com/story-apps/starc/blob/1caa60f03b2f907ceaf3a9772b9f1596151eae10/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 GPL-3.0，与 GitHub SPDX 一致；官方分发包或附加商业服务条款另计。
 - 功能核验：2026-12-01；[来源 1](https://github.com/story-apps/starc/blob/1caa60f03b2f907ceaf3a9772b9f1596151eae10/README.md#L9)。
 
@@ -549,7 +549,7 @@ KIT Scenarist 原班团队用 C++/Qt 开发的专业故事与编剧软件，支�
 
 - 分类：剧本、短剧改编与影视解说；形态：编剧与戏剧构作 Agent Skills 集。
 - 适用边界：提供方法论与结构化技能指令，需依托宿主 Agent 与外配大模型运行，本身不含视频/分镜渲染器。
-- 维护状态：近90天有提交；30 天提交 6 次，90 天提交 31 次。
+- 维护状态：近90天有提交；30 天提交 6 次，90 天提交 30 次。
 - 许可：[MIT](https://github.com/jtydhr88/screenwriting-skills/blob/81110874ee98d4415f86efb8310e06b0e778e2d9/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致。
 - 功能核验：2026-12-01；[来源 1](https://github.com/jtydhr88/screenwriting-skills/blob/81110874ee98d4415f86efb8310e06b0e778e2d9/README.md#L5)。
 
