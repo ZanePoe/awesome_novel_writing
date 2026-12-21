@@ -1540,6 +1540,31 @@
     }
   },
   {
+    "repo": "wind127/novel-workflow-skills",
+    "name": "novel-workflow-skills",
+    "category": "skills",
+    "form": "Agent Skills",
+    "scope": "core",
+    "description": "六个中文长篇连载创作 Agent Skills：设定、场景规划、正文起草、连续性审校、文风修订与导出校验。",
+    "boundary": "无 LICENSE 文件，商用许可待确认；分叉开篇与连载评测为作者自测口径。",
+    "seed": false,
+    "reviewed_at": "2026-12-20",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 7,
+        "url": "https://github.com/wind127/novel-workflow-skills/blob/5f003f9c92df923b694240e7a1ae13fa2f24f134/README.md#L7"
+      }
+    ],
+    "evidence_commit": "5f003f9c92df923b694240e7a1ae13fa2f24f134",
+    "license_review": {
+      "status": "unverified",
+      "label": "待核验",
+      "source": "https://github.com/wind127/novel-workflow-skills",
+      "note": "仓库未随附 LICENSE 文件，GitHub API license 查询无结果；内部研读可用，外发分发前需与作者确认。"
+    }
+  },
+  {
     "repo": "deepseek-ai/deepseek-harness",
     "name": "DeepSeek Harness Prose Standard",
     "category": "revision",
@@ -1612,6 +1637,31 @@
       "label": "MIT",
       "source": "https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE",
       "note": "仓库根 LICENSE 为 MIT（Copyright 2026 DeepSeek），与 GitHub SPDX 一致；示例与第三方内容另计。"
+    }
+  },
+  {
+    "repo": "JunZhaoNathan/inkmoss-ai-reducer",
+    "name": "Inkmoss AI Reducer",
+    "category": "revision",
+    "form": "Agent Skill",
+    "scope": "adjacent",
+    "description": "中英双语去 AI 腔 Agent Skill：审查说明书腔、防御性写作、假对比与翻译腔，保留作者判断与证据。",
+    "boundary": "面向通用文本而非小说正文；不承诺绕过 AI 检测，不自动证明语义保真。",
+    "seed": false,
+    "reviewed_at": "2026-12-20",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 11,
+        "url": "https://github.com/JunZhaoNathan/inkmoss-ai-reducer/blob/ac08bb541318cc1009a6ae87770082a429320ad4/README.md#L11"
+      }
+    ],
+    "evidence_commit": "ac08bb541318cc1009a6ae87770082a429320ad4",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://api.github.com/repos/JunZhaoNathan/inkmoss-ai-reducer/license",
+      "note": "GitHub SPDX 识别；附属模型、数据和素材许可另计。"
     }
   }
 ]

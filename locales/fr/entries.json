@@ -430,5 +430,19 @@
     "boundary": "Son périmètre réel est l'écriture technique et les commentaires de code dans le dépôt deepseek-harness, pas l'édition générale de prose chinoise pour retirer le style IA ni la révision de fiction ; SKILL.md exige un scope explicite, exclut vendor/ et les Agent Notes archivées par défaut, et dépend de l'AGENTS.md, des chemins de documentation et des scripts de vérification du dépôt : il ne s'applique pas directement à la prose de roman. La suggestion du post de confier la norme à un agent pour en distiller un Skill personnel anti-style-IA est une adaptation secondaire, pas une fonction officielle du dépôt, et son effet n'est pas vérifié. Le Skill se présente comme guidance, not a script/checklist, et ne fournit aucun détecteur automatique ; il requiert un agent hôte. MIT couvre le code du dépôt ; exemples et contenus tiers gardent leurs conditions.",
     "license_label": "MIT",
     "license_note": "La LICENSE racine du dépôt est MIT (Copyright 2026 DeepSeek), conforme au SPDX GitHub ; exemples et contenus tiers gardent leurs conditions."
+  },
+  "wind127/novel-workflow-skills": {
+    "description": "Six Agent Skills pour l'écriture de romans chinois en série : worldbuilding, planification de scènes, rédaction, révision de continuité, réécriture de style et contrôles d'exportation.",
+    "form": "Agent Skills",
+    "boundary": "Sans fichier LICENSE, la licence commerciale reste à confirmer ; les débuts alternatifs et les évaluations en série sont des auto-tests de l'auteur.",
+    "license_label": "Non vérifié",
+    "license_note": "Aucun fichier LICENSE dans le dépôt et l'API licences de GitHub ne renvoie rien ; étude interne permise, confirmer avec l'auteur avant redistribution."
+  },
+  "JunZhaoNathan/inkmoss-ai-reducer": {
+    "description": "Skill bilingue chinois-anglais pour retirer les tournures d'IA : examine la prose de manuel, l'écriture défensive, les faux contrastes et le style traduit, tout en gardant le jugement et les preuves de l'auteur.",
+    "form": "Agent Skill",
+    "boundary": "Vise les textes généraux et non la fiction ; ne promet ni de tromper les détecteurs d'IA ni de garantir la fidélité sémantique.",
+    "license_label": "MIT",
+    "license_note": "Identifiée via GitHub SPDX ; modèles, données et médias inclus sous licences séparées."
   }
 }
