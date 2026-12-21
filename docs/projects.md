@@ -9,7 +9,7 @@ Organizes whole-novel production around worldbuilding, characters, chapter-by-ch
 
 - Category: Novel-writing software and workbenches; form: Desktop / self-hosted workbench.
 - Applicability boundary: Formerly AI Novel Writing Assistant; licensing must be verified for both the core and the commercial components.
-- Maintenance status: Commits in the last 90 days; 750 commits in the last 30 days, 1423 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 755 commits in the last 30 days, 1428 in the last 90 days.
 - License: [AGPL-3.0 + commercial addendum](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/LICENSE); Additional license terms present. The LICENSE lists AGPL plus a note that service-style commercial use is authorized separately; recorded as the author states it, not simplified into unconditional AGPL.
 - Feature review: 2026-11-05; [Source 1](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/README.md#L7).
 
@@ -19,7 +19,7 @@ Long-form writing workbench covering settings, chapter blueprints, drafting, rev
 
 - Category: Novel-writing software and workbenches; form: Desktop app.
 - Applicability boundary: Formerly AI Novel Writer; models must be supplied separately, and the desktop flagship product and the DSH development-preview plugin should be viewed separately.
-- Maintenance status: Commits in the last 90 days; 3260 commits in the last 30 days, 7807 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 3253 commits in the last 30 days, 7806 in the last 90 days.
 - License: [GPL-3.0](https://api.github.com/repos/EthanYoQ/Pagekin/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
 - Feature review: 2026-11-05; [Source 1](https://github.com/EthanYoQ/Pagekin/blob/2bf8b5aac5fc3bc679a13843af221424941b93b5/README.md#L17).
 
@@ -29,7 +29,7 @@ Local-first storytelling tool covering novel creation, story adaptation and inte
 
 - Category: Novel-writing software and workbenches; form: Creation workbench.
 - Applicability boundary: Also includes screenplays, comics and interactive worlds; not every feature should be read as prose-writing capability.
-- Maintenance status: Commits in the last 90 days; 2989 commits in the last 30 days, 5397 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 3015 commits in the last 30 days, 5424 in the last 90 days.
 - License: [MIT](https://api.github.com/repos/yuanbw2025/storyforge/license); Open license verified. Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses.
 - Feature review: 2026-11-05; [Source 1](https://github.com/yuanbw2025/storyforge/blob/349051b8596a6795219dc37a7a1224b54ee94716/README.md#L15).
 
@@ -429,7 +429,7 @@ DeepSeek's official `dsh-prose-standard` Skill inside the deepseek-harness repos
 
 - Category: Style revision, de-templating and quality checks; form: Repository-level prose-standard Agent Skill.
 - Applicability boundary: Its actual scope is technical writing and code comments inside the deepseek-harness repository, not general Chinese prose de-AI-flavor editing or fiction revision; SKILL.md requires an explicit scope, excludes vendor/ and archived Agent Notes by default, and is tied to the repo's AGENTS.md, documentation paths and verification scripts, so it cannot be applied directly to novel prose. The post's suggestion to hand the standard to an agent to distill a personal de-AI-flavor Skill is a secondary adaptation prompt, not an official repo feature, and its effect is unverified. The Skill describes itself as guidance, not a script or checklist, and provides no automated detector; it needs a host Agent. MIT covers the repository code; examples and third-party content keep their own terms.
-- Maintenance status: Commits in the last 90 days; 2582 commits in the last 30 days, 12442 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 2578 commits in the last 30 days, 12399 in the last 90 days.
 - License: [MIT](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE); Open license verified. Repository root LICENSE is MIT (Copyright 2026 DeepSeek), matching GitHub SPDX; examples and third-party content keep their own terms.
 - Feature review: 2026-12-17; [Source 1](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L3) · [Source 2](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L8) · [Source 3](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L16) · [Source 4](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L22) · [Source 5](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L38) · [Source 6](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L58) · [Source 7](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L63) · [Source 8](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L77) · [Source 9](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L3) · [Source 10](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L13) · [Source 11](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE#L1).
 
@@ -489,7 +489,7 @@ Simplified Chinese humanizer skill that restructures phrasing to remove mechanic
 
 - Category: Style revision, de-templating and quality checks; form: Simplified-Chinese rewrite Skill.
 - Applicability boundary: Targets Simplified Chinese prose revision and AI-tell cleanup; does not plan long-form outlines or track story-bible continuity.
-- Maintenance status: Commits in the last 90 days; 20 commits in the last 30 days, 20 in the last 90 days.
+- Maintenance status: Commits in the last 90 days; 18 commits in the last 30 days, 20 in the last 90 days.
 - License: [MIT](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/LICENSE); Open license verified. Root LICENSE is MIT per GitHub SPDX.
 - Feature review: 2026-12-01; [Source 1](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/README.md#L10).
 

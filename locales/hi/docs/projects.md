@@ -9,7 +9,7 @@
 
 - श्रेणी: उपन्यास-लेखन सॉफ़्टवेयर और वर्कबेंच; रूप: डेस्कटॉप / सेल्फ़-होस्टेड वर्कबेंच।
 - लागू सीमा: मूल नाम AI Novel Writing Assistant; लाइसेंस में कोर और वाणिज्यिक घटक दोनों की जाँच ज़रूरी।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 750 कमिट, 90 दिनों में 1423 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 755 कमिट, 90 दिनों में 1428 कमिट।
 - लाइसेंस: [AGPL-3.0 + वाणिज्यिक अतिरिक्त शर्तें](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/LICENSE); अतिरिक्त लाइसेंस-शर्तें मौजूद। LICENSE में AGPL और सर्विस-आधारित वाणिज्यिक उपयोग के लिए अलग प्राधिकरण-नोट दोनों सूचीबद्ध हैं; लेखक के मूल शब्दों के अनुसार दर्ज, इसे बिना-शर्त AGPL में सरल नहीं किया गया।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/README.md#L7)।
 
@@ -19,7 +19,7 @@
 
 - श्रेणी: उपन्यास-लेखन सॉफ़्टवेयर और वर्कबेंच; रूप: डेस्कटॉप ऐप।
 - लागू सीमा: मूल नाम AI Novel Writer; मॉडल अलग से कॉन्फ़िगर करना होगा; डेस्कटॉप मुख्य प्रोडक्ट और DSH डेवलपमेंट-प्रीव्यू प्लगइन को अलग मानें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 3260 कमिट, 90 दिनों में 7807 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 3253 कमिट, 90 दिनों में 7806 कमिट।
 - लाइसेंस: [GPL-3.0](https://api.github.com/repos/EthanYoQ/Pagekin/license); खुला लाइसेंस सत्यापित। GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/EthanYoQ/Pagekin/blob/2bf8b5aac5fc3bc679a13843af221424941b93b5/README.md#L17)।
 
@@ -29,7 +29,7 @@
 
 - श्रेणी: उपन्यास-लेखन सॉफ़्टवेयर और वर्कबेंच; रूप: लेखन वर्कबेंच।
 - लागू सीमा: पटकथा, कॉमिक और इंटरैक्टिव दुनिया भी शामिल; सभी फ़ीचर को मुख्य-पाठ लेखन-क्षमता नहीं माना जा सकता।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 2989 कमिट, 90 दिनों में 5397 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 3015 कमिट, 90 दिनों में 5424 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/yuanbw2025/storyforge/license); खुला लाइसेंस सत्यापित। GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/yuanbw2025/storyforge/blob/349051b8596a6795219dc37a7a1224b54ee94716/README.md#L15)।
 
@@ -429,7 +429,7 @@ DeepSeek का आधिकारिक `dsh-prose-standard` Skill, deepseek-ha
 
 - श्रेणी: शैली-संशोधन, डी-टेम्प्लेटाइज़ेशन और गुणवत्ता जाँच; रूप: रिपॉज़िटरी-स्तरीय prose-standard Agent Skill।
 - लागू सीमा: इसका वास्तविक दायरा deepseek-harness रिपॉज़िटरी के भीतर तकनीकी लेखन और कोड कमेंट है, सामान्य चीनी गद्य से AI-स्वाद हटाने या कथा-संपादन का उपकरण नहीं; SKILL.md स्पष्ट scope माँगता है, डिफ़ॉल्ट रूप से vendor/ और आर्काइव Agent Notes को बाहर रखता है, और रेपो के AGENTS.md, दस्तावेज़ पथों व सत्यापन स्क्रिप्ट से बंधा है, इसलिए उपन्यास गद्य पर सीधे लागू नहीं होता। पोस्ट का सुझाव कि मानक को Agent को देकर व्यक्तिगत de-AI-flavor Skill बनवाया जाए, एक द्वितीयक adaptation prompt है, रेपो की आधिकारिक सुविधा नहीं, और उसका प्रभाव असत्यापित है। Skill स्वयं को guidance, not a script/checklist बताता है और स्वचालित detector नहीं देता; इसके लिए host Agent चाहिए। MIT रेपो कोड को कवर करता है; उदाहरण और तृतीय-पक्ष सामग्री अपनी शर्तें रखते हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 2582 कमिट, 90 दिनों में 12442 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 2578 कमिट, 90 दिनों में 12399 कमिट।
 - लाइसेंस: [MIT](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की रूट LICENSE MIT है (Copyright 2026 DeepSeek), GitHub SPDX से मेल खाती है; उदाहरण और तृतीय-पक्ष सामग्री अपनी शर्तें रखते हैं।
 - फ़ंक्शन सत्यापन: 2026-12-17; [स्रोत 1](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L3) · [स्रोत 2](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L8) · [स्रोत 3](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L16) · [स्रोत 4](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L22) · [स्रोत 5](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L38) · [स्रोत 6](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L58) · [स्रोत 7](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L63) · [स्रोत 8](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L77) · [स्रोत 9](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L3) · [स्रोत 10](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L13) · [स्रोत 11](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE#L1)।
 
@@ -489,7 +489,7 @@ Agent skill जो LLM से ASD-STE100 नियंत्रित अंग�
 
 - श्रेणी: शैली-संशोधन, डी-टेम्प्लेटाइज़ेशन और गुणवत्ता जाँच; रूप: सरलीकृत-चीनी पुनर्लेखन Skill।
 - लागू सीमा: सरलीकृत चीनी गद्य से AI चिह्न हटाने तक सीमित; दीर्घ कथानक रूपरेखा या निरंतरता ट्रैकिंग नहीं करती।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 20 कमिट, 90 दिनों में 20 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 18 कमिट, 90 दिनों में 20 कमिट।
 - लाइसेंस: [MIT](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE GitHub SPDX के अनुसार MIT है।
 - फ़ंक्शन सत्यापन: 2026-12-01; [स्रोत 1](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/README.md#L10)।
 

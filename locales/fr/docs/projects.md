@@ -9,7 +9,7 @@ Organise la production d'un roman entier autour de l'univers, des personnages, d
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Atelier desktop / auto-hébergé.
 - Périmètre d'application : Anciennement AI Novel Writing Assistant ; la licence demande de vérifier en parallèle le noyau et les composants commerciaux.
-- État de maintenance : Commits sur les 90 derniers jours ; 750 commits sur 30 jours, 1423 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 755 commits sur 30 jours, 1428 commits sur 90 jours.
 - Licence : [AGPL-3.0 + conditions commerciales supplémentaires](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/LICENSE) ; Conditions de licence supplémentaires. La LICENSE liste l'AGPL et une autorisation commerciale distincte pour l'usage en service ; consigné dans les termes de l'auteur, sans réduire cela à un AGPL sans conditions.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/README.md#L7).
 
@@ -19,7 +19,7 @@ Atelier d'écriture long format, de la bible et du découpage de chapitres jusqu
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Application de bureau.
 - Périmètre d'application : Anciennement AI Novel Writer ; les modèles se branchent séparément ; distinguer le produit desktop principal du plugin DSH en version d'aperçu de développement.
-- État de maintenance : Commits sur les 90 derniers jours ; 3260 commits sur 30 jours, 7807 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 3253 commits sur 30 jours, 7806 commits sur 90 jours.
 - Licence : [GPL-3.0](https://api.github.com/repos/EthanYoQ/Pagekin/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/EthanYoQ/Pagekin/blob/2bf8b5aac5fc3bc679a13843af221424941b93b5/README.md#L17).
 
@@ -29,7 +29,7 @@ Outil narratif local-first couvrant l'écriture de romans, l'adaptation de réci
 
 - Catégorie : Logiciels et ateliers d'écriture de romans ; forme : Atelier de création.
 - Périmètre d'application : Inclut aussi scénarios, bandes dessinées et mondes interactifs ; il ne faut pas traiter toutes les fonctions comme des capacités d'écriture de prose.
-- État de maintenance : Commits sur les 90 derniers jours ; 2989 commits sur 30 jours, 5397 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 3015 commits sur 30 jours, 5424 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/yuanbw2025/storyforge/license) ; Licence ouverte vérifiée. Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément.
 - Vérification fonctionnelle : 2026-11-05 ; [Source 1](https://github.com/yuanbw2025/storyforge/blob/349051b8596a6795219dc37a7a1224b54ee94716/README.md#L15).
 
@@ -429,7 +429,7 @@ Skill officiel `dsh-prose-standard` de DeepSeek dans le dépôt deepseek-harness
 
 - Catégorie : Révision stylistique, détemplatisation et contrôle qualité ; forme : Skill d'agent de norme de prose à l'échelle du dépôt.
 - Périmètre d'application : Son périmètre réel est l'écriture technique et les commentaires de code dans le dépôt deepseek-harness, pas l'édition générale de prose chinoise pour retirer le style IA ni la révision de fiction ; SKILL.md exige un scope explicite, exclut vendor/ et les Agent Notes archivées par défaut, et dépend de l'AGENTS.md, des chemins de documentation et des scripts de vérification du dépôt : il ne s'applique pas directement à la prose de roman. La suggestion du post de confier la norme à un agent pour en distiller un Skill personnel anti-style-IA est une adaptation secondaire, pas une fonction officielle du dépôt, et son effet n'est pas vérifié. Le Skill se présente comme guidance, not a script/checklist, et ne fournit aucun détecteur automatique ; il requiert un agent hôte. MIT couvre le code du dépôt ; exemples et contenus tiers gardent leurs conditions.
-- État de maintenance : Commits sur les 90 derniers jours ; 2582 commits sur 30 jours, 12442 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 2578 commits sur 30 jours, 12399 commits sur 90 jours.
 - Licence : [MIT](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine du dépôt est MIT (Copyright 2026 DeepSeek), conforme au SPDX GitHub ; exemples et contenus tiers gardent leurs conditions.
 - Vérification fonctionnelle : 2026-12-17 ; [Source 1](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L3) · [Source 2](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L8) · [Source 3](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L16) · [Source 4](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L22) · [Source 5](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L38) · [Source 6](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L58) · [Source 7](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L63) · [Source 8](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L77) · [Source 9](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L3) · [Source 10](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L13) · [Source 11](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE#L1).
 
@@ -489,7 +489,7 @@ Skill de réécriture en chinois simplifié qui supprime tics mécaniques et tou
 
 - Catégorie : Révision stylistique, détemplatisation et contrôle qualité ; forme : Skill de réécriture en chinois simplifié.
 - Périmètre d'application : Limité au polissage du chinois simplifié et au retrait des marqueurs IA ; ne gère ni planification longue ni continuité d'intrigue.
-- État de maintenance : Commits sur les 90 derniers jours ; 20 commits sur 30 jours, 20 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 18 commits sur 30 jours, 20 commits sur 90 jours.
 - Licence : [MIT](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est MIT selon GitHub SPDX.
 - Vérification fonctionnelle : 2026-12-01 ; [Source 1](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/README.md#L10).
 
