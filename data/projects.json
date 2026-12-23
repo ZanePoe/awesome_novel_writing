@@ -550,27 +550,27 @@
     }
   },
   {
-    "repo": "zenstory-ai/oh-story-claudecode",
+    "repo": "zenstory-ai/oh-story",
     "name": "Oh Story",
     "category": "skills",
     "form": "Agent 技能包",
     "scope": "core",
     "description": "覆盖网文研究、拆文、长短篇写作与修订的技能工作流。",
-    "boundary": "运行在已有 Agent 中；不把资料采集和文本生成效果混为一谈。",
+    "boundary": "运行在已有 Agent 中；不把资料采集和文本生成效果混为一谈。仓库已由 zenstory-ai/oh-story-claudecode 更名为 zenstory-ai/oh-story；本条功能证据仍固定于更名前提交 0b5cf2a7，未重新核验。",
     "seed": false,
     "reviewed_at": "2026-11-05",
     "evidence": [
       {
         "path": "README.md",
         "line": 8,
-        "url": "https://github.com/zenstory-ai/oh-story-claudecode/blob/0b5cf2a7a37d605706f6406b66526f6d6d714141/README.md#L8"
+        "url": "https://github.com/zenstory-ai/oh-story/blob/0b5cf2a7a37d605706f6406b66526f6d6d714141/README.md#L8"
       }
     ],
     "evidence_commit": "0b5cf2a7a37d605706f6406b66526f6d6d714141",
     "license_review": {
       "status": "verified",
       "label": "MIT",
-      "source": "https://api.github.com/repos/zenstory-ai/oh-story-claudecode/license",
+      "source": "https://api.github.com/repos/zenstory-ai/oh-story/license",
       "note": "GitHub SPDX 识别；附属模型、数据和素材许可另计。"
     }
   },
@@ -1662,6 +1662,151 @@
       "label": "MIT",
       "source": "https://api.github.com/repos/JunZhaoNathan/inkmoss-ai-reducer/license",
       "note": "GitHub SPDX 识别；附属模型、数据和素材许可另计。"
+    }
+  },
+  {
+    "repo": "anvilreason/talking-head-script-skill",
+    "name": "Talking Head Script Skill",
+    "category": "screenplay",
+    "form": "口播文案 Agent Skill",
+    "scope": "adjacent",
+    "description": "面向短视频口播文案与逐字稿的单文件 Agent Skill（v4.9.0）：以“灵魂五问”锁定受众与口径，按 60:30:10 区分破圈流量款/专业信任款/私域转化款，用 3–5 秒钩子、双模式篇幅（700–900 字或 1,400–1,800 字）、去 AI 味口语规则、分平台 CTA 隔离与小红书素材红线写成口播稿，并按统一宋体版式输出 `.docx` 供提词器或打印；支持 Claude Code、Codex、Cursor、Antigravity 等 Agent。",
+    "boundary": "它是单文件方法论 Skill（主要是 SKILL.md 提示规范），不是小说/文学创作工具，也不是独立软件；仓库只有 README、SKILL.md、CHANGELOG、LICENSE 和一张入群二维码海报，没有可执行脚本、`.docx` 模板、自动质检器、ASR、数据分析、剪辑或发布集成，`.docx` 需由宿主 Agent 生成，`qlmanage` 预览示例仅 macOS 可用。所谓“一线实战”“全量视频实测”“5 大实测高留存开头”及 2 秒跳出 ≤35%/5 秒完播 ≥42%/吸粉率 ≥0.50%/评论率 ≥0.25% 等数字均未给出样本量、基线或测量方法，不能独立复现；不同章节还出现口径差异（如 2 秒跳出 ≤35%/≤25%/<40%，篇幅同时有 90–150 秒、3.5–5 分钟与 700–900 字/1,400–1,800 字），应按经验参考而非硬指标使用。平台限流、小红书敏感词、广告与微信导流仅给写作建议，不构成平台规则或法律合规保证，平台政策会变；去 AI 味黑名单不能证明文本非 AI 生成或绕过检测。真实个人经历、营收/薪资和案例须核实，不得编造数据；用户稿件与客户信息可能传给宿主模型，注意隐私。README 末尾有加微信入群与创业俱乐部二维码海报，属外部导流，不是 Skill 功能；随附海报/示例文本、模型服务、目标平台及关联项目（talking-head-cut-skill、talking-head-publish-skill、ReaDive）另计。未安装或实跑。",
+    "seed": false,
+    "reviewed_at": "2026-12-22",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 3,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L3"
+      },
+      {
+        "path": "README.md",
+        "line": 5,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L5"
+      },
+      {
+        "path": "README.md",
+        "line": 11,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L11"
+      },
+      {
+        "path": "README.md",
+        "line": 12,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L12"
+      },
+      {
+        "path": "README.md",
+        "line": 13,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L13"
+      },
+      {
+        "path": "README.md",
+        "line": 16,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L16"
+      },
+      {
+        "path": "README.md",
+        "line": 22,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L22"
+      },
+      {
+        "path": "README.md",
+        "line": 40,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L40"
+      },
+      {
+        "path": "README.md",
+        "line": 54,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L54"
+      },
+      {
+        "path": "SKILL.md",
+        "line": 10,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L10"
+      },
+      {
+        "path": "SKILL.md",
+        "line": 14,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L14"
+      },
+      {
+        "path": "SKILL.md",
+        "line": 18,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L18"
+      },
+      {
+        "path": "SKILL.md",
+        "line": 20,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L20"
+      },
+      {
+        "path": "SKILL.md",
+        "line": 27,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L27"
+      },
+      {
+        "path": "SKILL.md",
+        "line": 50,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L50"
+      },
+      {
+        "path": "SKILL.md",
+        "line": 69,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L69"
+      },
+      {
+        "path": "SKILL.md",
+        "line": 70,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L70"
+      },
+      {
+        "path": "SKILL.md",
+        "line": 77,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L77"
+      },
+      {
+        "path": "SKILL.md",
+        "line": 101,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L101"
+      },
+      {
+        "path": "SKILL.md",
+        "line": 118,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L118"
+      },
+      {
+        "path": "SKILL.md",
+        "line": 129,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L129"
+      },
+      {
+        "path": "SKILL.md",
+        "line": 145,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L145"
+      },
+      {
+        "path": "SKILL.md",
+        "line": 152,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L152"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "line": 7,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/CHANGELOG.md#L7"
+      },
+      {
+        "path": "LICENSE",
+        "line": 1,
+        "url": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/LICENSE#L1"
+      }
+    ],
+    "evidence_commit": "7bc82285d608f6f8d1d9c2217927781141ee5a4f",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT（Copyright 2026 Reason），与 GitHub SPDX 一致；README 末尾的微信入群海报与二维码图片、示例文案、关联项目和目标平台另计。"
     }
   }
 ]

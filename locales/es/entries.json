@@ -158,10 +158,10 @@
     "license_label": "MIT",
     "license_note": "Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias."
   },
-  "zenstory-ai/oh-story-claudecode": {
+  "zenstory-ai/oh-story": {
     "description": "Flujo de skills que cubre el estudio de la web-novela, el análisis de obras, la escritura larga y corta y la revisión.",
     "form": "Paquete de skills para agente",
-    "boundary": "Se ejecuta dentro de un agente ya existente; no se mezclan los efectos de la recolección de material con los de la generación de texto.",
+    "boundary": "Se ejecuta dentro de un agente ya existente; no se mezclan los efectos de la recolección de material con los de la generación de texto. El repositorio pasó de zenstory-ai/oh-story-claudecode a zenstory-ai/oh-story; la evidencia funcional sigue fijada al commit anterior al cambio 0b5cf2a7 y no se re-verificó.",
     "license_label": "MIT",
     "license_note": "Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias."
   },
@@ -444,5 +444,12 @@
     "boundary": "Orientado a textos generales y no a la ficción; no promete burlar detectores de IA ni garantizar fidelidad semántica.",
     "license_label": "MIT",
     "license_note": "Identificada vía GitHub SPDX; los modelos, datos y medios incluidos tienen licencias aparte."
+  },
+  "anvilreason/talking-head-script-skill": {
+    "description": "Agent Skill de un solo archivo (v4.9.0) para guiones de talking-head y copy de voz en off para vídeos cortos: usa las Cinco Preguntas Esenciales para fijar audiencia y encuadre, separa formatos 60:30:10 de alcance/confianza/conversión privada, combina ganchos de 3–5 segundos, dos modos de longitud (700–900 o 1,400–1,800 caracteres chinos), reglas de habla natural sin sabor a IA, CTA aislados por plataforma y límites de material para Xiaohongshu, y entrega un `.docx` con formato uniforme en SimSun para teleprónter o impresión; se usa en Claude Code, Codex, Cursor, Antigravity y agentes similares.",
+    "form": "Skill de agente para guiones de talking-head",
+    "boundary": "Skill metodológica de un solo archivo (sobre todo reglas en SKILL.md), no una herramienta de ficción/literatura ni software independiente; el repositorio solo contiene README, SKILL.md, CHANGELOG, LICENSE y un póster QR de grupo de WeChat, sin scripts ejecutables, plantilla docx, comprobador automático, ASR, analítica, edición ni integración de publicación. El docx lo debe generar el agente anfitrión y el ejemplo de vista previa con qlmanage es solo para macOS. Las afirmaciones de práctica real, pruebas con vídeos completos, cinco ganchos de alta retención probados y metas como rebote a 2 s <=35%, finalización a 5 s >=42%, tasa de seguidores >=0.50% y tasa de comentarios >=0.25% no incluyen tamaño de muestra, línea base ni método de medición y no se pueden reproducir de forma independiente; las secciones también difieren (rebote a 2 s <=35%/<=25%/<40%, y duración indicada como 90–150 segundos, 3.5–5 minutos o 700–900/1,400–1,800 caracteres), así que son heurísticas, no métricas duras. La limitación de alcance de plataformas, las palabras sensibles de Xiaohongshu, la publicidad y la captación por WeChat son solo consejos de redacción, no garantías normativas ni de cumplimiento legal; las políticas cambian. Las listas negras anti-IA no demuestran que un texto no sea generado por IA ni permiten eludir detectores. Las historias personales, cifras de ingresos/salario y casos deben verificarse; no inventar datos. Los guiones e información de clientes pueden llegar al modelo anfitrión: cuidar la privacidad. El README termina con promoción de grupo de WeChat/club de emprendedores y póster QR; es marketing externo, no una función del Skill. El póster/ejemplos incluidos, servicios de modelos, plataformas de destino y proyectos asociados (talking-head-cut-skill, talking-head-publish-skill, ReaDive) tienen términos aparte. No instalado ni ejecutado.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE raíz es MIT (Copyright 2026 Reason), conforme al SPDX de GitHub; el póster QR de grupo de WeChat del README, el copy de ejemplo, proyectos asociados y plataformas de destino conservan sus términos."
   }
 }

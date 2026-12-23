@@ -9,7 +9,7 @@
 
 - 分类：小说创作软件与工作台；形态：桌面 / 自托管工作台。
 - 适用边界：原名 AI Novel Writing Assistant；许可需同时核验核心与商业组件。
-- 维护状态：近90天有提交；30 天提交 755 次，90 天提交 1428 次。
+- 维护状态：近90天有提交；30 天提交 679 次，90 天提交 1457 次。
 - 许可：[AGPL-3.0 + 商用附加说明](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/LICENSE)；存在附加许可说明。LICENSE 同时列出 AGPL 与服务型商用另行授权说明；按作者原文记录，不将其简化为无附加条件的 AGPL。
 - 功能核验：2026-11-05；[来源 1](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/README.md#L7)。
 
@@ -19,9 +19,19 @@
 
 - 分类：小说创作软件与工作台；形态：桌面应用。
 - 适用边界：原名 AI Novel Writer；模型需另配，桌面主产品与 DSH 开发预览插件分开看。
-- 维护状态：近90天有提交；30 天提交 3253 次，90 天提交 7806 次。
+- 维护状态：近90天有提交；30 天提交 2988 次，90 天提交 7807 次。
 - 许可：[GPL-3.0](https://api.github.com/repos/EthanYoQ/Pagekin/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/EthanYoQ/Pagekin/blob/2bf8b5aac5fc3bc679a13843af221424941b93b5/README.md#L17)。
+
+## [novelWriter](https://github.com/saga-soft/novelWriter)
+
+使用类 Markdown 与轻量元数据语法编写长篇小说、分片文档与交叉引用的本地纯文本编辑器。
+
+- 分类：小说创作软件与工作台；形态：桌面应用（Markdown 式纯文本）。
+- 适用边界：纯本地无 AI 生成能力，定位是结构化稿件组织与导出，不与云端大模型写作工作台直接对齐。
+- 维护状态：近90天有提交；30 天提交 53 次，90 天提交 493 次。
+- 许可：[GPL-3.0](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/LICENSE.md)；开放许可证已核验。仓库根 LICENSE.md 为 GPL-3.0，与 GitHub SPDX 识别一致；桌面安装包及第三方依赖许可另计。
+- 功能核验：2026-12-01；[来源 1](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/README.md#L9)。
 
 ## [StoryForge 故事熔炉](https://github.com/yuanbw2025/storyforge)
 
@@ -29,7 +39,7 @@
 
 - 分类：小说创作软件与工作台；形态：创作工作台。
 - 适用边界：兼含剧本、漫画和互动世界，不能把全部功能都当作正文写作能力。
-- 维护状态：近90天有提交；30 天提交 3015 次，90 天提交 5424 次。
+- 维护状态：近90天有提交；30 天提交 3280 次，90 天提交 5747 次。
 - 许可：[MIT](https://api.github.com/repos/yuanbw2025/storyforge/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/yuanbw2025/storyforge/blob/349051b8596a6795219dc37a7a1224b54ee94716/README.md#L15)。
 
@@ -39,19 +49,9 @@
 
 - 分类：小说创作软件与工作台；形态：本地优先桌面创作工作台。
 - 适用边界：默认分支为 unstable；项目采用 BYOK，文稿本地保存不代表调用远程文本、图像、音频或视频模型时数据不会外发。
-- 维护状态：近90天有提交；30 天提交 204 次，90 天提交 441 次。
+- 维护状态：近90天有提交；30 天提交 221 次，90 天提交 480 次。
 - 许可：[AGPL-3.0 + Section 7 署名要求](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/NOTICES)；存在附加许可说明。修改版界面需保留 Based on Reveric by looplj. 和原项目链接；另提供商业许可路径，第三方材料依各自许可。
 - 功能核验：2026-11-06；[来源 1](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/README.md#L76) · [来源 2](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/README.md#L91)。
-
-## [novelWriter](https://github.com/saga-soft/novelWriter)
-
-使用类 Markdown 与轻量元数据语法编写长篇小说、分片文档与交叉引用的本地纯文本编辑器。
-
-- 分类：小说创作软件与工作台；形态：桌面应用（Markdown 式纯文本）。
-- 适用边界：纯本地无 AI 生成能力，定位是结构化稿件组织与导出，不与云端大模型写作工作台直接对齐。
-- 维护状态：近90天有提交；30 天提交 51 次，90 天提交 502 次。
-- 许可：[GPL-3.0](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/LICENSE.md)；开放许可证已核验。仓库根 LICENSE.md 为 GPL-3.0，与 GitHub SPDX 识别一致；桌面安装包及第三方依赖许可另计。
-- 功能核验：2026-12-01；[来源 1](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/README.md#L9)。
 
 ## [NeuroBook](https://github.com/notnotype/neuro-book)
 
@@ -59,7 +59,7 @@
 
 - 分类：小说创作软件与工作台；形态：创作 IDE / 预览版。
 - 适用边界：当前 v2 正在重建；AI 写作工作室等列在路线图，不按旧版功能宣称已完成。
-- 维护状态：近90天有提交；30 天提交 5310 次，90 天提交 12268 次。
+- 维护状态：近90天有提交；30 天提交 4893 次，90 天提交 12224 次。
 - 许可：[AGPL-3.0](https://api.github.com/repos/notnotype/neuro-book/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/notnotype/neuro-book/blob/16cfeb9d589761ee823ab6e87bebeec58ba7abf1/README.md#L26)。
 
@@ -69,7 +69,7 @@
 
 - 分类：小说创作软件与工作台；形态：桌面应用。
 - 适用边界：需要配置模型；“实时决策”是项目设计描述，尚未实测质量。
-- 维护状态：近90天有提交；30 天提交 16 次，90 天提交 357 次。
+- 维护状态：近90天有提交；30 天提交 16 次，90 天提交 347 次。
 - 许可：[AGPL-3.0](https://api.github.com/repos/sigpanic/goink/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/sigpanic/goink/blob/c6a221c3b9a2b1c14db3ecc5028844b9c4e4449e/README.md#L6)。
 
@@ -79,7 +79,7 @@
 
 - 分类：小说创作软件与工作台；形态：创作平台。
 - 适用边界：兼含角色扮演；游戏体验功能不等同长篇小说自动生成能力。
-- 维护状态：近90天有提交；30 天提交 44 次，90 天提交 253 次。
+- 维护状态：近90天有提交；30 天提交 44 次，90 天提交 241 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/alfredxw/denova/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/alfredxw/denova/blob/94562b4e918da50487f609fa27522f339eba9bec/README.md#L58)。
 
@@ -89,7 +89,7 @@
 
 - 分类：小说创作软件与工作台；形态：跨平台应用。
 - 适用边界：官方明确不面向一句提示自动得到整本小说的场景。
-- 维护状态：近90天有提交；30 天提交 27 次，90 天提交 96 次。
+- 维护状态：近90天有提交；30 天提交 37 次，90 天提交 99 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/syrizelink/OpenFic/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/syrizelink/OpenFic/blob/efcfd94ce12f795fac597f9265fd817aa4afeb29/README.md#L15)。
 
@@ -99,7 +99,7 @@
 
 - 分类：小说创作软件与工作台；形态：桌面应用。
 - 适用边界：基础写作可离线；AI 调用和联网功能的运行条件另计。
-- 维护状态：近90天有提交；30 天提交 3 次，90 天提交 15 次。
+- 维护状态：近90天有提交；30 天提交 5 次，90 天提交 17 次。
 - 许可：[AGPL-3.0](https://api.github.com/repos/yilujian/easy-writing/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/yilujian/easy-writing/blob/75b5b1f3704fa9ff8df42557b9bf7ec348b9135c/README.md#L3)。
 
@@ -109,7 +109,7 @@
 
 - 分类：小说创作软件与工作台；形态：本地 Web 工作台。
 - 适用边界：默认分支为 Experimental-Version-v1.0；不能把实验分支等同稳定发行版。
-- 维护状态：近90天有提交；30 天提交 9 次，90 天提交 126 次。
+- 维护状态：近90天有提交；30 天提交 8 次，90 天提交 126 次。
 - 许可：[MIT](https://api.github.com/repos/bbaz123/novel-studio/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/bbaz123/novel-studio/blob/fda67b0a19b9819c8e61ea62a06a4f9ea456ada2/README.md#L5)。
 
@@ -253,15 +253,15 @@
 - 许可：[MIT + 商用署名条款](https://github.com/Doriandarko/kimi-writer/blob/1a97fd5696ad78d373c6defe53279f69ae1b7dfb/LICENSE)；存在附加许可说明。LICENSE 含显式商业使用署名要求，GitHub 未识别为标准 SPDX。
 - 功能核验：2026-11-05；[来源 1](https://github.com/Doriandarko/kimi-writer/blob/1a97fd5696ad78d373c6defe53279f69ae1b7dfb/README.md#L3)。
 
-## [Oh Story](https://github.com/zenstory-ai/oh-story-claudecode)
+## [Oh Story](https://github.com/zenstory-ai/oh-story)
 
 覆盖网文研究、拆文、长短篇写作与修订的技能工作流。
 
 - 分类：长篇创作技能与方法框架；形态：Agent 技能包。
-- 适用边界：运行在已有 Agent 中；不把资料采集和文本生成效果混为一谈。
-- 维护状态：近90天有提交；30 天提交 41 次，90 天提交 145 次。
-- 许可：[MIT](https://api.github.com/repos/zenstory-ai/oh-story-claudecode/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
-- 功能核验：2026-11-05；[来源 1](https://github.com/zenstory-ai/oh-story-claudecode/blob/0b5cf2a7a37d605706f6406b66526f6d6d714141/README.md#L8)。
+- 适用边界：运行在已有 Agent 中；不把资料采集和文本生成效果混为一谈。仓库已由 zenstory-ai/oh-story-claudecode 更名为 zenstory-ai/oh-story；本条功能证据仍固定于更名前提交 0b5cf2a7，未重新核验。
+- 维护状态：近90天有提交；30 天提交 36 次，90 天提交 143 次。
+- 许可：[MIT](https://api.github.com/repos/zenstory-ai/oh-story/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
+- 功能核验：2026-11-05；[来源 1](https://github.com/zenstory-ai/oh-story/blob/0b5cf2a7a37d605706f6406b66526f6d6d714141/README.md#L8)。
 
 ## [chinese-novelist](https://github.com/PenglongHuang/chinese-novelist-skill)
 
@@ -279,7 +279,7 @@
 
 - 分类：长篇创作技能与方法框架；形态：OpenCode 移植 / 扩展。
 - 适用边界：是 webnovel-writer 的明确衍生实现；单独记录宿主差异，不当作无关系项目。
-- 维护状态：近90天有提交；30 天提交 91 次，90 天提交 262 次。
+- 维护状态：近90天有提交；30 天提交 97 次，90 天提交 264 次。
 - 许可：[GPL-3.0](https://api.github.com/repos/lujih/webnovel-writer-opencode/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/lujih/webnovel-writer-opencode/blob/d6b3b143500c3118bcec42e051825ed0c10dddc8/README.md#L1)。
 
@@ -299,7 +299,7 @@
 
 - 分类：长篇创作技能与方法框架；形态：可视化创作插件（DeepSeek Harness）。
 - 适用边界：依赖 DeepSeek Harness 宿主环境与外部模型 Key 才能执行，非独立离线的端到端整书生成器。
-- 维护状态：近90天有提交；30 天提交 20 次，90 天提交 57 次。
+- 维护状态：近90天有提交；30 天提交 19 次，90 天提交 58 次。
 - 许可：[MIT](https://github.com/zenstory-ai/oh-story-dsh/blob/149467b5e469a7ffb4bdea7c45d27d189fef9e35/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致；所调用模型与素材条款另计。
 - 功能核验：2026-12-01；[来源 1](https://github.com/zenstory-ai/oh-story-dsh/blob/149467b5e469a7ffb4bdea7c45d27d189fef9e35/README.md#L8)。
 
@@ -329,7 +329,7 @@ BYOK 本地网文共写工作台，以条目化世界书、正则确定性复检
 
 - 分类：长篇创作技能与方法框架；形态：WorkBuddy 技能包。
 - 适用边界：依赖宿主 Agent，引用或融合其他项目方法不表示实际效果已被本目录测过。
-- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 8 次。
+- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 4 次。
 - 许可：[待核验](https://api.github.com/repos/usagifufu/FuFu-Novel-Writing/license)；许可待核验。未获得明确的开放许可证识别，保留核验缺口。
 - 功能核验：2026-11-05；[来源 1](https://github.com/usagifufu/FuFu-Novel-Writing/blob/7441bfd6c27e2d79be8a3b09d566910e58cbcfc8/README.md#L1)。
 
@@ -429,7 +429,7 @@ DeepSeek 官方 deepseek-harness 仓库内的 `dsh-prose-standard` Skill：为�
 
 - 分类：文风修订、去模板化与质量检查；形态：仓库级写作规范 Agent Skill。
 - 适用边界：实际对象是 deepseek-harness 仓库的技术写作与代码注释，不是通用中文散文去 AI 味或小说润色工具；SKILL.md 要求显式 `scope`、默认排除 `vendor/` 与归档 Agent Notes，并绑定该仓库的 AGENTS.md、文档路径与验证脚本，不能直接用于小说正文。帖子建议把规范交给 Agent 提炼成个人去 AI 味 Skill 属于二次改编提示，不是仓库官方功能，效果未验证。Skill 自述为 guidance, not a script/checklist，不提供自动检测；需宿主 Agent。MIT 覆盖仓库代码，示例与第三方内容另计。
-- 维护状态：近90天有提交；30 天提交 2578 次，90 天提交 12399 次。
+- 维护状态：近90天有提交；30 天提交 2881 次，90 天提交 12283 次。
 - 许可：[MIT](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT（Copyright 2026 DeepSeek），与 GitHub SPDX 一致；示例与第三方内容另计。
 - 功能核验：2026-12-17；[来源 1](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L3) · [来源 2](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L8) · [来源 3](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L16) · [来源 4](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L22) · [来源 5](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L38) · [来源 6](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L58) · [来源 7](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L63) · [来源 8](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L77) · [来源 9](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L3) · [来源 10](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L13) · [来源 11](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE#L1)。
 
@@ -439,7 +439,7 @@ DeepSeek 官方 deepseek-harness 仓库内的 `dsh-prose-standard` Skill：为�
 
 - 分类：文风修订、去模板化与质量检查；形态：英文润色 Skill。
 - 适用边界：主要是通用英文文风修订，不单独评估小说质量。
-- 维护状态：近90天有提交；30 天提交 33 次，90 天提交 85 次。
+- 维护状态：近90天有提交；30 天提交 32 次，90 天提交 85 次。
 - 许可：[MIT](https://api.github.com/repos/blader/humanizer/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/blader/humanizer/blob/0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0/README.md#L8)。
 
@@ -449,7 +449,7 @@ DeepSeek 官方 deepseek-harness 仓库内的 `dsh-prose-standard` Skill：为�
 
 - 分类：文风修订、去模板化与质量检查；形态：Agent Skill / 检查工具。
 - 适用边界：通用写作修订；降低模式化表达不代表证明文本作者身份。
-- 维护状态：近90天有提交；30 天提交 134 次，90 天提交 348 次。
+- 维护状态：近90天有提交；30 天提交 139 次，90 天提交 341 次。
 - 许可：[MIT](https://api.github.com/repos/conorbronsdon/avoid-ai-writing/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/conorbronsdon/avoid-ai-writing/blob/ccc8fc486c3a1dd6cc00be6258a6db3b12e801d3/README.md#L5)。
 
@@ -459,19 +459,9 @@ DeepSeek 官方 deepseek-harness 仓库内的 `dsh-prose-standard` Skill：为�
 
 - 分类：文风修订、去模板化与质量检查；形态：韩文去 AI 味 CLI Skill。
 - 适用边界：专攻韩语文本润色（属非中文/英文写作邻接参考），不用于长篇中文或英文小说连载生成。
-- 维护状态：近90天有提交；30 天提交 85 次，90 天提交 175 次。
+- 维护状态：近90天有提交；30 天提交 83 次，90 天提交 151 次。
 - 许可：[MIT](https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致；词汇替换实测数字源于作者自评说明。
 - 功能核验：2026-12-01；[来源 1](https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/README.md#L9) · [来源 2](https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/README.md#L11)。
-
-## [Sepia](https://github.com/Nanako0129/sepia)
-
-先修复小说叙事结构，再处理词句；其他文体按场合采用规则。
-
-- 分类：文风修订、去模板化与质量检查；形态：Agent Skill。
-- 适用边界：小说修订与专业文章模式分开；不把去 AI 味视为检测器规避保证。
-- 维护状态：近90天有提交；30 天提交 23 次，90 天提交 119 次。
-- 许可：[MIT](https://api.github.com/repos/Nanako0129/sepia/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
-- 功能核验：2026-11-05；[来源 1](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.md#L7) · [来源 2](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.zh-CN.md#L7)。
 
 ## [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish)
 
@@ -479,19 +469,19 @@ DeepSeek 官方 deepseek-harness 仓库内的 `dsh-prose-standard` Skill：为�
 
 - 分类：文风修订、去模板化与质量检查；形态：受控英语写作 Skill。
 - 适用边界：针对英文技术文本的可读性，不处理小说叙事、中文稿件或风格创意；README 的 −95% 缺陷等数字来自作者自建 evals，由 evals/check_numbers.py 在每次推送时于 CI 复算，仍不是第三方评测；用 skills CLI 安装只装 skill，不含 session hook 与 output style。
-- 维护状态：近90天有提交；30 天提交 37 次，90 天提交 46 次。
+- 维护状态：近90天有提交；30 天提交 33 次，90 天提交 55 次。
 - 许可：[MIT](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；评测数据、ASD-STE100 规范文本与第三方素材依各自来源条款核验。
 - 功能核验：2026-11-26；[来源 1](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L6) · [来源 2](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L34) · [来源 3](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L86)。
 
-## [去 AI 味 qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei)
+## [Sepia](https://github.com/Nanako0129/sepia)
 
-清理简体中文长文与段落中机械套路、翻译腔和过度工整表达，在保留事实与声口前提下自然改写。
+先修复小说叙事结构，再处理词句；其他文体按场合采用规则。
 
-- 分类：文风修订、去模板化与质量检查；形态：简体中文改写 Skill。
-- 适用边界：聚焦简体中文语言润色与 AI 痕迹清理，不负责长篇大纲规划、伏笔连续性追踪或剧情生成。
-- 维护状态：近90天有提交；30 天提交 18 次，90 天提交 20 次。
-- 许可：[MIT](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致。
-- 功能核验：2026-12-01；[来源 1](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/README.md#L10)。
+- 分类：文风修订、去模板化与质量检查；形态：Agent Skill。
+- 适用边界：小说修订与专业文章模式分开；不把去 AI 味视为检测器规避保证。
+- 维护状态：近90天有提交；30 天提交 23 次，90 天提交 107 次。
+- 许可：[MIT](https://api.github.com/repos/Nanako0129/sepia/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
+- 功能核验：2026-11-05；[来源 1](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.md#L7) · [来源 2](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.zh-CN.md#L7)。
 
 ## [STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer)
 
@@ -499,19 +489,19 @@ DeepSeek 官方 deepseek-harness 仓库内的 `dsh-prose-standard` Skill：为�
 
 - 分类：文风修订、去模板化与质量检查；形态：英文改写 Skill。
 - 适用边界：面向文档、说明、邮件、帖子等通用英文文本，不评估小说叙事质量；作者明写目标是可读性而不是规避 AI 检测；STE80 只是「80% 靠拢」ASD-STE100，完全严格会禁掉 may/should 等常见词，中文稿件效果需自行验证。
-- 维护状态：近90天有提交；30 天提交 2 次，90 天提交 14 次。
+- 维护状态：近90天有提交；30 天提交 4 次，90 天提交 16 次。
 - 许可：[MIT](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；规则清单引用的 Wikipedia 页面与其他第三方素材按各自条款核验。
 - 功能核验：2026-11-26；[来源 1](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L9) · [来源 2](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L12) · [来源 3](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L24)。
 
-## [Humanizer-zh](https://github.com/op7418/Humanizer-zh)
+## [去 AI 味 qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei)
 
-以中文化规则识别和修订机械、空泛的 AI 表达模式。
+清理简体中文长文与段落中机械套路、翻译腔和过度工整表达，在保留事实与声口前提下自然改写。
 
-- 分类：文风修订、去模板化与质量检查；形态：中文润色 Skill。
-- 适用边界：通用润色规则，不替代小说情节与人物塑造。
-- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 1 次。
-- 许可：[MIT](https://api.github.com/repos/op7418/Humanizer-zh/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
-- 功能核验：2026-11-05；[来源 1](https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/README.md#L1)。
+- 分类：文风修订、去模板化与质量检查；形态：简体中文改写 Skill。
+- 适用边界：聚焦简体中文语言润色与 AI 痕迹清理，不负责长篇大纲规划、伏笔连续性追踪或剧情生成。
+- 维护状态：近90天有提交；30 天提交 17 次，90 天提交 20 次。
+- 许可：[MIT](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致。
+- 功能核验：2026-12-01；[来源 1](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/README.md#L10)。
 
 ## [Inkmoss AI Reducer](https://github.com/JunZhaoNathan/inkmoss-ai-reducer)
 
@@ -522,6 +512,16 @@ DeepSeek 官方 deepseek-harness 仓库内的 `dsh-prose-standard` Skill：为�
 - 维护状态：近90天有提交；30 天提交 1 次，90 天提交 1 次。
 - 许可：[MIT](https://api.github.com/repos/JunZhaoNathan/inkmoss-ai-reducer/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-12-20；[来源 1](https://github.com/JunZhaoNathan/inkmoss-ai-reducer/blob/ac08bb541318cc1009a6ae87770082a429320ad4/README.md#L11)。
+
+## [Humanizer-zh](https://github.com/op7418/Humanizer-zh)
+
+以中文化规则识别和修订机械、空泛的 AI 表达模式。
+
+- 分类：文风修订、去模板化与质量检查；形态：中文润色 Skill。
+- 适用边界：通用润色规则，不替代小说情节与人物塑造。
+- 维护状态：91–365天未提交；30 天提交 0 次，90 天提交 0 次。
+- 许可：[MIT](https://api.github.com/repos/op7418/Humanizer-zh/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
+- 功能核验：2026-11-05；[来源 1](https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/README.md#L1)。
 
 ## [qifeng-writing](https://github.com/Yuriloll/qifeng-writing)
 
@@ -549,7 +549,7 @@ DeepSeek 官方 deepseek-harness 仓库内的 `dsh-prose-standard` Skill：为�
 
 - 分类：剧本、短剧改编与影视解说；形态：短剧技能包。
 - 适用边界：保留与小说改编相关部分；视频生成成本不包含在文本工具本身。
-- 维护状态：近90天有提交；30 天提交 30 次，90 天提交 137 次。
+- 维护状态：近90天有提交；30 天提交 29 次，90 天提交 141 次。
 - 许可：[MIT](https://api.github.com/repos/zenstory-ai/drama-skills/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/zenstory-ai/drama-skills/blob/c8f90a79032da8dd3deeec2da3abd2b063939fe5/README.md#L5)。
 
@@ -559,7 +559,7 @@ DeepSeek 官方 deepseek-harness 仓库内的 `dsh-prose-standard` Skill：为�
 
 - 分类：剧本、短剧改编与影视解说；形态：短剧制作技能包。
 - 适用边界：交付到可拍摄的文本与设定包为止，不生成视频；只有 character-refs 需要图像模型（自有 ComfyUI 的 Qwen Image、codex 本地图或 OpenAI 密钥），其余技能只要 Node≥18 与当前会话额度、无需 API key；技能中文优先，novel-characters 对英文原著也产出中文人物档案，报告默认中文界面需 --lang en；novel-staging 的 staging.json 尚未被分镜自动导入，要人工把开场调度句复制进首个 segment；分镜 segment 单次生成 ≤15 秒、cut 2–5 秒；一页汇总器只覆盖 outline/characters/art/script/storyboard 五份报告，不含 staging 与 character-refs；安装脚本以 symlink 装入 Claude Code 与 Codex；README 顶部含赞助商 APIMart 导流链接与作者付费产品 Reelbench Studio、赛博班底小程序。
-- 维护状态：近90天有提交；30 天提交 3 次，90 天提交 45 次。
+- 维护状态：近90天有提交；30 天提交 10 次，90 天提交 45 次。
 - 许可：[Apache-2.0](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 Apache-2.0；示例语料、报告素材与 character-refs 调用的第三方图像模型权重按各自条款核验。
 - 功能核验：2026-12-02；[来源 1](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L48) · [来源 2](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L98) · [来源 3](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L186) · [来源 4](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L188) · [来源 5](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L190)。
 
@@ -569,7 +569,7 @@ KIT Scenarist 原班团队用 C++/Qt 开发的专业故事与编剧软件，支�
 
 - 分类：剧本、短剧改编与影视解说；形态：跨平台桌面编剧与故事软件。
 - 适用边界：传统专业编剧与多体裁文档工作台，不含内置大模型自动写剧本管线；处于活跃演进期。
-- 维护状态：近90天有提交；30 天提交 48 次，90 天提交 135 次。
+- 维护状态：近90天有提交；30 天提交 53 次，90 天提交 140 次。
 - 许可：[GPL-3.0](https://github.com/story-apps/starc/blob/1caa60f03b2f907ceaf3a9772b9f1596151eae10/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 GPL-3.0，与 GitHub SPDX 一致；官方分发包或附加商业服务条款另计。
 - 功能核验：2026-12-01；[来源 1](https://github.com/story-apps/starc/blob/1caa60f03b2f907ceaf3a9772b9f1596151eae10/README.md#L9)。
 
@@ -579,7 +579,7 @@ KIT Scenarist 原班团队用 C++/Qt 开发的专业故事与编剧软件，支�
 
 - 分类：剧本、短剧改编与影视解说；形态：编剧与戏剧构作 Agent Skills 集。
 - 适用边界：提供方法论与结构化技能指令，需依托宿主 Agent 与外配大模型运行，本身不含视频/分镜渲染器。
-- 维护状态：近90天有提交；30 天提交 6 次，90 天提交 8 次。
+- 维护状态：近90天有提交；30 天提交 6 次，90 天提交 7 次。
 - 许可：[MIT](https://github.com/jtydhr88/screenwriting-skills/blob/81110874ee98d4415f86efb8310e06b0e778e2d9/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致。
 - 功能核验：2026-12-01；[来源 1](https://github.com/jtydhr88/screenwriting-skills/blob/81110874ee98d4415f86efb8310e06b0e778e2d9/README.md#L5)。
 
@@ -589,9 +589,19 @@ KIT Scenarist 原班团队用 C++/Qt 开发的专业故事与编剧软件，支�
 
 - 分类：剧本、短剧改编与影视解说；形态：剧本 Agent 平台。
 - 适用边界：用户已确认对应 ai-juben；与同名剧本杀游戏分开。
-- 维护状态：近90天有提交；30 天提交 4 次，90 天提交 9 次。
+- 维护状态：近90天有提交；30 天提交 2 次，90 天提交 9 次。
 - 许可：[MIT](https://api.github.com/repos/VanGong1999/juben/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/VanGong1999/juben/blob/5f56075fecbaa780d5158274f387332fc71de7f0/README.md#L1)。
+
+## [Talking Head Script Skill](https://github.com/anvilreason/talking-head-script-skill)
+
+面向短视频口播文案与逐字稿的单文件 Agent Skill（v4.9.0）：以“灵魂五问”锁定受众与口径，按 60:30:10 区分破圈流量款/专业信任款/私域转化款，用 3–5 秒钩子、双模式篇幅（700–900 字或 1,400–1,800 字）、去 AI 味口语规则、分平台 CTA 隔离与小红书素材红线写成口播稿，并按统一宋体版式输出 `.docx` 供提词器或打印；支持 Claude Code、Codex、Cursor、Antigravity 等 Agent。
+
+- 分类：剧本、短剧改编与影视解说；形态：口播文案 Agent Skill。
+- 适用边界：它是单文件方法论 Skill（主要是 SKILL.md 提示规范），不是小说/文学创作工具，也不是独立软件；仓库只有 README、SKILL.md、CHANGELOG、LICENSE 和一张入群二维码海报，没有可执行脚本、`.docx` 模板、自动质检器、ASR、数据分析、剪辑或发布集成，`.docx` 需由宿主 Agent 生成，`qlmanage` 预览示例仅 macOS 可用。所谓“一线实战”“全量视频实测”“5 大实测高留存开头”及 2 秒跳出 ≤35%/5 秒完播 ≥42%/吸粉率 ≥0.50%/评论率 ≥0.25% 等数字均未给出样本量、基线或测量方法，不能独立复现；不同章节还出现口径差异（如 2 秒跳出 ≤35%/≤25%/<40%，篇幅同时有 90–150 秒、3.5–5 分钟与 700–900 字/1,400–1,800 字），应按经验参考而非硬指标使用。平台限流、小红书敏感词、广告与微信导流仅给写作建议，不构成平台规则或法律合规保证，平台政策会变；去 AI 味黑名单不能证明文本非 AI 生成或绕过检测。真实个人经历、营收/薪资和案例须核实，不得编造数据；用户稿件与客户信息可能传给宿主模型，注意隐私。README 末尾有加微信入群与创业俱乐部二维码海报，属外部导流，不是 Skill 功能；随附海报/示例文本、模型服务、目标平台及关联项目（talking-head-cut-skill、talking-head-publish-skill、ReaDive）另计。未安装或实跑。
+- 维护状态：近90天有提交；30 天提交 16 次，90 天提交 16 次。
+- 许可：[MIT](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT（Copyright 2026 Reason），与 GitHub SPDX 一致；README 末尾的微信入群海报与二维码图片、示例文案、关联项目和目标平台另计。
+- 功能核验：2026-12-22；[来源 1](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L3) · [来源 2](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L5) · [来源 3](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L11) · [来源 4](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L12) · [来源 5](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L13) · [来源 6](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L16) · [来源 7](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L22) · [来源 8](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L40) · [来源 9](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L54) · [来源 10](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L10) · [来源 11](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L14) · [来源 12](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L18) · [来源 13](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L20) · [来源 14](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L27) · [来源 15](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L50) · [来源 16](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L69) · [来源 17](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L70) · [来源 18](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L77) · [来源 19](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L101) · [来源 20](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L118) · [来源 21](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L129) · [来源 22](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L145) · [来源 23](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L152) · [来源 24](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/CHANGELOG.md#L7) · [来源 25](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/LICENSE#L1)。
 
 ## [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill)
 

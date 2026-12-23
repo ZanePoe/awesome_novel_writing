@@ -158,10 +158,10 @@
     "license_label": "MIT",
     "license_note": "Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément."
   },
-  "zenstory-ai/oh-story-claudecode": {
+  "zenstory-ai/oh-story": {
     "form": "Pack de Skills pour agent",
     "description": "Workflows de Skills couvrant l'étude du roman web, l'analyse de textes, l'écriture courte et longue et la révision.",
-    "boundary": "S'exécute dans un agent existant ; ne pas confondre collecte de documentation et efficacité de génération de texte.",
+    "boundary": "S'exécute dans un agent existant ; ne pas confondre collecte de documentation et efficacité de génération de texte. Le dépôt a été renommé de zenstory-ai/oh-story-claudecode en zenstory-ai/oh-story ; la preuve fonctionnelle reste épinglée au commit antérieur 0b5cf2a7 et n'a pas été revérifiée.",
     "license_label": "MIT",
     "license_note": "Identifiée par GitHub via SPDX ; les licences des modèles, données et ressources attachés se comptent séparément."
   },
@@ -444,5 +444,12 @@
     "boundary": "Vise les textes généraux et non la fiction ; ne promet ni de tromper les détecteurs d'IA ni de garantir la fidélité sémantique.",
     "license_label": "MIT",
     "license_note": "Identifiée via GitHub SPDX ; modèles, données et médias inclus sous licences séparées."
+  },
+  "anvilreason/talking-head-script-skill": {
+    "description": "Agent Skill monofichier (v4.9.0) pour les scripts de talking-head et le texte de voix off de vidéos courtes : utilise les Cinq Questions Essentielles pour cadrer le public et l'angle, sépare les formats 60:30:10 rayonnement/confiance/conversion privée, combine accroches de 3–5 secondes, deux modes de longueur (700–900 ou 1 400–1 800 caractères chinois), règles d'oralité sans saveur IA, CTA isolés par plateforme et garde-fous de contenu Xiaohongshu pour produire un script, puis livre un `.docx` en SimSun uniforme pour téléprompteur ou impression ; compatible Claude Code, Codex, Cursor, Antigravity et agents similaires.",
+    "form": "Skill d'agent pour scripts de talking-head",
+    "boundary": "Skill méthodologique monofichier (surtout des règles dans SKILL.md), pas un outil de fiction/littérature ni un logiciel autonome ; le dépôt ne contient que README, SKILL.md, CHANGELOG, LICENSE et une affiche QR de groupe WeChat, sans script exécutable, modèle docx, vérificateur automatique, ASR, analytique, montage ni intégration de publication. Le docx doit être généré par l'agent hôte et l'exemple d'aperçu qlmanage est réservé à macOS. Les affirmations de pratique réelle, de tests sur vidéos complètes, de cinq accroches à forte rétention et d'objectifs tels que rebond à 2 s <=35 %, achèvement à 5 s >=42 %, taux d'abonnés >=0,50 % et taux de commentaires >=0,25 % ne donnent ni taille d'échantillon, ni référence, ni méthode de mesure et ne sont pas reproductibles ; les sections divergent aussi (rebond à 2 s <=35 %/<=25 %/<40 %, et durée indiquée comme 90–150 secondes, 3,5–5 minutes ou 700–900/1 400–1 800 caractères) : heuristiques, pas métriques fermes. Restrictions de plateforme, mots sensibles Xiaohongshu, publicité et acquisition WeChat ne sont que des conseils de rédaction, pas des garanties de conformité ou de politique de plateforme ; les règles changent. Les listes anti-IA ne prouvent pas qu'un texte n'est pas généré par IA ni ne contournent les détecteurs. Les histoires personnelles, chiffres de revenus/salaire et cas doivent être vérifiés ; ne pas inventer de données. Les scripts et données clients peuvent atteindre le modèle hôte : attention à la vie privée. Le README finit par une promotion de groupe WeChat/club d'entrepreneurs avec affiche QR ; c'est du marketing externe, pas une fonction du Skill. L'affiche/exemples inclus, les services de modèles, les plateformes cibles et projets associés (talking-head-cut-skill, talking-head-publish-skill, ReaDive) ont leurs propres conditions. Non installé ni exécuté.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE racine est MIT (Copyright 2026 Reason), conforme au SPDX GitHub ; l'affiche QR du groupe WeChat dans le README, le texte d'exemple, les projets associés et les plateformes cibles gardent leurs conditions."
   }
 }
