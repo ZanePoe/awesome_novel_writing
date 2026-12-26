@@ -9,7 +9,7 @@ Organiza la producción de una novela completa alrededor del mundo, los personaj
 
 - Categoría: Aplicaciones de escritura de novelas y entornos de creación; forma: Escritorio / entorno autoalojado.
 - Frontera de aplicación: Nombre original: AI Novel Writing Assistant; la licencia exige verificar a la vez el núcleo y los componentes comerciales.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 764 commits en 30 días, 1555 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 754 commits en 30 días, 1554 commits en 90 días.
 - Licencia: [AGPL-3.0 + condiciones comerciales adicionales](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/LICENSE); Condiciones de licencia adicionales. El LICENSE enumera a la vez la AGPL y una nota de autorización comercial separada para el servicio; se registra según el texto del autor y no se simplifica a una AGPL sin condiciones.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/README.md#L7).
 
@@ -19,7 +19,7 @@ Entorno de creación para novela larga que va de la ambientación y el plan de c
 
 - Categoría: Aplicaciones de escritura de novelas y entornos de creación; forma: Aplicación de escritorio.
 - Frontera de aplicación: Nombre original: AI Novel Writer; el modelo se configura aparte; el producto principal de escritorio y el complemento de vista previa DSH se valoran por separado.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 3016 commits en 30 días, 7798 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 3048 commits en 30 días, 7800 commits en 90 días.
 - Licencia: [GPL-3.0](https://api.github.com/repos/EthanYoQ/Pagekin/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/EthanYoQ/Pagekin/blob/2bf8b5aac5fc3bc679a13843af221424941b93b5/README.md#L17).
 
@@ -29,19 +29,9 @@ Editor local en texto plano para novelas largas que combina sintaxis tipo Markdo
 
 - Categoría: Aplicaciones de escritura de novelas y entornos de creación; forma: App de escritorio (texto plano tipo Markdown).
 - Frontera de aplicación: Totalmente local y sin generación IA integrada; prioriza la organización estructurada y el control de versiones sobre la redacción con LLM.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 53 commits en 30 días, 493 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 38 commits en 30 días, 466 commits en 90 días.
 - Licencia: [GPL-3.0](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/LICENSE.md); Licencia abierta verificada. LICENSE.md raíz es GPL-3.0 según GitHub SPDX; los instaladores y dependencias de terceros siguen sus propios términos.
 - Verificación funcional: 2026-12-01; [Fuente 1](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/README.md#L9).
-
-## [StoryForge](https://github.com/yuanbw2025/storyforge)
-
-Herramienta de narración local-first que abarca la creación de novelas, la adaptación de historias y la experiencia interactiva.
-
-- Categoría: Aplicaciones de escritura de novelas y entornos de creación; forma: Entorno de creación.
-- Frontera de aplicación: Incluye guion, cómic y mundos interactivos; no puede contarse todo ello como capacidad de escritura de prosa.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 3122 commits en 30 días, 5756 commits en 90 días.
-- Licencia: [MIT](https://api.github.com/repos/yuanbw2025/storyforge/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
-- Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/yuanbw2025/storyforge/blob/349051b8596a6795219dc37a7a1224b54ee94716/README.md#L15).
 
 ## [Reveric](https://github.com/looplj/reveric)
 
@@ -49,9 +39,19 @@ Entorno de creación de escritorio que enlaza novela larga, adaptación de guion
 
 - Categoría: Aplicaciones de escritura de novelas y entornos de creación; forma: Entorno de creación de escritorio local-first.
 - Frontera de aplicación: La rama predeterminada es unstable; el proyecto es BYOK y que el texto se guarde en local no significa que los datos no salgan de la máquina al usar modelos remotos de texto, imagen, audio o vídeo.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 215 commits en 30 días, 480 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 210 commits en 30 días, 481 commits en 90 días.
 - Licencia: [AGPL-3.0 + requisito de atribución de la Sección 7](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/NOTICES); Condiciones de licencia adicionales. Las interfaces modificadas deben conservar "Based on Reveric by looplj." y el enlace al proyecto original; existe además una vía de licencia comercial y los materiales de terceros se rigen por sus propias licencias.
 - Verificación funcional: 2026-11-06; [Fuente 1](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/README.md#L76) · [Fuente 2](https://github.com/looplj/reveric/blob/282f8e4c218abe566b2e70050d80b8eccf876a32/README.md#L91).
+
+## [StoryForge](https://github.com/yuanbw2025/storyforge)
+
+Herramienta de narración local-first que abarca la creación de novelas, la adaptación de historias y la experiencia interactiva.
+
+- Categoría: Aplicaciones de escritura de novelas y entornos de creación; forma: Entorno de creación.
+- Frontera de aplicación: Incluye guion, cómic y mundos interactivos; no puede contarse todo ello como capacidad de escritura de prosa.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 3151 commits en 30 días, 5762 commits en 90 días.
+- Licencia: [MIT](https://api.github.com/repos/yuanbw2025/storyforge/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
+- Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/yuanbw2025/storyforge/blob/349051b8596a6795219dc37a7a1224b54ee94716/README.md#L15).
 
 ## [NeuroBook](https://github.com/notnotype/neuro-book)
 
@@ -59,7 +59,7 @@ Organiza la escritura de novela larga con editor, archivo de proyecto y herramie
 
 - Categoría: Aplicaciones de escritura de novelas y entornos de creación; forma: IDE de creación / versión previa.
 - Frontera de aplicación: La v2 actual está en reconstrucción; funciones como el estudio de escritura con IA figuran en la hoja de ruta y no se presentan como terminadas según versiones antiguas.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 5616 commits en 30 días, 13430 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 5310 commits en 30 días, 13545 commits en 90 días.
 - Licencia: [AGPL-3.0](https://api.github.com/repos/notnotype/neuro-book/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/notnotype/neuro-book/blob/16cfeb9d589761ee823ab6e87bebeec58ba7abf1/README.md#L26).
 
@@ -69,7 +69,7 @@ Reúne en un mismo espacio de trabajo novelas, historias interactivas, bases de 
 
 - Categoría: Aplicaciones de escritura de novelas y entornos de creación; forma: Plataforma de creación.
 - Frontera de aplicación: Incluye también juego de rol; las funciones de experiencia lúdica no equivalen a una capacidad de generación automática de novela larga.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 106 commits en 30 días, 294 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 114 commits en 30 días, 293 commits en 90 días.
 - Licencia: [Apache-2.0](https://api.github.com/repos/alfredxw/denova/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/alfredxw/denova/blob/94562b4e918da50487f609fa27522f339eba9bec/README.md#L58).
 
@@ -79,7 +79,7 @@ Sistema de escritura que une decisiones de redacción del agente, memoria estruc
 
 - Categoría: Aplicaciones de escritura de novelas y entornos de creación; forma: Aplicación de escritorio.
 - Frontera de aplicación: Requiere configurar el modelo; "decisiones en tiempo real" es una descripción de diseño del proyecto, no una calidad medida.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 12 commits en 30 días, 338 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 10 commits en 30 días, 338 commits en 90 días.
 - Licencia: [AGPL-3.0](https://api.github.com/repos/sigpanic/goink/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/sigpanic/goink/blob/c6a221c3b9a2b1c14db3ecc5028844b9c4e4449e/README.md#L6).
 
@@ -89,7 +89,7 @@ Coficción de novela larga mediante ambientación, personajes y flujos de prompt
 
 - Categoría: Aplicaciones de escritura de novelas y entornos de creación; forma: Aplicación multiplataforma.
 - Frontera de aplicación: La documentación oficial aclara que no está pensada para obtener una novela completa a partir de una sola indicación.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 37 commits en 30 días, 96 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 31 commits en 30 días, 96 commits en 90 días.
 - Licencia: [Apache-2.0](https://api.github.com/repos/syrizelink/OpenFic/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/syrizelink/OpenFic/blob/efcfd94ce12f795fac597f9265fd817aa4afeb29/README.md#L15).
 
@@ -109,7 +109,7 @@ Editor combinado con ambientación de la historia, estado de personajes, gestió
 
 - Categoría: Aplicaciones de escritura de novelas y entornos de creación; forma: Entorno web local.
 - Frontera de aplicación: La rama predeterminada es Experimental-Version-v1.0; una rama experimental no puede equipararse a una versión estable publicada.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 8 commits en 30 días, 126 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 8 commits en 30 días, 120 commits en 90 días.
 - Licencia: [MIT](https://api.github.com/repos/bbaz123/novel-studio/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/bbaz123/novel-studio/blob/fda67b0a19b9819c8e61ea62a06a4f9ea456ada2/README.md#L5).
 
@@ -199,7 +199,7 @@ Organiza la creación de novelas, el tratamiento del estilo y la revisión de co
 
 - Categoría: Agentes de escritura automática y motores de creación; forma: Motor de creación.
 - Frontera de aplicación: Es un motor de escritura; la forma concreta de ejecutarlo y los modelos necesarios dependen de la configuración actual del repositorio.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 7 commits en 30 días, 164 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 14 commits en 30 días, 171 commits en 90 días.
 - Licencia: [Apache-2.0](https://api.github.com/repos/LiPu-jpg/Openwrite/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/LiPu-jpg/Openwrite/blob/a8b9e782a9d27c50edbea1e9beb36b8d45d47f5b/README.md#L10).
 
@@ -259,7 +259,7 @@ Flujo de skills que cubre el estudio de la web-novela, el análisis de obras, la
 
 - Categoría: Skills y marcos de método para novela larga; forma: Paquete de skills para agente.
 - Frontera de aplicación: Se ejecuta dentro de un agente ya existente; no se mezclan los efectos de la recolección de material con los de la generación de texto. El repositorio pasó de zenstory-ai/oh-story-claudecode a zenstory-ai/oh-story; la evidencia funcional sigue fijada al commit anterior al cambio 0b5cf2a7 y no se re-verificó.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 40 commits en 30 días, 149 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 53 commits en 30 días, 160 commits en 90 días.
 - Licencia: [MIT](https://api.github.com/repos/zenstory-ai/oh-story/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/zenstory-ai/oh-story/blob/0b5cf2a7a37d605706f6406b66526f6d6d714141/README.md#L8).
 
@@ -269,7 +269,7 @@ Asiste la creación de novelas en chino con preguntas guiadas, memoria de creaci
 
 - Categoría: Skills y marcos de método para novela larga; forma: Skill de agente.
 - Frontera de aplicación: Depende de un agente y de modelos externos; las promesas de número de capítulos no se tratan como una tasa de finalización medida.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 7 commits en 30 días, 56 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 3 commits en 30 días, 56 commits en 90 días.
 - Licencia: [MIT](https://api.github.com/repos/PenglongHuang/chinese-novelist-skill/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/PenglongHuang/chinese-novelist-skill/blob/507d41567925eab520ad459db08fda83813e8051/README.md#L5).
 
@@ -279,7 +279,7 @@ Adapta el flujo de web-novela larga a OpenCode y añade capacidades de gestión 
 
 - Categoría: Skills y marcos de método para novela larga; forma: Puerto / extensión de OpenCode.
 - Frontera de aplicación: Derivación declarada de webnovel-writer; la diferencia de anfitrión se documenta aparte y no se presenta como un proyecto independiente.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 97 commits en 30 días, 264 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 82 commits en 30 días, 261 commits en 90 días.
 - Licencia: [GPL-3.0](https://api.github.com/repos/lujih/webnovel-writer-opencode/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/lujih/webnovel-writer-opencode/blob/d6b3b143500c3118bcec42e051825ed0c10dddc8/README.md#L1).
 
@@ -299,7 +299,7 @@ Complemento narrativo para DeepSeek Harness con cuatro mesas visuales para novel
 
 - Categoría: Skills y marcos de método para novela larga; forma: Complemento visual (DeepSeek Harness).
 - Frontera de aplicación: Requiere el entorno anfitrión DeepSeek Harness y claves de modelo externas; no es un generador autónomo offline.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 21 commits en 30 días, 59 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 24 commits en 30 días, 62 commits en 90 días.
 - Licencia: [MIT](https://github.com/zenstory-ai/oh-story-dsh/blob/149467b5e469a7ffb4bdea7c45d27d189fef9e35/LICENSE); Licencia abierta verificada. La LICENSE raíz es MIT según GitHub SPDX; las APIs y materiales externos siguen sus propias licencias.
 - Verificación funcional: 2026-12-01; [Fuente 1](https://github.com/zenstory-ai/oh-story-dsh/blob/149467b5e469a7ffb4bdea7c45d27d189fef9e35/README.md#L8).
 
@@ -309,7 +309,7 @@ Mesa local BYOK de coescritura de novela web que combina biblia del mundo indexa
 
 - Categoría: Skills y marcos de método para novela larga; forma: Mesa de coescritura con compuertas (Escritorio).
 - Frontera de aplicación: El README indica beta pública solo en chino simplificado para Windows con claves API propias y sin interfaz en inglés prevista.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 0 commits en 30 días, 134 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 0 commits en 30 días, 130 commits en 90 días.
 - Licencia: [MIT](https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/LICENSE); Licencia abierta verificada. La LICENSE raíz es MIT según GitHub SPDX; los modelos conectados y obras importadas mantienen sus propias licencias.
 - Verificación funcional: 2026-12-01; [Fuente 1](https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/README.md#L12) · [Fuente 2](https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/README.md#L15).
 
@@ -319,7 +319,7 @@ Seis Agent Skills para escribir novelas chinas por entregas: construcción del m
 
 - Categoría: Skills y marcos de método para novela larga; forma: Agent Skills.
 - Frontera de aplicación: Sin archivo LICENSE, la licencia comercial está sin confirmar; las aperturas alternativas y las evaluaciones seriales son autopruebas del autor.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 9 commits en 30 días, 9 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 10 commits en 30 días, 10 commits en 90 días.
 - Licencia: [Sin verificar](https://github.com/wind127/novel-workflow-skills); Licencia pendiente de verificación. El repositorio no incluye LICENSE y la API de licencias de GitHub no devuelve nada; el estudio interno está permitido, confirmar con el autor antes de redistribuir.
 - Verificación funcional: 2026-12-20; [Fuente 1](https://github.com/wind127/novel-workflow-skills/blob/5f003f9c92df923b694240e7a1ae13fa2f24f134/README.md#L7).
 
@@ -429,7 +429,7 @@ Skill oficial `dsh-prose-standard` de DeepSeek dentro del repositorio deepseek-h
 
 - Categoría: Revisión de estilo, desplantillado y control de calidad; forma: Skill de agente de norma de prosa a nivel de repositorio.
 - Frontera de aplicación: Su alcance real es la escritura técnica y los comentarios de código dentro del repositorio deepseek-harness, no la edición general de prosa china para quitar sabor a IA ni la revisión de ficción; SKILL.md exige un scope explícito, excluye vendor/ y Agent Notes archivadas por defecto, y está atado al AGENTS.md, rutas de documentación y scripts de verificación del repo, así que no puede aplicarse directamente a prosa de novela. La sugerencia del post de entregar el estándar a un agente para destilar un Skill personal anti-sabor-IA es una adaptación secundaria, no una función oficial del repo, y su efecto no está verificado. El Skill se describe como guidance, no como script/checklist, y no ofrece detector automático; necesita un agente anfitrión. MIT cubre el código del repositorio; ejemplos y contenido de terceros mantienen sus condiciones.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 2750 commits en 30 días, 12118 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 2844 commits en 30 días, 12293 commits en 90 días.
 - Licencia: [MIT](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE); Licencia abierta verificada. La LICENSE raíz del repositorio es MIT (Copyright 2026 DeepSeek), conforme al SPDX de GitHub; ejemplos y contenido de terceros mantienen sus condiciones.
 - Verificación funcional: 2026-12-17; [Fuente 1](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L3) · [Fuente 2](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L8) · [Fuente 3](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L16) · [Fuente 4](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L22) · [Fuente 5](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L38) · [Fuente 6](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L58) · [Fuente 7](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L63) · [Fuente 8](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L77) · [Fuente 9](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L3) · [Fuente 10](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L13) · [Fuente 11](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE#L1).
 
@@ -439,7 +439,7 @@ Diagnostica y reescribe el estilo de IA plantificado, con modos de solo detecci�
 
 - Categoría: Revisión de estilo, desplantillado y control de calidad; forma: Skill de agente / verificador.
 - Frontera de aplicación: Revisión de escritura general; reducir los patrones rutinarios no constituye una prueba de la autoría del texto.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 130 commits en 30 días, 346 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 130 commits en 30 días, 345 commits en 90 días.
 - Licencia: [MIT](https://api.github.com/repos/conorbronsdon/avoid-ai-writing/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/conorbronsdon/avoid-ai-writing/blob/ccc8fc486c3a1dd6cc00be6258a6db3b12e801d3/README.md#L5).
 
@@ -469,7 +469,7 @@ Skill de agente que hace que los LLM escriban documentación y respuestas en ing
 
 - Categoría: Revisión de estilo, desplantillado y control de calidad; forma: Skill de escritura en inglés controlado.
 - Frontera de aplicación: Se centra en la legibilidad del texto técnico en inglés, no en la narrativa de ficción, ni en manuscritos en chino ni en creatividad de estilo; la cifra de -95 % de defectos del README proviene de los evals del propio autor, recalculados en CI en cada push por evals/check_numbers.py desde los archivos crudos versionados, y sigue sin ser un benchmark de terceros; instalar con la CLI de skills trae solo la skill, sin el hook de sesión ni el estilo de salida.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 33 commits en 30 días, 55 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 37 commits en 30 días, 59 commits en 90 días.
 - Licencia: [MIT](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/LICENSE); Licencia abierta verificada. La LICENSE raíz es MIT; los datos de evaluación, el texto de la especificación ASD-STE100 y los materiales de terceros se rigen por sus fuentes.
 - Verificación funcional: 2026-11-26; [Fuente 1](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L6) · [Fuente 2](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L34) · [Fuente 3](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L86).
 
@@ -479,19 +479,9 @@ Repara primero la estructura narrativa de la novela y luego pasa a la frase; otr
 
 - Categoría: Revisión de estilo, desplantillado y control de calidad; forma: Skill de agente.
 - Frontera de aplicación: Separa la revisión de ficción de la de artículos profesionales; no plantea la eliminación de marcas de IA como una garantía para evadir detectores.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 23 commits en 30 días, 107 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 21 commits en 30 días, 107 commits en 90 días.
 - Licencia: [MIT](https://api.github.com/repos/Nanako0129/sepia/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.md#L7) · [Fuente 2](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.zh-CN.md#L7).
-
-## [STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer)
-
-Reescritura en dos pasadas: primero elimina los 26 rasgos de escritura de IA de la lista Signs of AI writing de Wikipedia y luego reconstruye las frases hacia el inglés controlado ASD-STE100.
-
-- Categoría: Revisión de estilo, desplantillado y control de calidad; forma: Skill de reescritura en inglés.
-- Frontera de aplicación: Apunta a texto inglés general (documentación, guías, correos, publicaciones) y no evalúa la calidad de la ficción; el autor declara que el objetivo es la legibilidad, no evadir detectores de IA; STE80 solo llega al 80 % hacia ASD-STE100, porque la conformidad estricta prohíbe palabras comunes como may y should, y el efecto en textos en chino debe verificarse aparte.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 2 commits en 30 días, 16 commits en 90 días.
-- Licencia: [MIT](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/LICENSE); Licencia abierta verificada. La LICENSE raíz es MIT; la página de Wikipedia detrás de la lista de rasgos y los demás materiales de terceros siguen sus propias condiciones.
-- Verificación funcional: 2026-11-26; [Fuente 1](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L9) · [Fuente 2](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L12) · [Fuente 3](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L24).
 
 ## [qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei)
 
@@ -502,6 +492,16 @@ Skill de reescritura para chino simplificado que limpia clichés mecánicos y ca
 - Estado de mantenimiento: Con commits en los últimos 90 días; 12 commits en 30 días, 20 commits en 90 días.
 - Licencia: [MIT](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/LICENSE); Licencia abierta verificada. La LICENSE raíz es MIT según GitHub SPDX.
 - Verificación funcional: 2026-12-01; [Fuente 1](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/README.md#L10).
+
+## [STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer)
+
+Reescritura en dos pasadas: primero elimina los 26 rasgos de escritura de IA de la lista Signs of AI writing de Wikipedia y luego reconstruye las frases hacia el inglés controlado ASD-STE100.
+
+- Categoría: Revisión de estilo, desplantillado y control de calidad; forma: Skill de reescritura en inglés.
+- Frontera de aplicación: Apunta a texto inglés general (documentación, guías, correos, publicaciones) y no evalúa la calidad de la ficción; el autor declara que el objetivo es la legibilidad, no evadir detectores de IA; STE80 solo llega al 80 % hacia ASD-STE100, porque la conformidad estricta prohíbe palabras comunes como may y should, y el efecto en textos en chino debe verificarse aparte.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 2 commits en 30 días, 16 commits en 90 días.
+- Licencia: [MIT](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/LICENSE); Licencia abierta verificada. La LICENSE raíz es MIT; la página de Wikipedia detrás de la lista de rasgos y los demás materiales de terceros siguen sus propias condiciones.
+- Verificación funcional: 2026-11-26; [Fuente 1](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L9) · [Fuente 2](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L12) · [Fuente 3](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L24).
 
 ## [Inkmoss AI Reducer](https://github.com/JunZhaoNathan/inkmoss-ai-reducer)
 
@@ -549,7 +549,7 @@ Organiza el desarrollo de historias de drama corto, libretos, assets y guiones g
 
 - Categoría: Guiones, adaptación de drama corto y narración audiovisual; forma: Paquete de skills de drama corto.
 - Frontera de aplicación: Se conserva lo vinculado a la adaptación de novelas; los costes de generación de vídeo no los cubre la herramienta de texto en sí.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 32 commits en 30 días, 146 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 32 commits en 30 días, 139 commits en 90 días.
 - Licencia: [MIT](https://api.github.com/repos/zenstory-ai/drama-skills/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/zenstory-ai/drama-skills/blob/c8f90a79032da8dd3deeec2da3abd2b063939fe5/README.md#L5).
 
@@ -559,7 +559,7 @@ Siete skills de producción de drama corto: planes de adaptación (novel-outline
 
 - Categoría: Guiones, adaptación de drama corto y narración audiovisual; forma: Paquete de skills de producción de drama corto.
 - Frontera de aplicación: Los entregables se detienen en texto y paquetes de ajustes listos para rodar; nada renderiza vídeo. Solo character-refs necesita un modelo de imagen (tu propio ComfyUI con Qwen Image, la generación de imágenes local de codex o una clave de OpenAI); las demás requieren Node 18+ y la cuota de tu sesión actual, sin clave de API. Las skills priorizan el chino: novel-characters produce perfiles en chino incluso a partir de una novela en inglés y los informes traen interfaz china salvo que pases --lang en. El guion gráfico aún no importa staging.json, así que las frases de blocking de apertura hay que copiarlas a mano en el primer segmento; los segmentos tope de 15 segundos por generación, con cortes de 2 a 5 segundos. El ensamblador de una página solo cubre los informes de outline, characters, art, script y storyboard, no el de staging ni la galería de character-refs. install.sh instala las skills en Claude Code y Codex mediante symlink. La cabecera del README incluye un enlace de patrocinio a APIMart y los productos de pago del autor, Reelbench Studio y un miniprograma de WeChat.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 11 commits en 30 días, 46 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 11 commits en 30 días, 33 commits en 90 días.
 - Licencia: [Apache-2.0](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/LICENSE); Licencia abierta verificada. La LICENSE raíz es Apache-2.0; los corpus de ejemplo, los medios de los informes y los modelos de imagen de terceros que usa character-refs se rigen por sus propias condiciones.
 - Verificación funcional: 2026-12-02; [Fuente 1](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L48) · [Fuente 2](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L98) · [Fuente 3](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L186) · [Fuente 4](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L188) · [Fuente 5](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L190).
 
@@ -569,7 +569,7 @@ Entorno profesional C++/Qt del equipo de KIT Scenarist para guiones, novelas y o
 
 - Categoría: Guiones, adaptación de drama corto y narración audiovisual; forma: App de escritorio multiplataforma para guion y novela.
 - Frontera de aplicación: Suite tradicional de escritura profesional sin canalización LLM integrada para generar guiones automáticamente.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 51 commits en 30 días, 137 commits en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 53 commits en 30 días, 141 commits en 90 días.
 - Licencia: [GPL-3.0](https://github.com/story-apps/starc/blob/1caa60f03b2f907ceaf3a9772b9f1596151eae10/LICENSE); Licencia abierta verificada. La LICENSE raíz es GPL-3.0 según GitHub SPDX; paquetes oficiales y servicios opcionales tienen sus propias condiciones.
 - Verificación funcional: 2026-12-01; [Fuente 1](https://github.com/story-apps/starc/blob/1caa60f03b2f907ceaf3a9772b9f1596151eae10/README.md#L9).
 
@@ -583,6 +583,16 @@ Colección de 27 skills compatibles con agentskills.io para guion cinematográfi
 - Licencia: [MIT](https://github.com/jtydhr88/screenwriting-skills/blob/81110874ee98d4415f86efb8310e06b0e778e2d9/LICENSE); Licencia abierta verificada. La LICENSE raíz es MIT según GitHub SPDX.
 - Verificación funcional: 2026-12-01; [Fuente 1](https://github.com/jtydhr88/screenwriting-skills/blob/81110874ee98d4415f86efb8310e06b0e778e2d9/README.md#L5).
 
+## [Talking Head Script Skill](https://github.com/anvilreason/talking-head-script-skill)
+
+Agent Skill de un solo archivo (v4.9.0) para guiones de talking-head y copy de voz en off para vídeos cortos: usa las Cinco Preguntas Esenciales para fijar audiencia y encuadre, separa formatos 60:30:10 de alcance/confianza/conversión privada, combina ganchos de 3–5 segundos, dos modos de longitud (700–900 o 1,400–1,800 caracteres chinos), reglas de habla natural sin sabor a IA, CTA aislados por plataforma y límites de material para Xiaohongshu, y entrega un `.docx` con formato uniforme en SimSun para teleprónter o impresión; se usa en Claude Code, Codex, Cursor, Antigravity y agentes similares.
+
+- Categoría: Guiones, adaptación de drama corto y narración audiovisual; forma: Skill de agente para guiones de talking-head.
+- Frontera de aplicación: Skill metodológica de un solo archivo (sobre todo reglas en SKILL.md), no una herramienta de ficción/literatura ni software independiente; el repositorio solo contiene README, SKILL.md, CHANGELOG, LICENSE y un póster QR de grupo de WeChat, sin scripts ejecutables, plantilla docx, comprobador automático, ASR, analítica, edición ni integración de publicación. El docx lo debe generar el agente anfitrión y el ejemplo de vista previa con qlmanage es solo para macOS. Las afirmaciones de práctica real, pruebas con vídeos completos, cinco ganchos de alta retención probados y metas como rebote a 2 s <=35%, finalización a 5 s >=42%, tasa de seguidores >=0.50% y tasa de comentarios >=0.25% no incluyen tamaño de muestra, línea base ni método de medición y no se pueden reproducir de forma independiente; las secciones también difieren (rebote a 2 s <=35%/<=25%/<40%, y duración indicada como 90–150 segundos, 3.5–5 minutos o 700–900/1,400–1,800 caracteres), así que son heurísticas, no métricas duras. La limitación de alcance de plataformas, las palabras sensibles de Xiaohongshu, la publicidad y la captación por WeChat son solo consejos de redacción, no garantías normativas ni de cumplimiento legal; las políticas cambian. Las listas negras anti-IA no demuestran que un texto no sea generado por IA ni permiten eludir detectores. Las historias personales, cifras de ingresos/salario y casos deben verificarse; no inventar datos. Los guiones e información de clientes pueden llegar al modelo anfitrión: cuidar la privacidad. El README termina con promoción de grupo de WeChat/club de emprendedores y póster QR; es marketing externo, no una función del Skill. El póster/ejemplos incluidos, servicios de modelos, plataformas de destino y proyectos asociados (talking-head-cut-skill, talking-head-publish-skill, ReaDive) tienen términos aparte. No instalado ni ejecutado.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 17 commits en 30 días, 17 commits en 90 días.
+- Licencia: [MIT](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/LICENSE); Licencia abierta verificada. La LICENSE raíz es MIT (Copyright 2026 Reason), conforme al SPDX de GitHub; el póster QR de grupo de WeChat del README, el copy de ejemplo, proyectos asociados y plataformas de destino conservan sus términos.
+- Verificación funcional: 2026-12-22; [Fuente 1](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L3) · [Fuente 2](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L5) · [Fuente 3](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L11) · [Fuente 4](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L12) · [Fuente 5](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L13) · [Fuente 6](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L16) · [Fuente 7](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L22) · [Fuente 8](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L40) · [Fuente 9](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L54) · [Fuente 10](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L10) · [Fuente 11](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L14) · [Fuente 12](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L18) · [Fuente 13](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L20) · [Fuente 14](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L27) · [Fuente 15](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L50) · [Fuente 16](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L69) · [Fuente 17](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L70) · [Fuente 18](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L77) · [Fuente 19](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L101) · [Fuente 20](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L118) · [Fuente 21](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L129) · [Fuente 22](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L145) · [Fuente 23](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L152) · [Fuente 24](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/CHANGELOG.md#L7) · [Fuente 25](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/LICENSE#L1).
+
 ## [juben / ai-juben](https://github.com/VanGong1999/juben)
 
 Asiste la planificación audiovisual, la escritura de guiones y su evaluación mediante un flujo de agentes profesionales.
@@ -592,16 +602,6 @@ Asiste la planificación audiovisual, la escritura de guiones y su evaluación m
 - Estado de mantenimiento: Con commits en los últimos 90 días; 2 commits en 30 días, 9 commits en 90 días.
 - Licencia: [MIT](https://api.github.com/repos/VanGong1999/juben/license); Licencia abierta verificada. Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias.
 - Verificación funcional: 2026-11-05; [Fuente 1](https://github.com/VanGong1999/juben/blob/5f56075fecbaa780d5158274f387332fc71de7f0/README.md#L1).
-
-## [Talking Head Script Skill](https://github.com/anvilreason/talking-head-script-skill)
-
-Agent Skill de un solo archivo (v4.9.0) para guiones de talking-head y copy de voz en off para vídeos cortos: usa las Cinco Preguntas Esenciales para fijar audiencia y encuadre, separa formatos 60:30:10 de alcance/confianza/conversión privada, combina ganchos de 3–5 segundos, dos modos de longitud (700–900 o 1,400–1,800 caracteres chinos), reglas de habla natural sin sabor a IA, CTA aislados por plataforma y límites de material para Xiaohongshu, y entrega un `.docx` con formato uniforme en SimSun para teleprónter o impresión; se usa en Claude Code, Codex, Cursor, Antigravity y agentes similares.
-
-- Categoría: Guiones, adaptación de drama corto y narración audiovisual; forma: Skill de agente para guiones de talking-head.
-- Frontera de aplicación: Skill metodológica de un solo archivo (sobre todo reglas en SKILL.md), no una herramienta de ficción/literatura ni software independiente; el repositorio solo contiene README, SKILL.md, CHANGELOG, LICENSE y un póster QR de grupo de WeChat, sin scripts ejecutables, plantilla docx, comprobador automático, ASR, analítica, edición ni integración de publicación. El docx lo debe generar el agente anfitrión y el ejemplo de vista previa con qlmanage es solo para macOS. Las afirmaciones de práctica real, pruebas con vídeos completos, cinco ganchos de alta retención probados y metas como rebote a 2 s <=35%, finalización a 5 s >=42%, tasa de seguidores >=0.50% y tasa de comentarios >=0.25% no incluyen tamaño de muestra, línea base ni método de medición y no se pueden reproducir de forma independiente; las secciones también difieren (rebote a 2 s <=35%/<=25%/<40%, y duración indicada como 90–150 segundos, 3.5–5 minutos o 700–900/1,400–1,800 caracteres), así que son heurísticas, no métricas duras. La limitación de alcance de plataformas, las palabras sensibles de Xiaohongshu, la publicidad y la captación por WeChat son solo consejos de redacción, no garantías normativas ni de cumplimiento legal; las políticas cambian. Las listas negras anti-IA no demuestran que un texto no sea generado por IA ni permiten eludir detectores. Las historias personales, cifras de ingresos/salario y casos deben verificarse; no inventar datos. Los guiones e información de clientes pueden llegar al modelo anfitrión: cuidar la privacidad. El README termina con promoción de grupo de WeChat/club de emprendedores y póster QR; es marketing externo, no una función del Skill. El póster/ejemplos incluidos, servicios de modelos, plataformas de destino y proyectos asociados (talking-head-cut-skill, talking-head-publish-skill, ReaDive) tienen términos aparte. No instalado ni ejecutado.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 16 commits en 30 días, 16 commits en 90 días.
-- Licencia: [MIT](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/LICENSE); Licencia abierta verificada. La LICENSE raíz es MIT (Copyright 2026 Reason), conforme al SPDX de GitHub; el póster QR de grupo de WeChat del README, el copy de ejemplo, proyectos asociados y plataformas de destino conservan sus términos.
-- Verificación funcional: 2026-12-22; [Fuente 1](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L3) · [Fuente 2](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L5) · [Fuente 3](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L11) · [Fuente 4](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L12) · [Fuente 5](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L13) · [Fuente 6](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L16) · [Fuente 7](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L22) · [Fuente 8](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L40) · [Fuente 9](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/README.md#L54) · [Fuente 10](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L10) · [Fuente 11](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L14) · [Fuente 12](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L18) · [Fuente 13](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L20) · [Fuente 14](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L27) · [Fuente 15](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L50) · [Fuente 16](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L69) · [Fuente 17](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L70) · [Fuente 18](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L77) · [Fuente 19](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L101) · [Fuente 20](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L118) · [Fuente 21](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L129) · [Fuente 22](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L145) · [Fuente 23](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/SKILL.md#L152) · [Fuente 24](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/CHANGELOG.md#L7) · [Fuente 25](https://github.com/anvilreason/talking-head-script-skill/blob/7bc82285d608f6f8d1d9c2217927781141ee5a4f/LICENSE#L1).
 
 ## [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill)
 
