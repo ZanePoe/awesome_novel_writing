@@ -473,5 +473,13 @@
     "boundary": "For film/video commentary and derivative editing, not direct novel writing; kept as an adjacent film-narration item in this catalogue. Runs in Claude Code, Codex, Antigravity, OpenCode, OpenClaw and similar hosts; requires Python 3.10+ and ffmpeg/ffprobe; basic cutting/rendering/QA can use stdlib+ffmpeg, while full features need numpy/scipy/opencv/onnxruntime/demucs etc.; first use downloads and verifies open YuNet/YOLOX-s weights into cache, and optional Remotion overlays need Node. Local-first by default; only explicitly configured cloud ASR/TTS env vars (ASR_API_URL/ASR_API_KEY, FISH_API_KEY, OPENAI_API_KEY, INDEX_TTS_ENDPOINT, etc.) send requests to third parties and may incur fees; agent/model/platform terms and footage rights are separate. Input footage must be owned or authorized, and script/shot facts must follow subtitles and sampled frames; the author's 59-second example and demos are not independently reproduced, and output quality, copyright compliance or platform publication are not guaranteed. Root LICENSE is MIT (Copyright 2026 PiteChen); Jianying protocol references and third-party projects keep their licenses; not installed or run.",
     "license_label": "MIT",
     "license_note": "Root LICENSE is MIT (Copyright 2026 PiteChen); reference projects named in the README (pyJianYingDraft, capcut-mate, duo-video), ONNX model weights, cloud ASR/TTS services and input footage keep separate licenses/terms."
+  },
+  "HBAI-Ltd/Toonflow-app": {
+    "name": "Toonflow",
+    "form": "Cross-platform desktop AI short-drama/motion-comic creation platform",
+    "description": "Open-source AI short-drama and motion-comic production platform combining an infinite canvas, scriptwriting, smart storyboarding, character & scene asset management, and image/video generation, with local deployment, bring-your-own-model, MCP and plugin extensibility.",
+    "boundary": "Full-pipeline AI short-drama/motion-comic production platform; models and generation services are user-supplied, output is finished video rather than a plain-text screenplay workspace.",
+    "license_label": "MIT",
+    "license_note": "Root LICENSE is MIT per GitHub SPDX; licenses for user-supplied models and generation services are separate."
   }
 }

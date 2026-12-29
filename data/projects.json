@@ -2603,5 +2603,30 @@
       "source": "https://github.com/zenstory-ai/video-recap-skills/blob/d52e6f6d6498503f13ae60861ce51587e015f872/LICENSE",
       "note": "仓库根 LICENSE 为 MIT（Copyright 2026 PiteChen）；README 提到的 pyJianYingDraft、capcut-mate、duo-video 等参考项目、ONNX 模型权重、云端 ASR/TTS 与输入视频素材各自许可/条款另计。"
     }
+  },
+  {
+    "repo": "HBAI-Ltd/Toonflow-app",
+    "name": "Toonflow",
+    "category": "screenplay",
+    "form": "跨平台桌面端 AI 短剧/漫剧创作平台",
+    "scope": "core",
+    "description": "开源 AI 短剧与漫剧制作平台，融合无限画布、剧本创作、智能分镜、角色与场景资产管理、图像与视频生成，支持本地部署、自选模型、MCP 与插件扩展。",
+    "boundary": "AI 短剧/漫剧全流程制作平台；模型与生成服务需用户自备，成品为成片而非纯文本剧本工作台。",
+    "seed": false,
+    "reviewed_at": "2026-12-29",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 51,
+        "url": "https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/README.md#L51"
+      }
+    ],
+    "evidence_commit": "51faf98863adbcdfce8058bd8cf01cc772f4f53f",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/LICENSE",
+      "note": "仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致；自备模型与生成服务的许可另计。"
+    }
   }
 ]

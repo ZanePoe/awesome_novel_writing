@@ -473,5 +473,13 @@
     "boundary": "Destiné au commentaire de films/vidéos et au montage dérivé, pas à l'écriture directe de romans ; conservé comme élément adjacent de narration filmique. S'exécute dans Claude Code, Codex, Antigravity, OpenCode, OpenClaw et hôtes similaires ; exige Python 3.10+ et ffmpeg/ffprobe ; coupe/rendu/QA de base peuvent utiliser stdlib+ffmpeg, les fonctions complètes demandent numpy/scipy/opencv/onnxruntime/demucs, etc. ; au premier usage, les poids ouverts YuNet/YOLOX-s sont téléchargés et vérifiés dans le cache, et les superpositions Remotion optionnelles exigent Node. Local-first par défaut ; seules des variables d'environnement ASR/TTS cloud explicitement configurées (ASR_API_URL/ASR_API_KEY, FISH_API_KEY, OPENAI_API_KEY, INDEX_TTS_ENDPOINT, etc.) envoient des requêtes à des tiers et peuvent être facturées ; conditions de l'agent/modèle/plateforme et droits du matériel sont distinctes. Le matériel d'entrée doit être possédé ou autorisé et les faits du scénario/plans doivent suivre sous-titres et images échantillonnées ; l'exemple de 59s de l'auteur et les démos ne sont pas reproduits indépendamment et ni la qualité, ni la conformité aux droits, ni la publication sur plateforme ne sont garanties. LICENSE racine MIT (Copyright 2026 PiteChen) ; les références de protocole Jianying et projets tiers conservent leurs licences ; non installé ni exécuté.",
     "license_label": "MIT",
     "license_note": "LICENSE racine MIT (Copyright 2026 PiteChen) ; les projets de référence cités dans le README (pyJianYingDraft, capcut-mate, duo-video), les poids ONNX, services cloud ASR/TTS et le matériel d'entrée conservent des licences/conditions distinctes."
+  },
+  "HBAI-Ltd/Toonflow-app": {
+    "name": "Toonflow",
+    "form": "Plateforme bureau multiplateforme de création de courts métrages/motion comics IA",
+    "description": "Plateforme ouverte de production de courts métrages et motion comics IA combinant canevas infini, écriture de scénario, storyboards intelligents, gestion des actifs personnages et scènes, et génération d'image et de vidéo, avec déploiement local, modèles apportés par l'utilisateur, MCP et extensions.",
+    "boundary": "Plateforme complète de production de courts métrages/motion comics IA ; modèles et services de génération fournis par l'utilisateur, résultat vidéo fini plutôt qu'un espace de travail de scénario en texte brut.",
+    "license_label": "MIT",
+    "license_note": "La LICENSE racine est MIT selon le SPDX GitHub ; les licences des modèles et services fournis par l'utilisateur sont distinctes."
   }
 }
