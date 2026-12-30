@@ -9,7 +9,7 @@
 
 - श्रेणी: उपन्यास-लेखन सॉफ़्टवेयर और वर्कबेंच; रूप: डेस्कटॉप ऐप।
 - लागू सीमा: मूल नाम AI Novel Writer; मॉडल अलग से कॉन्फ़िगर करना होगा; डेस्कटॉप मुख्य प्रोडक्ट और DSH डेवलपमेंट-प्रीव्यू प्लगइन को अलग मानें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 2791 कमिट, 90 दिनों में 7917 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 2848 कमिट, 90 दिनों में 7954 कमिट।
 - लाइसेंस: [GPL-3.0](https://api.github.com/repos/EthanYoQ/Pagekin/license); खुला लाइसेंस सत्यापित। GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/EthanYoQ/Pagekin/blob/2bf8b5aac5fc3bc679a13843af221424941b93b5/README.md#L17)।
 
@@ -19,7 +19,7 @@
 
 - श्रेणी: उपन्यास-लेखन सॉफ़्टवेयर और वर्कबेंच; रूप: डेस्कटॉप / सेल्फ़-होस्टेड वर्कबेंच।
 - लागू सीमा: मूल नाम AI Novel Writing Assistant; लाइसेंस में कोर और वाणिज्यिक घटक दोनों की जाँच ज़रूरी।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 752 कमिट, 90 दिनों में 1535 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 751 कमिट, 90 दिनों में 1529 कमिट।
 - लाइसेंस: [AGPL-3.0 + वाणिज्यिक अतिरिक्त शर्तें](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/LICENSE); अतिरिक्त लाइसेंस-शर्तें मौजूद। LICENSE में AGPL और सर्विस-आधारित वाणिज्यिक उपयोग के लिए अलग प्राधिकरण-नोट दोनों सूचीबद्ध हैं; लेखक के मूल शब्दों के अनुसार दर्ज, इसे बिना-शर्त AGPL में सरल नहीं किया गया।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/README.md#L7)।
 
@@ -29,7 +29,7 @@
 
 - श्रेणी: उपन्यास-लेखन सॉफ़्टवेयर और वर्कबेंच; रूप: डेस्कटॉप ऐप (सादा-पाठ Markdown शैली)।
 - लागू सीमा: पूर्णतः स्थानीय और अंतर्निहित AI जनरेशन रहित; LLM ड्राफ़्टिंग के बजाय संरचित पांडुलिपि प्रबंधन पर केंद्रित।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 15 कमिट, 90 दिनों में 440 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 15 कमिट, 90 दिनों में 420 कमिट।
 - लाइसेंस: [GPL-3.0](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/LICENSE.md); खुला लाइसेंस सत्यापित। जड़ LICENSE.md GitHub SPDX के अनुसार GPL-3.0 है; पैकेज व तृतीय-पक्ष निर्भरताओं की शर्तें अलग हैं।
 - फ़ंक्शन सत्यापन: 2026-12-01; [स्रोत 1](https://github.com/saga-soft/novelWriter/blob/c9b05bec171a27ceae175360af88b52125cfb4df/README.md#L9)।
 
@@ -39,7 +39,7 @@
 
 - श्रेणी: उपन्यास-लेखन सॉफ़्टवेयर और वर्कबेंच; रूप: लेखन वर्कबेंच।
 - लागू सीमा: पटकथा, कॉमिक और इंटरैक्टिव दुनिया भी शामिल; सभी फ़ीचर को मुख्य-पाठ लेखन-क्षमता नहीं माना जा सकता।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 2527 कमिट, 90 दिनों में 5773 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 2486 कमिट, 90 दिनों में 5827 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/yuanbw2025/storyforge/license); खुला लाइसेंस सत्यापित। GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/yuanbw2025/storyforge/blob/349051b8596a6795219dc37a7a1224b54ee94716/README.md#L15)।
 
@@ -59,7 +59,7 @@ Agent से दीर्घ-उपन्यास, पटकथा-रूपा
 
 - श्रेणी: उपन्यास-लेखन सॉफ़्टवेयर और वर्कबेंच; रूप: लेखन IDE / प्रीव्यू।
 - लागू सीमा: वर्तमान v2 रीबिल्ड हो रहा है; AI राइटिंग स्टूडियो जैसे फ़ीचर roadmap पर हैं, पुराने संस्करण के आधार पर पूर्ण नहीं घोषित।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 4733 कमिट, 90 दिनों में 13751 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 4995 कमिट, 90 दिनों में 14155 कमिट।
 - लाइसेंस: [AGPL-3.0](https://api.github.com/repos/notnotype/neuro-book/license); खुला लाइसेंस सत्यापित। GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/notnotype/neuro-book/blob/16cfeb9d589761ee823ab6e87bebeec58ba7abf1/README.md#L26)।
 
@@ -69,7 +69,7 @@ Agent से दीर्घ-उपन्यास, पटकथा-रूपा
 
 - श्रेणी: उपन्यास-लेखन सॉफ़्टवेयर और वर्कबेंच; रूप: लेखन प्लेटफ़ॉर्म।
 - लागू सीमा: role-play भी शामिल; गेम-एक्सपीरियंस फ़ीचर दीर्घ-उपन्यास स्वतः-जनरेशन की क्षमता के बराबर नहीं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 123 कमिट, 90 दिनों में 291 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 123 कमिट, 90 दिनों में 289 कमिट।
 - लाइसेंस: [Apache-2.0](https://api.github.com/repos/alfredxw/denova/license); खुला लाइसेंस सत्यापित। GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/alfredxw/denova/blob/94562b4e918da50487f609fa27522f339eba9bec/README.md#L58)।
 
@@ -79,7 +79,7 @@ Agent से दीर्घ-उपन्यास, पटकथा-रूपा
 
 - श्रेणी: उपन्यास-लेखन सॉफ़्टवेयर और वर्कबेंच; रूप: संवादात्मक वेब रचना वर्कबेंच।
 - लागू सीमा: यह चैट-आधारित रचना वर्कबेंच है, स्वायत्त पूर्ण-पुस्तक जनरेटर या मॉडल नहीं; ऑनलाइन सेवा में पंजीकरण/लॉगिन ज़रूरी है (गोपनीयता/डेटा/सदस्यता शर्तें देखें), स्व-होस्ट के लिए Docker या Node 20.19+/Python 3.12/pnpm और DeepSeek या MiniMax मॉडल कुंजी चाहिए; वैकल्पिक Google लॉगिन, Resend ईमेल, Tencent Cloud वॉइस इनपुट, Prefect मटीरियल विश्लेषण और Alipay Zpay भुगतान बाहरी खाते, नेटवर्क, कुंजी व शुल्क लाते हैं। रूट रेपो AGPL-3.0 है (संशोधित संस्करण नेटवर्क सेवा के रूप में देने पर AGPL के तहत संबंधित सोर्स प्रकाशित करना होगा; व्यावसायिक AGPL छूट के लिए अलग लाइसेंस चाहिए), `apps/cli` अलग से MIT है, और ZenStory नाम/लोगो ओपन-सोर्स लाइसेंस से बाहर हैं (फ़ोर्क/स्व-होस्ट को नाम बदलना होगा); README ऑनलाइन सेवा के लिए पंजीकरण/लॉगिन बताता है। AI मेमोरी/संदर्भ बजट और Skills इंजीनियरिंग सहायक हैं, बिना विरोधाभास वाली सीरीज़, गद्य गुणवत्ता या AI डिटेक्शन पार होने की गारंटी नहीं; स्क्रीनशॉट/डेमो लेखक की प्रस्तुति हैं, स्वतंत्र रूप से दोहराए नहीं गए। ऑनलाइन सेवा/मॉडल/थर्ड-पार्टी सेवाएँ व एसेट अलग शर्तों पर हैं। इंस्टॉल या रन नहीं किया।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 77 कमिट, 90 दिनों में 959 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 77 कमिट, 90 दिनों में 910 कमिट।
 - लाइसेंस: [AGPL-3.0 (रूट) / MIT (CLI)](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/LICENSE); खुला लाइसेंस सत्यापित। रूट LICENSE GNU AGPL-3.0 है (Copyright 2024-2026 ZenStory); apps/cli/LICENSE MIT है; ZenStory नाम व लोगो ओपन-सोर्स लाइसेंस से बाहर हैं, फ़ोर्क/स्व-होस्ट को अपना नाम रखना होगा और व्यावसायिक AGPL छूट के लिए अलग लाइसेंस चाहिए; ऑनलाइन सेवा, मॉडल प्रदाता व थर्ड-पार्टी एसेट अलग हैं।
 - फ़ंक्शन सत्यापन: 2026-12-25; [स्रोत 1](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L8) · [स्रोत 2](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L25) · [स्रोत 3](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L33) · [स्रोत 4](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L41) · [स्रोत 5](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L43) · [स्रोत 6](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L44) · [स्रोत 7](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L45) · [स्रोत 8](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L46) · [स्रोत 9](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L47) · [स्रोत 10](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L70) · [स्रोत 11](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L71) · [स्रोत 12](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L78) · [स्रोत 13](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L81) · [स्रोत 14](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L82) · [स्रोत 15](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L83) · [स्रोत 16](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L88) · [स्रोत 17](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L111) · [स्रोत 18](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L115) · [स्रोत 19](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L119) · [स्रोत 20](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L134) · [स्रोत 21](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L149) · [स्रोत 22](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L156) · [स्रोत 23](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L166) · [स्रोत 24](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L170) · [स्रोत 25](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/README.md#L172) · [स्रोत 26](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/LICENSE#L1) · [स्रोत 27](https://github.com/zenstory-ai/zenstory/blob/76da22ea834bcb9298f086b15539ac7af93daf3f/apps/cli/LICENSE#L1)।
 
@@ -99,7 +99,7 @@ Agent लेखन-निर्णय, संरचित मेमोरी औ
 
 - श्रेणी: उपन्यास-लेखन सॉफ़्टवेयर और वर्कबेंच; रूप: क्रॉस-प्लेटफ़ॉर्म ऐप।
 - लागू सीमा: आधिकारिक रूप से स्पष्ट—एक पंक्ति के prompt से पूरी उपन्यास का स्वतः-जनरेशन इसका लक्ष्य नहीं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 26 कमिट, 90 दिनों में 96 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 25 कमिट, 90 दिनों में 96 कमिट।
 - लाइसेंस: [Apache-2.0](https://api.github.com/repos/syrizelink/OpenFic/license); खुला लाइसेंस सत्यापित। GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/syrizelink/OpenFic/blob/efcfd94ce12f795fac597f9265fd817aa4afeb29/README.md#L15)।
 
@@ -119,7 +119,7 @@ Agent लेखन-निर्णय, संरचित मेमोरी औ
 
 - श्रेणी: उपन्यास-लेखन सॉफ़्टवेयर और वर्कबेंच; रूप: लोकल Web वर्कबेंच।
 - लागू सीमा: डिफ़ॉल्ट ब्रांच Experimental-Version-v1.0 है; प्रायोगिक ब्रांच को stable रिलीज़ नहीं माना जा सकता।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 11 कमिट, 90 दिनों में 115 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 11 कमिट, 90 दिनों में 113 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/bbaz123/novel-studio/license); खुला लाइसेंस सत्यापित। GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/bbaz123/novel-studio/blob/fda67b0a19b9819c8e61ea62a06a4f9ea456ada2/README.md#L5)।
 
@@ -199,7 +199,7 @@ Agent लेखन-निर्णय, संरचित मेमोरी औ
 
 - श्रेणी: स्वचालित लेखन Agent और रचना इंजन; रूप: लेखन Agent / वर्कबेंच।
 - लागू सीमा: उपन्यास, पटकथा, इंटरैक्टिव सामग्री और अनुवाद दायरे में; मॉडल और मानव समीक्षा नतीजे प्रभावित करते रहते हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 6 कमिट, 90 दिनों में 98 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 1 कमिट, 90 दिनों में 98 कमिट।
 - लाइसेंस: [AGPL-3.0](https://api.github.com/repos/Narcooo/inkos/license); खुला लाइसेंस सत्यापित। GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/Narcooo/inkos/blob/53adac4e974b54dafda975edc4edd07cad364c18/README.md#L6)।
 
@@ -269,7 +269,7 @@ AI वर्कफ़्लो से उपन्यास-सृजन, शै
 
 - श्रेणी: दीर्घ-कृति लेखन स्किल और मेथडोलॉजी फ़्रेमवर्क; रूप: Agent स्किल पैक।
 - लागू सीमा: मौजूदा एजेंट (Claude Code, Codex, Google Antigravity, OpenCode, ZCode, OpenClaw, Reasonix आदि) के भीतर चलता है और कोई मॉडल शामिल नहीं करता; मुख्य स्क्रिप्ट शून्य-निर्भरता Node.js 18+ हैं (Python 3 केवल लंबी कथा की पात्र-संबंध कड़ी के लिए वैकल्पिक)। स्टेट कार्ड और फ़ोरशैडोइंग/पात्र-ट्रैकिंग ड्रिफ्ट रोकने में सहायक हैं, न कि बिना विरोधाभास वाली सीरीज़ या प्रकाशन-योग्य गद्य का प्रमाण; README के v0.13.1 निरंतरता/विश्लेषण डेमो लेखक के दावे हैं, स्वतंत्र रूप से दोहराए नहीं गए। स्कैन/विश्लेषण प्लेटफ़ॉर्म (Qidian, Fanqie, Jinjiang, Qimao, Ciweimao, Zhihu Yanyan) और ब्राउज़र लॉगिन स्थिति (`browser-cdp`) से जुड़ते हैं, प्लेटफ़ॉर्म शर्तें, दर सीमाएँ व कॉपीराइट लागू होते हैं; कवर GPT-Image-2.6 (Codex कोटा या API, भुगतान सहित) पर निर्भर हैं; बाहरी डिटेक्टर (जैसे Zhuque) केवल संदर्भ हैं और AI-स्वाद हटाने से डिटेक्शन पार होने की गारंटी नहीं। पांडुलिपि डिफ़ॉल्ट रूप से स्थानीय रहती है और लोकल डैशबोर्ड केवल 127.0.0.1 पर सुनता है; एजेंट मॉडल कॉल व स्क्रैपिंग नेटवर्क का उपयोग कर सकते हैं। आधिकारिक स्टोरी-आर्केटाइप ग्राफ़ व गाइड zenstory.ai पर हैं, इस पिन किए रेपो में नहीं (2026-12-25 नमूना: zhuiqi-huozangchang 404 / shiqing-dalian 332 / zhaidou-gongdou 279 / xianxia-qihuan 234 पोस्ट से मेल; nanpin-dushi-fansha 80 / dushi-xuanxue 81 पोस्ट के 219/253 से भिन्न; गाइड पेज 60 लेख कहता है, 58 नहीं), इसलिए ये रेपो की ऑफ़लाइन डेटा नहीं हैं। रूट LICENSE MIT है (Copyright 2025-2026 oh-story-claudecode); थर्ड-पार्टी मॉडल, प्लेटफ़ॉर्म डेटा, फ़ॉन्ट व एसेट अलग हैं। इंस्टॉल या रन नहीं किया।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 55 कमिट, 90 दिनों में 163 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 57 कमिट, 90 दिनों में 165 कमिट।
 - लाइसेंस: [MIT](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/LICENSE); खुला लाइसेंस सत्यापित। रूट LICENSE MIT है (Copyright 2025-2026 oh-story-claudecode), GitHub SPDX के अनुरूप; थर्ड-पार्टी मॉडल, प्लेटफ़ॉर्म रैंकिंग/पेज डेटा, फ़ॉन्ट व एसेट की अपनी लाइसेंस हैं।
 - फ़ंक्शन सत्यापन: 2026-12-25; [स्रोत 1](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L8) · [स्रोत 2](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L26) · [स्रोत 3](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L36) · [स्रोत 4](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L38) · [स्रोत 5](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L39) · [स्रोत 6](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L40) · [स्रोत 7](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L41) · [स्रोत 8](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L50) · [स्रोत 9](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L67) · [स्रोत 10](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L161) · [स्रोत 11](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L177) · [स्रोत 12](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L261) · [स्रोत 13](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L274) · [स्रोत 14](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L276) · [स्रोत 15](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L277) · [स्रोत 16](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/README.md#L279) · [स्रोत 17](https://github.com/zenstory-ai/oh-story/blob/d1a6e91d39f381055a374bbe17ae895d6b6578c1/LICENSE#L1)।
 
@@ -289,7 +289,7 @@ AI वर्कफ़्लो से उपन्यास-सृजन, शै
 
 - श्रेणी: दीर्घ-कृति लेखन स्किल और मेथडोलॉजी फ़्रेमवर्क; रूप: OpenCode पोर्ट / एक्सटेंशन।
 - लागू सीमा: webnovel-writer का स्पष्ट derivative implementation; होस्ट-अंतर अलग दर्ज किया गया, असंबंधित प्रोजेक्ट नहीं माना गया।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 77 कमिट, 90 दिनों में 238 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 77 कमिट, 90 दिनों में 236 कमिट।
 - लाइसेंस: [GPL-3.0](https://api.github.com/repos/lujih/webnovel-writer-opencode/license); खुला लाइसेंस सत्यापित। GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/lujih/webnovel-writer-opencode/blob/d6b3b143500c3118bcec42e051825ed0c10dddc8/README.md#L1)।
 
@@ -309,7 +309,7 @@ AI वर्कफ़्लो से उपन्यास-सृजन, शै
 
 - श्रेणी: दीर्घ-कृति लेखन स्किल और मेथडोलॉजी फ़्रेमवर्क; रूप: Agent प्लगइन् / स्किल।
 - लागू सीमा: ब्रांच और होस्ट संस्करणों में अंतर; श्रेणी-निर्णय सत्यापित डिफ़ॉल्ट ब्रांच से, development ब्रांच के प्रचार से नहीं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 11 कमिट, 90 दिनों में 24 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 11 कमिट, 90 दिनों में 22 कमिट।
 - लाइसेंस: [GPL-3.0](https://api.github.com/repos/lingfengQAQ/webnovel-writer/license); खुला लाइसेंस सत्यापित। GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/lingfengQAQ/webnovel-writer/blob/b38056ec3ae288af613c0af162d648e4a4e8825c/README.md#L15)।
 
@@ -329,7 +329,7 @@ BYOK स्थानीय वेब-कथा सह-लेखन कार्�
 
 - श्रेणी: दीर्घ-कृति लेखन स्किल और मेथडोलॉजी फ़्रेमवर्क; रूप: गेट-नियंत्रित सह-लेखन कार्यस्थल (डेस्कटॉप)।
 - लागू सीमा: README के अनुसार यह Windows हेतु केवल सरलीकृत-चीनी सार्वजनिक बीटा है जिसमें अपनी API कुंजी लगती है और अंग्रेज़ी UI की योजना नहीं है।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 0 कमिट, 90 दिनों में 28 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 2 कमिट, 90 दिनों में 27 कमिट।
 - लाइसेंस: [MIT](https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE GitHub SPDX के अनुसार MIT है; जुड़े मॉडल और आयातित रचनाओं के नियम अलग हैं।
 - फ़ंक्शन सत्यापन: 2026-12-01; [स्रोत 1](https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/README.md#L12) · [स्रोत 2](https://github.com/GLFzr/QianBi-Novel/blob/ff9b4f0363e91fbb2121c93c22c1b845a4300ba3/README.md#L15)।
 
@@ -339,7 +339,7 @@ BYOK स्थानीय वेब-कथा सह-लेखन कार्�
 
 - श्रेणी: दीर्घ-कृति लेखन स्किल और मेथडोलॉजी फ़्रेमवर्क; रूप: Agent Skills।
 - लागू सीमा: कोई LICENSE फ़ाइल नहीं, इसलिए वाणिज्यिक लाइसेंस अपुष्ट है; विकल्प-प्रारंभ और सीरियल मूल्यांकन लेखक के स्व-परीक्षण हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 12 कमिट, 90 दिनों में 12 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 13 कमिट, 90 दिनों में 13 कमिट।
 - लाइसेंस: [असत्यापित](https://github.com/wind127/novel-workflow-skills); लाइसेंस असत्यापित। रिपॉज़िटरी में LICENSE नहीं है और GitHub लाइसेंस API कुछ नहीं लौटाता; आंतरिक अध्ययन ठीक है, पुनर्वितरण से पहले लेखक से पुष्टि करें।
 - फ़ंक्शन सत्यापन: 2026-12-20; [स्रोत 1](https://github.com/wind127/novel-workflow-skills/blob/5f003f9c92df923b694240e7a1ae13fa2f24f134/README.md#L7)।
 
@@ -449,7 +449,7 @@ DeepSeek का आधिकारिक `dsh-prose-standard` Skill, deepseek-ha
 
 - श्रेणी: शैली-संशोधन, डी-टेम्प्लेटाइज़ेशन और गुणवत्ता जाँच; रूप: रिपॉज़िटरी-स्तरीय prose-standard Agent Skill।
 - लागू सीमा: इसका वास्तविक दायरा deepseek-harness रिपॉज़िटरी के भीतर तकनीकी लेखन और कोड कमेंट है, सामान्य चीनी गद्य से AI-स्वाद हटाने या कथा-संपादन का उपकरण नहीं; SKILL.md स्पष्ट scope माँगता है, डिफ़ॉल्ट रूप से vendor/ और आर्काइव Agent Notes को बाहर रखता है, और रेपो के AGENTS.md, दस्तावेज़ पथों व सत्यापन स्क्रिप्ट से बंधा है, इसलिए उपन्यास गद्य पर सीधे लागू नहीं होता। पोस्ट का सुझाव कि मानक को Agent को देकर व्यक्तिगत de-AI-flavor Skill बनवाया जाए, एक द्वितीयक adaptation prompt है, रेपो की आधिकारिक सुविधा नहीं, और उसका प्रभाव असत्यापित है। Skill स्वयं को guidance, not a script/checklist बताता है और स्वचालित detector नहीं देता; इसके लिए host Agent चाहिए। MIT रेपो कोड को कवर करता है; उदाहरण और तृतीय-पक्ष सामग्री अपनी शर्तें रखते हैं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 2729 कमिट, 90 दिनों में 11837 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 3001 कमिट, 90 दिनों में 12103 कमिट।
 - लाइसेंस: [MIT](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE); खुला लाइसेंस सत्यापित। रिपॉज़िटरी की रूट LICENSE MIT है (Copyright 2026 DeepSeek), GitHub SPDX से मेल खाती है; उदाहरण और तृतीय-पक्ष सामग्री अपनी शर्तें रखते हैं।
 - फ़ंक्शन सत्यापन: 2026-12-17; [स्रोत 1](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L3) · [स्रोत 2](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L8) · [स्रोत 3](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L16) · [स्रोत 4](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L22) · [स्रोत 5](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L38) · [स्रोत 6](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L58) · [स्रोत 7](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L63) · [स्रोत 8](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L77) · [स्रोत 9](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L3) · [स्रोत 10](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L13) · [स्रोत 11](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE#L1)।
 
@@ -459,7 +459,7 @@ DeepSeek का आधिकारिक `dsh-prose-standard` Skill, deepseek-ha
 
 - श्रेणी: शैली-संशोधन, डी-टेम्प्लेटाइज़ेशन और गुणवत्ता जाँच; रूप: अंग्रेज़ी पॉलिश Skill।
 - लागू सीमा: मुख्यतः सामान्य अंग्रेज़ी शैली-संशोधन; उपन्यास-गुणवत्ता का अलग मूल्यांकन नहीं करता।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 40 कमिट, 90 दिनों में 74 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 39 कमिट, 90 दिनों में 74 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/blader/humanizer/license); खुला लाइसेंस सत्यापित। GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/blader/humanizer/blob/0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0/README.md#L8)।
 
@@ -469,7 +469,7 @@ template-जैसी AI शैली का निदान और पुनर
 
 - श्रेणी: शैली-संशोधन, डी-टेम्प्लेटाइज़ेशन और गुणवत्ता जाँच; रूप: Agent Skill / जाँच उपकरण।
 - लागू सीमा: सामान्य-लेख संशोधन; साँचा-जैसी अभिव्यक्ति का घटना लेखक-पहचान का प्रमाण नहीं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 127 कमिट, 90 दिनों में 333 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 101 कमिट, 90 दिनों में 331 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/conorbronsdon/avoid-ai-writing/license); खुला लाइसेंस सत्यापित। GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/conorbronsdon/avoid-ai-writing/blob/ccc8fc486c3a1dd6cc00be6258a6db3b12e801d3/README.md#L5)।
 
@@ -479,7 +479,7 @@ template-जैसी AI शैली का निदान और पुनर
 
 - श्रेणी: शैली-संशोधन, डी-टेम्प्लेटाइज़ेशन और गुणवत्ता जाँच; रूप: कोरियाई ह्यूमनाइज़र CLI Skill।
 - लागू सीमा: केवल कोरियाई गद्य परिष्करण पर केंद्रित (बहुभाषी संदर्भ के रूप में शामिल), चीनी या अंग्रेज़ी धारावाहिक उपन्यास निर्माण हेतु नहीं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 73 कमिट, 90 दिनों में 145 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 62 कमिट, 90 दिनों में 145 कमिट।
 - लाइसेंस: [MIT](https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE GitHub SPDX के अनुसार MIT है; सुधार आँकड़े लेखक के अपने मूल्यांकन पर आधारित हैं।
 - फ़ंक्शन सत्यापन: 2026-12-01; [स्रोत 1](https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/README.md#L9) · [स्रोत 2](https://github.com/epoko77-ai/im-not-ai/blob/e9793d75a584169108906ee5f7332b27898efef4/README.md#L11)।
 
@@ -489,7 +489,7 @@ Agent skill जो LLM से ASD-STE100 नियंत्रित अंग�
 
 - श्रेणी: शैली-संशोधन, डी-टेम्प्लेटाइज़ेशन और गुणवत्ता जाँच; रूप: नियंत्रित-अंग्रेज़ी लेखन Skill।
 - लागू सीमा: अंग्रेज़ी तकनीकी पाठ की पठनीयता पर केंद्रित — उपन्यास-आख्यान, चीनी मसौदे या शैली-रचना नहीं; README की -95% दोष संख्या लेखक के स्वयं के evals से हैं, जिन्हें हर push पर CI में evals/check_numbers.py कमिट की गई raw फ़ाइलों से दोबारा गिनता है, फिर भी वे थर्ड-पार्टी बेंचमार्क नहीं; skills CLI से केवल skill आती है, session hook और output style नहीं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 37 कमिट, 90 दिनों में 59 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 35 कमिट, 90 दिनों में 58 कमिट।
 - लाइसेंस: [MIT](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE MIT है; मूल्यांकन डेटा, ASD-STE100 विनिर्देश का पाठ और थर्ड-पार्टी सामग्री अपने-अपने स्रोत के अधीन हैं।
 - फ़ंक्शन सत्यापन: 2026-11-26; [स्रोत 1](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L6) · [स्रोत 2](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L34) · [स्रोत 3](https://github.com/AminBlg/SimpleEnglish/blob/300432a9e4c473229a7049ab61b8ca2522d9214c/README.md#L86)।
 
@@ -499,7 +499,7 @@ Agent skill जो LLM से ASD-STE100 नियंत्रित अंग�
 
 - श्रेणी: शैली-संशोधन, डी-टेम्प्लेटाइज़ेशन और गुणवत्ता जाँच; रूप: Agent Skill।
 - लागू सीमा: उपन्यास-संशोधन और प्रोफेशनल-लेख मोड अलग; "AI-गंध" हटाने को डिटेक्टर-चुकाने की गारंटी नहीं मानें।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 21 कमिट, 90 दिनों में 107 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 18 कमिट, 90 दिनों में 107 कमिट।
 - लाइसेंस: [MIT](https://api.github.com/repos/Nanako0129/sepia/license); खुला लाइसेंस सत्यापित। GitHub द्वारा SPDX पहचान; सहायक मॉडल, डेटा और सामग्री के लाइसेंस अलग से गिने जाते हैं।
 - फ़ंक्शन सत्यापन: 2026-11-05; [स्रोत 1](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.md#L7) · [स्रोत 2](https://github.com/Nanako0129/sepia/blob/0eb11d6c64c962fcc35f596c167c6e38045d6cb8/README.zh-CN.md#L7)।
 
@@ -509,7 +509,7 @@ Agent skill जो LLM से ASD-STE100 नियंत्रित अंग�
 
 - श्रेणी: शैली-संशोधन, डी-टेम्प्लेटाइज़ेशन और गुणवत्ता जाँच; रूप: सरलीकृत-चीनी पुनर्लेखन Skill।
 - लागू सीमा: सरलीकृत चीनी गद्य से AI चिह्न हटाने तक सीमित; दीर्घ कथानक रूपरेखा या निरंतरता ट्रैकिंग नहीं करती।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 11 कमिट, 90 दिनों में 20 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 10 कमिट, 90 दिनों में 20 कमिट।
 - लाइसेंस: [MIT](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE GitHub SPDX के अनुसार MIT है।
 - फ़ंक्शन सत्यापन: 2026-12-01; [स्रोत 1](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/README.md#L10)।
 
@@ -569,7 +569,7 @@ Agent skill जो LLM से ASD-STE100 नियंत्रित अंग�
 
 - श्रेणी: पटकथा, शॉर्ट ड्रामा रूपांतरण और फ़िल्मी व्याख्या; रूप: क्रॉस-प्लेटफ़ॉर्म डेस्कटॉप AI लघु-नाटक/मोशन-कॉमिक निर्माण मंच।
 - लागू सीमा: संपूर्ण AI लघु-नाटक/मोशन-कॉमिक उत्पादन मंच; मॉडल और जनरेशन सेवाएँ उपयोगकर्ता द्वारा दी जाती हैं और परिणाम तैयार वीडियो है, सादा-पाठ पटकथा कार्यक्षेत्र नहीं।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 23 कमिट, 90 दिनों में 114 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 20 कमिट, 90 दिनों में 113 कमिट।
 - लाइसेंस: [MIT](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/LICENSE); खुला लाइसेंस सत्यापित। रूट LICENSE GitHub SPDX के अनुसार MIT है; उपयोगकर्ता द्वारा दिए गए मॉडल और जनरेशन सेवाओं के लाइसेंस अलग हैं।
 - फ़ंक्शन सत्यापन: 2026-12-29; [स्रोत 1](https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/README.md#L51)।
 
@@ -589,7 +589,7 @@ Agent skill जो LLM से ASD-STE100 नियंत्रित अंग�
 
 - श्रेणी: पटकथा, शॉर्ट ड्रामा रूपांतरण और फ़िल्मी व्याख्या; रूप: शॉर्ट ड्रामा निर्माण स्किल पैक।
 - लागू सीमा: डिलीवरेबल शूट-रेडी टेक्स्ट और सेटिंग पैक तक सीमित; कुछ भी वीडियो रेंडर नहीं करता। केवल character-refs को image model चाहिए (अपना ComfyUI Qwen Image के साथ, codex का लोकल इमेज जनरेशन, या OpenAI key); बाकी skills के लिए Node 18+ और वर्तमान session quota काफ़ी है, API key नहीं चाहिए। skills चीनी-प्रथम हैं: novel-characters अंग्रेज़ी स्रोत उपन्यास से भी चीनी प्रोफ़ाइल बनाता है, और reports का UI डिफ़ॉल्ट चीनी है — --lang en देने पर अंग्रेज़ी। storyboard अभी staging.json आयात नहीं करता, इसलिए opening blocking वाक्य पहले segment में हाथ से कॉपी करने हों; segment प्रति जनरेशन ≤15 सेकंड, cuts 2–5 सेकंड। one-page assembler केवल outline, characters, art, script और storyboard reports को जोड़ता है, staging report व character-refs gallery को नहीं। install.sh skills को Claude Code व Codex में symlink से लगाता है। README के शीर्ष पर प्रायोजक APIMart का लिंक और लेखक के सशुल्क उत्पाद Reelbench Studio व उनका WeChat mini program दिया है।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 13 कमिट, 90 दिनों में 35 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 14 कमिट, 90 दिनों में 36 कमिट।
 - लाइसेंस: [Apache-2.0](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE Apache-2.0 है; उदाहरण corpus, report मीडिया और character-refs जो थर्ड-पार्टी image models उपयोग करता है, अपनी-अपनी शर्तों पर हैं।
 - फ़ंक्शन सत्यापन: 2026-12-02; [स्रोत 1](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L48) · [स्रोत 2](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L98) · [स्रोत 3](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L186) · [स्रोत 4](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L188) · [स्रोत 5](https://github.com/eternityspring/shuohao-skills/blob/8af10e0ea1a550e4575666884f4deef780bf38ff/README.md#L190)।
 
@@ -599,7 +599,7 @@ KIT Scenarist टीम द्वारा C++/Qt में निर्मि�
 
 - श्रेणी: पटकथा, शॉर्ट ड्रामा रूपांतरण और फ़िल्मी व्याख्या; रूप: क्रॉस-प्लेटफ़ॉर्म पटकथा डेस्कटॉप ऐप।
 - लागू सीमा: पारंपरिक पेशेवर पटकथा व कथा संपादक; अंतर्निहित स्वचालित LLM पटकथा जनरेशन पाइपलाइन नहीं है।
-- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 52 कमिट, 90 दिनों में 141 कमिट।
+- मेंटेनेंस स्थिति: पिछले 90 दिनों में कमिट; 30 दिनों में 53 कमिट, 90 दिनों में 142 कमिट।
 - लाइसेंस: [GPL-3.0](https://github.com/story-apps/starc/blob/1caa60f03b2f907ceaf3a9772b9f1596151eae10/LICENSE); खुला लाइसेंस सत्यापित। जड़ LICENSE GitHub SPDX के अनुसार GPL-3.0 है; आधिकारिक पैकेज व सेवाओं की शर्तें अलग हैं।
 - फ़ंक्शन सत्यापन: 2026-12-01; [स्रोत 1](https://github.com/story-apps/starc/blob/1caa60f03b2f907ceaf3a9772b9f1596151eae10/README.md#L9)।
 
