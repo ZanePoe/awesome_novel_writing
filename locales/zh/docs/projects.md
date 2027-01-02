@@ -9,7 +9,7 @@
 
 - 分类：小说创作软件与工作台；形态：桌面应用。
 - 适用边界：原名 AI Novel Writer；模型需另配，桌面主产品与 DSH 开发预览插件分开看。
-- 维护状态：近90天有提交；30 天提交 2841 次，90 天提交 8274 次。
+- 维护状态：近90天有提交；30 天提交 2841 次，90 天提交 8272 次。
 - 许可：[GPL-3.0](https://api.github.com/repos/EthanYoQ/Pagekin/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/EthanYoQ/Pagekin/blob/2bf8b5aac5fc3bc679a13843af221424941b93b5/README.md#L17)。
 
@@ -19,7 +19,7 @@
 
 - 分类：小说创作软件与工作台；形态：桌面 / 自托管工作台。
 - 适用边界：原名 AI Novel Writing Assistant；许可需同时核验核心与商业组件。
-- 维护状态：近90天有提交；30 天提交 834 次，90 天提交 1591 次。
+- 维护状态：近90天有提交；30 天提交 833 次，90 天提交 1590 次。
 - 许可：[AGPL-3.0 + 商用附加说明](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/LICENSE)；存在附加许可说明。LICENSE 同时列出 AGPL 与服务型商用另行授权说明；按作者原文记录，不将其简化为无附加条件的 AGPL。
 - 功能核验：2026-11-05；[来源 1](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/09e1ee021660f522bab34416c67bd500dab6fae1/README.md#L7)。
 
@@ -49,7 +49,7 @@
 
 - 分类：小说创作软件与工作台；形态：创作工作台。
 - 适用边界：兼含剧本、漫画和互动世界，不能把全部功能都当作正文写作能力。
-- 维护状态：近90天有提交；30 天提交 2365 次，90 天提交 5897 次。
+- 维护状态：近90天有提交；30 天提交 2353 次，90 天提交 5896 次。
 - 许可：[MIT](https://api.github.com/repos/yuanbw2025/storyforge/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/yuanbw2025/storyforge/blob/349051b8596a6795219dc37a7a1224b54ee94716/README.md#L15)。
 
@@ -89,7 +89,7 @@
 
 - 分类：小说创作软件与工作台；形态：跨平台应用。
 - 适用边界：官方明确不面向一句提示自动得到整本小说的场景。
-- 维护状态：近90天有提交；30 天提交 27 次，90 天提交 99 次。
+- 维护状态：近90天有提交；30 天提交 28 次，90 天提交 100 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/syrizelink/OpenFic/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
 - 功能核验：2026-11-05；[来源 1](https://github.com/syrizelink/OpenFic/blob/efcfd94ce12f795fac597f9265fd817aa4afeb29/README.md#L15)。
 
@@ -449,7 +449,7 @@ DeepSeek 官方 deepseek-harness 仓库内的 `dsh-prose-standard` Skill：为�
 
 - 分类：文风修订、去模板化与质量检查；形态：仓库级写作规范 Agent Skill。
 - 适用边界：实际对象是 deepseek-harness 仓库的技术写作与代码注释，不是通用中文散文去 AI 味或小说润色工具；SKILL.md 要求显式 `scope`、默认排除 `vendor/` 与归档 Agent Notes，并绑定该仓库的 AGENTS.md、文档路径与验证脚本，不能直接用于小说正文。帖子建议把规范交给 Agent 提炼成个人去 AI 味 Skill 属于二次改编提示，不是仓库官方功能，效果未验证。Skill 自述为 guidance, not a script/checklist，不提供自动检测；需宿主 Agent。MIT 覆盖仓库代码，示例与第三方内容另计。
-- 维护状态：近90天有提交；30 天提交 2896 次，90 天提交 12389 次。
+- 维护状态：近90天有提交；30 天提交 2890 次，90 天提交 12389 次。
 - 许可：[MIT](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT（Copyright 2026 DeepSeek），与 GitHub SPDX 一致；示例与第三方内容另计。
 - 功能核验：2026-12-17；[来源 1](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L3) · [来源 2](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L8) · [来源 3](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L16) · [来源 4](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L22) · [来源 5](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L38) · [来源 6](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L58) · [来源 7](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L63) · [来源 8](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/SKILL.md#L77) · [来源 9](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L3) · [来源 10](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/.agents/skills/dsh-prose-standard/references/examples.md#L13) · [来源 11](https://github.com/deepseek-ai/deepseek-harness/blob/d87fa15ef2c744cab21b4684eb7bd3d882c36a39/LICENSE#L1)。
 
@@ -509,7 +509,7 @@ DeepSeek 官方 deepseek-harness 仓库内的 `dsh-prose-standard` Skill：为�
 
 - 分类：文风修订、去模板化与质量检查；形态：简体中文改写 Skill。
 - 适用边界：聚焦简体中文语言润色与 AI 痕迹清理，不负责长篇大纲规划、伏笔连续性追踪或剧情生成。
-- 维护状态：近90天有提交；30 天提交 21 次，90 天提交 33 次。
+- 维护状态：近90天有提交；30 天提交 24 次，90 天提交 36 次。
 - 许可：[MIT](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致。
 - 功能核验：2026-12-01；[来源 1](https://github.com/LifelongLazyLearner/qu-ai-wei/blob/4ed6953883aa928997d1772dbf05a7ef5f6ecec4/README.md#L10)。
 
@@ -522,6 +522,16 @@ DeepSeek 官方 deepseek-harness 仓库内的 `dsh-prose-standard` Skill：为�
 - 维护状态：近90天有提交；30 天提交 2 次，90 天提交 16 次。
 - 许可：[MIT](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；规则清单引用的 Wikipedia 页面与其他第三方素材按各自条款核验。
 - 功能核验：2026-11-26；[来源 1](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L9) · [来源 2](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L12) · [来源 3](https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/README.md#L24)。
+
+## [novel-revision-checker](https://github.com/xgmt1234/novel-revision-checker)
+
+中文网文改稿交付前核查：字数目标、与原文整句相同率与最长相同片段、重复句、AI套话与情绪标签词、导语与正文重复，输出可复算的交付门槛结论。
+
+- 分类：文风修订、去模板化与质量检查；形态：命令行 / 离线网页检查器 / Agent Skill。
+- 适用边界：只做可机检项的核查，不判断剧情与文笔好坏，也不代写正文；改写仍由作者或模型完成。
+- 维护状态：近90天有提交；30 天提交 18 次，90 天提交 18 次。
+- 许可：[MIT](https://api.github.com/repos/xgmt1234/novel-revision-checker/license)；开放许可证已核验。GitHub SPDX 识别；附属模型、数据和素材许可另计。
+- 功能核验：2027-01-02；[来源 1](https://github.com/xgmt1234/novel-revision-checker/blob/70531d3c5a4fdba167a7e072de8a77597dbcd67b/README.md#L11)。
 
 ## [Inkmoss AI Reducer](https://github.com/JunZhaoNathan/inkmoss-ai-reducer)
 

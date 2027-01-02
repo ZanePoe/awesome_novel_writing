@@ -481,5 +481,12 @@
     "boundary": "Plataforma integral de producción de cortometrajes/motion comics con IA; los modelos y servicios de generación los aporta el usuario y el resultado es video terminado, no un espacio de trabajo de guiones en texto plano.",
     "license_label": "MIT",
     "license_note": "La LICENSE raíz es MIT según el SPDX de GitHub; las licencias de los modelos y servicios aportados por el usuario son aparte."
+  },
+  "xgmt1234/novel-revision-checker": {
+    "description": "Verificación previa a la entrega de revisiones de novelas web chinas: objetivos de palabras, porcentaje de frases idénticas al borrador original, fragmento idéntico más largo, frases repetidas, clichés de IA y etiquetas emocionales, y duplicación entre introducción y cuerpo, con criterios reproducibles.",
+    "form": "CLI / verificador web sin conexión / Skill de agente",
+    "boundary": "Solo comprobaciones mecánicas; no juzga la trama ni la calidad de la prosa y no escribe el texto por ti.",
+    "license_label": "MIT",
+    "license_note": "Identificada vía SPDX de GitHub; los modelos, datos y materiales adjuntos pueden regirse por licencias propias."
   }
 }

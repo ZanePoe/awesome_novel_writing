@@ -481,5 +481,12 @@
     "boundary": "Full-pipeline AI short-drama/motion-comic production platform; models and generation services are user-supplied, output is finished video rather than a plain-text screenplay workspace.",
     "license_label": "MIT",
     "license_note": "Root LICENSE is MIT per GitHub SPDX; licenses for user-supplied models and generation services are separate."
+  },
+  "xgmt1234/novel-revision-checker": {
+    "description": "Pre-delivery checks for Chinese web-novel revisions: word-count targets, sentence-identical rate against the original draft, longest identical span, repeated sentences, AI-cliché and emotion-label wording, and intro/body duplication, with reproducible pass/fail gates.",
+    "form": "CLI / offline web checker / Agent Skill",
+    "boundary": "Mechanical checks only; it does not judge plot or prose quality and does not write the text for you.",
+    "license_label": "MIT",
+    "license_note": "Identified via GitHub SPDX; bundled models, data and media assets carry separate licenses."
   }
 }
