@@ -2628,5 +2628,30 @@
       "source": "https://github.com/HBAI-Ltd/Toonflow-app/blob/51faf98863adbcdfce8058bd8cf01cc772f4f53f/LICENSE",
       "note": "仓库根 LICENSE 为 MIT，与 GitHub SPDX 一致；自备模型与生成服务的许可另计。"
     }
+  },
+  {
+    "repo": "xgmt1234/novel-revision-checker",
+    "name": "novel-revision-checker",
+    "category": "revision",
+    "form": "命令行 / 离线网页检查器 / Agent Skill",
+    "scope": "core",
+    "description": "中文网文改稿交付前核查：字数目标、与原文整句相同率与最长相同片段、重复句、AI套话与情绪标签词、导语与正文重复，输出可复算的交付门槛结论。",
+    "boundary": "只做可机检项的核查，不判断剧情与文笔好坏，也不代写正文；改写仍由作者或模型完成。",
+    "seed": false,
+    "reviewed_at": "2027-01-02",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 11,
+        "url": "https://github.com/xgmt1234/novel-revision-checker/blob/70531d3c5a4fdba167a7e072de8a77597dbcd67b/README.md#L11"
+      }
+    ],
+    "evidence_commit": "70531d3c5a4fdba167a7e072de8a77597dbcd67b",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://api.github.com/repos/xgmt1234/novel-revision-checker/license",
+      "note": "GitHub SPDX 识别；附属模型、数据和素材许可另计。"
+    }
   }
 ]
